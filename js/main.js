@@ -178,3 +178,17 @@ function closeVideoModal() {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeVideoModal();
 });
+
+// Show the return-to-top control after the reader scrolls down the page.
+const backToTopButton = document.querySelector(".back-to-top");
+if (backToTopButton) {
+  const updateBackToTop = () => {
+    backToTopButton.hidden = window.scrollY < 480;
+  };
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  backToTopButton.addEventListener("click", () => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "instant" : "smooth" });
+  });
+  updateBackToTop();
+}
