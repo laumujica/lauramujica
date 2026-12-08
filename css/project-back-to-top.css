@@ -1,0 +1,63 @@
+/* Back-to-top control for the project case studies. */
+.project-back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 100;
+  display: block;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--project-back-to-top-bg);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0.3s;
+}
+.project-back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s;
+}
+.project-back-to-top::before,
+.project-back-to-top::after {
+  content: "";
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+.project-back-to-top::before {
+  width: 1.5px;
+  height: 19px;
+  left: calc(50% - 0.75px);
+  top: 15px;
+  background: currentColor;
+}
+.project-back-to-top::after {
+  width: 9px;
+  height: 9px;
+  top: 16px;
+  left: calc(50% - 4.5px);
+  border-top: 1.5px solid currentColor;
+  border-left: 1.5px solid currentColor;
+  transform: rotate(45deg);
+}
+.project-back-to-top:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #202020;
+}
+.project-back-to-top--vrs { --project-back-to-top-bg: #243263; }
+.project-back-to-top--boredrawr { --project-back-to-top-bg: #FF4600; }
+.project-back-to-top--futurescape { --project-back-to-top-bg: #211269; }
+.project-back-to-top--usados-copados { --project-back-to-top-bg: #08b890; }
+@media (prefers-reduced-motion: reduce) {
+  .project-back-to-top, .project-back-to-top.is-visible { transition: none; }
+}
