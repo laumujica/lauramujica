@@ -22,11 +22,13 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/jpg" href="/img/Favicon.png"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/styles.css?v=project-refinements-20261014">
+<link rel="stylesheet" href="/css/styles.css?v=accessibility-20261208">
 </head>
 <body class="selection-branded">
 
 <canvas class="noise" id="noiseCanvas"></canvas>
+
+<a class="skip-link" href="#about">Skip to content</a>
 
 <nav class="site-nav home-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo" aria-label="Laura Mujica, home">LM</a>
@@ -56,7 +58,7 @@
 </div>
 
 <!-- ABOUT -->
-<div id="about" class="page active">
+<main id="about" class="page active" tabindex="-1">
   <div class="page-inner">
     <div class="page-eyebrow">About me</div>
     <h1 class="page-title">Design as a<br>common thread.</h1>
@@ -83,7 +85,7 @@
 
     <!-- PERSONAL SECTION -->
     <div class="page-eyebrow">Beyond the work</div>
-    <h3 style="font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1;color:var(--white);margin-bottom:0.5rem;">Things I love.</h3>
+    <h2 style="font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1;color:var(--white);margin-bottom:0.5rem;">Things I love.</h2>
     <p class="about-body" style="margin-bottom:0">A glimpse into the things that shape how I think, create, and see the world.</p>
 
     <div class="personal-grid">
@@ -162,7 +164,7 @@ WILDFLOWER</a><span>Billie Eilish</span></li>
     </div>
 
   </div>
-</div>
+</main>
 
 <!-- FOOTER -->
 <!-- <footer>
@@ -296,3 +298,4 @@ WILDFLOWER</a><span>Billie Eilish</span></li>
 
 </body>
 </html>
+
