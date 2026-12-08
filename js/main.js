@@ -183,7 +183,9 @@ document.addEventListener('keydown', e => {
 const backToTopButton = document.querySelector(".back-to-top");
 if (backToTopButton) {
   const updateBackToTop = () => {
-    backToTopButton.hidden = window.scrollY < 480;
+    const scrollableDistance = document.documentElement.scrollHeight - window.innerHeight;
+    const showAfter = Math.min(480, Math.max(1, scrollableDistance / 3));
+    backToTopButton.classList.toggle("is-visible", window.scrollY >= showAfter);
   };
   window.addEventListener("scroll", updateBackToTop, { passive: true });
   backToTopButton.addEventListener("click", () => {
