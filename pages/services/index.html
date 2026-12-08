@@ -42,7 +42,7 @@
       href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/styles.css?v=accessibility-20261208" />
+    <link rel="stylesheet" href="/css/styles.css?v=project-refinements-20261014" />
   
     <style>
       /* Services typography and hierarchy */
@@ -71,7 +71,7 @@
       }
       #services .service-row.service-featured:hover {
         padding-left: 1.25rem;
-        background: rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.12);
       }
       #services .service-featured .svc-name {
         font-size: 1.2rem;
@@ -280,9 +280,7 @@
   <body class="selection-branded">
     <canvas class="noise" id="noiseCanvas"></canvas>
 
-    <a class="skip-link" href="#services">Skip to content</a>
-
-<nav class="site-nav home-nav" aria-label="Main navigation">
+    <nav class="site-nav home-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo" aria-label="Laura Mujica, home">LM</a>
   <div class="desktop-nav">
     <a href="/">Home</a>
@@ -316,7 +314,7 @@
     </div>
 
     <!-- SERVICES -->
-    <main id="services" class="page active" tabindex="-1">
+    <div id="services" class="page active">
       <div class="page-inner">
         <div class="page-eyebrow">Services</div>
         <h1 class="page-title">A pro’s eye for the bigger picture.</h1>
@@ -376,12 +374,12 @@
         </div>
 
         <div class="page-eyebrow">Tools & stack</div>
-        <h2 class="services-section-heading tools-section-heading">
+        <h3 class="services-section-heading tools-section-heading">
           My everyday toys
-        </h2>
+        </h3>
         <div class="tools-stack">
           <div class="tools-category tools-category-design">
-            <h3 class="tools-category-title">Design &amp; Production</h3>
+            <h4 class="tools-category-title">Design &amp; Production</h4>
             <div class="tools-grid tools-rows">
               <div class="tools-row"><span class="tool-pill">Illustrator</span>
                 <span class="tool-pill">Photoshop</span>
@@ -394,7 +392,7 @@
             </div>
           </div>
           <div class="tools-category tools-category-web">
-            <h3 class="tools-category-title">Web &amp; Development</h3>
+            <h4 class="tools-category-title">Web &amp; Development</h4>
             <div class="tools-grid tools-rows">
               <div class="tools-row"><span class="tool-pill">HTML, CSS &amp; JS</span>
                 <span class="tool-pill">Visual Studio Code</span>
@@ -403,7 +401,7 @@
             </div>
           </div>
           <div class="tools-category tools-category-hosting">
-            <h3 class="tools-category-title">Hosting, Data &amp; Deployment</h3>
+            <h4 class="tools-category-title">Hosting, Data &amp; Deployment</h4>
             <div class="tools-grid tools-rows">
               <div class="tools-row"><span class="tool-pill">Firebase</span>
                 <span class="tool-pill">Firestore</span>
@@ -413,7 +411,7 @@
             </div>
           </div>
           <div class="tools-category tools-category-ai">
-            <h3 class="tools-category-title">AI &amp; Workflow</h3>
+            <h4 class="tools-category-title">AI &amp; Workflow</h4>
             <div class="tools-grid tools-rows">
               <div class="tools-row"><span class="tool-pill">ChatGPT</span>
                 <span class="tool-pill">Claude</span>
@@ -422,7 +420,7 @@
             </div>
           </div>
           <div class="tools-category tools-category-organization">
-            <h3 class="tools-category-title">Organization &amp; Collaboration</h3>
+            <h4 class="tools-category-title">Organization &amp; Collaboration</h4>
             <div class="tools-grid tools-rows">
               <div class="tools-row"><span class="tool-pill">Notion</span>
                 <span class="tool-pill">ClickUp</span>
@@ -437,7 +435,7 @@
         <!-- Testimonials -->
         <section class="services-testimonials" aria-labelledby="testimonials-title">
           <div class="page-eyebrow">Testimonials</div>
-          <h2 class="testimonials-title services-section-heading" id="testimonials-title">Kind words from lovely people</h2>
+          <h3 class="testimonials-title services-section-heading" id="testimonials-title">Kind words from lovely people</h3>
           <p class="testimonials-intro">The work tells one part of the story. Clients and colleagues tell the rest.</p>
 
           <div class="testimonials-grid">
@@ -653,7 +651,7 @@
           </button>
         </div>
       </div>
-    </main>
+    </div>
 
     <!-- FOOTER -->
     <!-- <footer>
@@ -694,4 +692,3 @@
     <script src="/js/main.js?v=site-nav-20261013"></script>
   </body>
 </html>
-

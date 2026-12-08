@@ -1,12 +1,12 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --pink:#57102F;
-  --pink-dark:#57102F;
-  --pink-darker:#470A25;
+  --pink:#F2407A;
+  --pink-dark:#D42E63;
+  --pink-darker:#b8245a;
   --yellow:#F5D052;
   --white:#FFFFFF;
-  --white80:#FFFFFF;
-  --white60:#FFFFFF;
+  --white80:rgba(255,255,255,0.8);
+  --white60:rgba(255,255,255,0.6);
   --white40:rgba(255,255,255,0.4);
   --white15:rgba(255,255,255,0.15);
   --white08:rgba(255,255,255,0.08);
@@ -26,7 +26,7 @@ body{
   overflow-x:hidden;
 }
 canvas.noise{
-  position:fixed;inset:0;pointer-events:none;z-index:0;opacity:0.10;
+  position:fixed;inset:0;pointer-events:none;z-index:0;opacity:0.35;
   width:100%;height:100%;
 }
 
@@ -583,7 +583,7 @@ body[data-theme="light"] .footer-links a:hover{color:var(--pink)}
 }
 .form-success.show{display:block;animation:fadeUp .4s ease}
 .form-success-icon{font-size:2.5rem;margin-bottom:1rem}
-.form-success h2{
+.form-success h4{
   font-family:'Syne',sans-serif;font-weight:800;
   font-size:1.3rem;color:var(--white);margin-bottom:0.5rem;
 }
@@ -852,7 +852,7 @@ body[data-theme="light"] .footer-links a:hover{color:var(--pink)}
 .contact-link:hover .cl-arrow{transform:translate(3px,-3px)}
 .cl-left{display:flex;flex-direction:column;gap:3px}
 .cl-label{font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem}
-.cl-sub{font-size:0.72rem;opacity:1}
+.cl-sub{font-size:0.72rem;opacity:0.65}
 .cl-arrow{font-size:1rem;transition:transform .2s;flex-shrink:0}
 
 /* ── FOOTER ── */
@@ -1694,13 +1694,3 @@ body.selection-branded ::selection{background:var(--yellow);color:#61203B}
 
 /* Allow the two five-item tool groups to wrap only on narrow screens. */
 @media(max-width:640px){.tools-category-hosting .tools-row,.tools-category-ai .tools-row{flex-wrap:wrap}}
-
-
-/* Accessible main navigation shortcut and high-contrast surfaces. */
-.skip-link { position: fixed; top: 0.75rem; left: 0.75rem; z-index: 100; padding: 0.75rem 1rem; background: #fff; color: #57102F; font-weight: 700; transform: translateY(-200%); }
-.skip-link:focus { transform: translateY(0); outline: 3px solid #F5D052; outline-offset: 3px; }
-.site-nav.home-nav .desktop-nav a { opacity: 1; }
-.proj-card { background: rgba(255,255,255,0.05); }
-.proj-card:hover { background: rgba(255,255,255,0.06); }
-/* Preserve the existing menu presentation until its separate review. */
-.menu-footer-links a { color: rgba(255,255,255,0.6); }
