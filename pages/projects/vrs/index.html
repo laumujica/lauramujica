@@ -107,60 +107,12 @@ p{margin:0 0 1em}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--ink)}
 .btn.primary:hover{background:#b6c7ff;border-color:#b6c7ff}
 
-/* Reconcile widget (hero) */
-.recon{
-  background:linear-gradient(180deg,var(--panel),var(--navy));
-  border:1px solid var(--line);
-  border-radius:18px;
-  box-shadow:0 30px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(157,180,255,.04) inset;
-  overflow:hidden;
-}
-.recon-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line-soft);background:rgba(6,11,26,.45)}
-.dots{display:flex;gap:6px}
-.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
-.recon-title{font-size:.85rem;color:var(--muted);font-weight:500}
-.recon-body{padding:18px 18px 8px}
-.group{padding:14px 0;border-bottom:1px dashed var(--line-soft)}
-.group:last-of-type{border-bottom:0}
-.group-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
-.group-name{font-family:var(--display);font-weight:600;font-size:1.02rem}
-.group-mode{font-size:.8rem;color:var(--faint)}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt{
-  font:inherit;font-size:.88rem;color:var(--muted);background:var(--ink);border:1px solid var(--line);border-radius:9px;padding:8px 12px;cursor:pointer;
-  display:inline-flex;align-items:center;gap:8px;transition:border-color .15s,color .15s,background .15s;
-}
-.opt:hover{border-color:var(--accent-strong);color:var(--text)}
-.opt .mark{width:14px;height:14px;border:1.5px solid var(--faint);display:inline-block;flex:none;transition:all .15s}
-.opt[data-kind="single"] .mark{border-radius:50%}
-.opt[data-kind="multi"] .mark{border-radius:4px}
-.opt[aria-pressed="true"]{color:var(--text);border-color:var(--accent);background:rgba(111,141,255,.14)}
-.opt[aria-pressed="true"] .mark{border-color:var(--accent);background:var(--accent);box-shadow:inset 0 0 0 2.5px var(--ink)}
-.opt.exclude[aria-pressed="true"]{border-color:var(--warn);background:rgba(245,194,107,.1)}
-.opt.exclude[aria-pressed="true"] .mark{border-color:var(--warn);background:var(--warn)}
-
-.summary{border-top:1px solid var(--line-soft);background:rgba(6,11,26,.5);padding:16px 18px 18px}
-.summary-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:10px}
-.summary-head h2{font-size:.95rem;letter-spacing:-.005em}
-.progress{font-size:.82rem;color:var(--muted)}
-.bar{height:5px;background:var(--line-soft);border-radius:99px;overflow:hidden;margin-bottom:14px}
-.bar span{display:block;height:100%;width:0;background:var(--accent);transition:width .35s ease,background .25s}
-.bar.done span{background:var(--ok)}
-.sum-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:6px;font-size:.9rem}
-.sum-list li{display:flex;justify-content:space-between;gap:12px;color:var(--faint)}
-.sum-list li b{font-weight:500;color:var(--faint)}
-.sum-list li.set,.sum-list li.set b{color:var(--text)}
-.sum-list li.set span:last-child{color:var(--accent)}
-.sum-list li.ex span:last-child{color:var(--warn)}
-.gate{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.qa{display:flex;align-items:center;gap:9px;font-size:.88rem;color:var(--muted);cursor:pointer}
-.qa input{accent-color:var(--accent);width:16px;height:16px;margin:0}
-.qa input:disabled+span{opacity:.5}
-.export{font:inherit;font-weight:600;font-size:.88rem;padding:9px 14px;border-radius:9px;border:1px solid var(--line);background:var(--ink);color:var(--faint);cursor:not-allowed}
-.export.ready{background:var(--ok);border-color:var(--ok);color:var(--ink);cursor:pointer}
-.recon-note{font-size:.8rem;color:var(--faint);margin:12px 4px 0;text-align:center}
-.reset{font:inherit;font-size:.8rem;color:var(--muted);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:2px}
-.reset:hover{color:var(--text)}
+.dots{display:flex;gap:6px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.hero-variants{margin:0;padding:clamp(14px,2vw,22px);background:var(--navy);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 70px -28px rgba(6,11,26,.55)}
+.hero-variant-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}.hero-variant-grid>div{min-width:0}.hero-variant-grid span,.component-grid span{display:block;font-size:.72rem;letter-spacing:.08em;font-weight:600;color:#cbd6ff;margin-bottom:6px}.hero-variant-grid img{width:100%;height:auto;border-radius:5px}.hero-variants figcaption{font-size:.85rem;color:#e8edff;line-height:1.45;margin-top:15px}.hero-variants figcaption span{display:block;color:#aab8e1;font-size:.77rem;margin-top:4px}
+.component-comparison{margin:32px 0}.component-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.component-grid>div{min-width:0;padding:12px;background:var(--navy);border:1px solid var(--line);border-radius:10px}.component-grid img{width:100%;height:116px;object-fit:contain;background:#faf6f1;border-radius:4px}.component-comparison figcaption{font-size:.82rem;color:var(--muted);margin-top:10px}.build-intro{margin:48px 0 16px}.build-intro h3{font-size:1.55rem;margin-bottom:12px}.build-intro p{color:var(--muted);max-width:65ch}.panel .shot{margin:24px 0 0}.panel .shot figcaption{padding:13px 16px;color:var(--muted);font-size:.85rem}.panel .shot img{width:100%;height:auto}.on-sky .hero-variants figcaption{color:#e8edff}
+.workflow-visual{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:32px 0 42px}.workflow-visual li{min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--navy);padding:15px}.workflow-visual span,.workflow-visual strong,.workflow-visual small{display:block}.workflow-visual span{font-size:.75rem;color:var(--accent-strong);font-weight:600;margin-bottom:12px}.workflow-visual strong{font-family:var(--display);font-size:1rem;line-height:1.2}.workflow-visual small{color:var(--muted);font-size:.78rem;margin-top:6px;line-height:1.4}
+@media(max-width:650px){.workflow-visual{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-variant-grid{gap:6px}.hero-variants{padding:14px}.component-grid{grid-template-columns:1fr}.component-grid img{height:auto;max-height:170px;object-fit:contain}}
 
 /* ---------- Facts ---------- */
 .facts{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:rgba(11,20,48,.55)}
@@ -311,7 +263,6 @@ td{color:var(--muted)}
 /* ---------- Light-blue bands (hero + conclusion) ---------- */
 .on-sky{background:var(--sky);color:var(--on-sky-2);border-bottom:0}
 .on-sky :focus-visible{outline-color:var(--on-sky)}
-.on-sky .recon :focus-visible{outline-color:var(--accent)}
 .on-sky h1,.on-sky h2{color:var(--on-sky)}
 .on-sky .lede{color:var(--on-sky)}
 .on-sky .crumb,.on-sky .intro,.on-sky .prose{color:var(--on-sky-2)}
@@ -322,8 +273,6 @@ td{color:var(--muted)}
 .on-sky .btn:hover{background:rgba(6,11,26,.1);border-color:var(--on-sky)}
 .on-sky .btn.primary{background:var(--on-sky);border-color:var(--on-sky);color:#fff}
 .on-sky .btn.primary:hover{background:#16224f;border-color:#16224f}
-.on-sky .recon h2{color:var(--text)}
-.on-sky .recon{color:var(--text);box-shadow:0 30px 70px -28px rgba(6,11,26,.65)}
 .on-sky .outcomes{border-top-color:rgba(6,11,26,.45)}
 .on-sky .outcomes li{border-bottom-color:rgba(6,11,26,.25)}
 .on-sky .outcomes b{color:var(--on-sky)}
@@ -434,66 +383,21 @@ td{color:var(--muted)}
         <div>
           <p class="crumb"><strong>Selected work</strong><span class="sep">/</span><span>Workflow design &amp; internal tool</span><span class="sep">/</span><span>2026</span></p>
           <h1>Variant Reconciliation System</h1>
-          <p class="lede">A review tool that turns many versions of a page into one approved decision.</p>
-          <p class="intro">I built it during a client project to produce an editable printed book from AI-generated page images. Before layout could start, the team needed to know <strong>which differences mattered and what to keep</strong>. I designed the review process, defined how the interface behaves and directed its AI-assisted development. The client's identity and material are omitted; the public demo uses sample content.</p>
+          <p class="lede">A review tool that turns multiple page versions into a clear set of content decisions.</p>
+          <p class="intro">A client needed to turn AI-generated page images into an editable printed book. My initial audit revealed competing versions and decisions to resolve before production. I designed a review process, defined the interface and directed its AI-assisted development. The public demo uses fictional content to protect the client's material.</p>
           <div class="hero-actions">
             <a class="btn primary" href="https://laumujica.github.io/variant-reconciliation-system/demo/" target="_blank" rel="noopener">Open the demo ↗</a>
           </div>
         </div>
 
-        <!-- Interactive schematic -->
-        <div>
-          <div class="recon" id="recon" aria-label="Interactive schematic of component-level review">
-            <div class="recon-bar">
-              <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-              <span class="recon-title">Try the idea: decide by component</span>
-              <button class="reset" type="button" id="reconReset">Reset</button>
-            </div>
-            <div class="recon-body">
-              <div class="group" data-group="opening" data-mode="single">
-                <div class="group-head"><span class="group-name">Opening</span><span class="group-mode">Competing versions: pick one</span></div>
-                <div class="opts">
-                  <button class="opt" type="button" data-kind="single" data-val="V1" aria-pressed="false"><span class="mark"></span>V1</button>
-                  <button class="opt" type="button" data-kind="single" data-val="V2" aria-pressed="false"><span class="mark"></span>V2</button>
-                  <button class="opt" type="button" data-kind="single" data-val="V3" aria-pressed="false"><span class="mark"></span>V3</button>
-                </div>
-              </div>
-              <div class="group" data-group="callouts" data-mode="multi">
-                <div class="group-head"><span class="group-name">Callouts</span><span class="group-mode">Compatible versions: pick several</span></div>
-                <div class="opts">
-                  <button class="opt" type="button" data-kind="multi" data-val="V1" aria-pressed="false"><span class="mark"></span>V1</button>
-                  <button class="opt" type="button" data-kind="multi" data-val="V2" aria-pressed="false"><span class="mark"></span>V2</button>
-                  <button class="opt" type="button" data-kind="multi" data-val="V3" aria-pressed="false"><span class="mark"></span>V3</button>
-                </div>
-              </div>
-              <div class="group" data-group="method" data-mode="single">
-                <div class="group-head"><span class="group-name">Method</span><span class="group-mode">Supporting content: can be left out</span></div>
-                <div class="opts">
-                  <button class="opt" type="button" data-kind="single" data-val="V2" aria-pressed="false"><span class="mark"></span>V2</button>
-                  <button class="opt" type="button" data-kind="single" data-val="V3" aria-pressed="false"><span class="mark"></span>V3</button>
-                  <button class="opt exclude" type="button" data-kind="single" data-val="Excluded" aria-pressed="false"><span class="mark"></span>Exclude</button>
-                </div>
-              </div>
-            </div>
-            <div class="summary">
-              <div class="summary-head">
-                <h2>Approved summary</h2>
-                <span class="progress" id="reconProgress" aria-live="polite">0 of 3 resolved</span>
-              </div>
-              <div class="bar" id="reconBar"><span></span></div>
-              <ul class="sum-list" id="reconList">
-                <li data-for="opening"><b>Opening</b><span>Pending</span></li>
-                <li data-for="callouts"><b>Callouts</b><span>Pending</span></li>
-                <li data-for="method"><b>Method</b><span>Pending</span></li>
-              </ul>
-              <div class="gate">
-                <label class="qa"><input type="checkbox" id="reconQA" disabled><span>Extracted text checked</span></label>
-                <button class="export" type="button" id="reconExport" disabled aria-describedby="reconGate">Export handoff</button>
-              </div>
-              <p class="recon-note" id="reconGate" aria-live="polite">Export unlocks once every component is resolved and the text check is confirmed.</p>
-            </div>
+        <figure class="hero-variants" aria-label="Three fictional sample page variants">
+          <div class="hero-variant-grid">
+            <div><span>V1</span><img src="img/sample-v1.webp" width="1024" height="1536" alt="Sample page version one: a horizontal process and a tip."></div>
+            <div><span>V2</span><img src="img/sample-v2.webp" width="1024" height="1536" alt="Sample page version two: a vertical process and two callouts."></div>
+            <div><span>V3</span><img src="img/sample-v3.webp" width="1024" height="1536" alt="Sample page version three: an illustration, a process and a reflection prompt."></div>
           </div>
-        </div>
+          <figcaption>Three versions of one page. Many decisions within each. <span>Fictional AI-generated sample content.</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -517,13 +421,13 @@ td{color:var(--muted)}
       <div>
         <h2>No single version to build from.</h2>
         <div class="prose">
-          <p>The client had generated page images with AI and wanted to turn them into a physical book. The files had to be <strong>editable</strong>, so someone could later change a sentence or swap an image without rebuilding a page.</p>
-          <p>The pages were not consistent with each other. Versions of the same page differed in wording, layout, logo treatment and typography, and similar-looking typefaces were not always the same one. Across more than a hundred content pages, there was nothing settled to reproduce.</p>
+          <p>I began with an extensive audit of the source material and shared a diagnosis and proposed ways forward. The client had generated page images with AI and wanted to turn them into a physical book. The files had to be <strong>editable</strong>, so someone could later change a sentence or swap an image without rebuilding a page.</p>
+          <p>Across more than a hundred content pages, versions differed in wording, layout, logo treatment and typography. My audit identified the content decisions and production risks that needed attention before a reliable rebuild.</p>
           <p>The images also looked convincing on screen without proving anything about print: whether text stayed legible at physical size, whether assets had enough resolution, whether the files would meet a printer's requirements.</p>
         </div>
 
         <div class="sources" role="group" aria-label="Source material">
-          <div><b>5 volumes</b><span>The editorial material prepared the Visual Identity System; it was not part of the book.</span></div>
+          <div><b>5 volumes</b><span>The source material spanned a five-volume book project.</span></div>
           <div><b>100+ pages</b><span>More than twenty content pages in each volume.</span></div>
           <div><b>2–9 versions</b><span>Per page, each one a different answer to the same content question.</span></div>
         </div>
@@ -542,6 +446,7 @@ td{color:var(--muted)}
         <div class="prose">
           <p>Choosing one complete page was too coarse: one version could have the strongest opening while another had the better sequence. Comparing every visible difference was too heavy: repeated wording didn't need repeated approval, and complementary content didn't have to compete.</p>
           <p>So I split each page into components and sorted the differences into five kinds. Each kind gets the interaction that fits it.</p>
+          <figure class="component-comparison"><div class="component-grid"><div><span>V1</span><img src="img/sample-c01_a.webp" width="682" height="190" loading="lazy" alt="Sample introduction from version one."></div><div><span>V2</span><img src="img/sample-c01_b.webp" width="660" height="150" loading="lazy" alt="Sample introduction from version two."></div><div><span>V3</span><img src="img/sample-c01_c.webp" width="380" height="207" loading="lazy" alt="Sample introduction from version three."></div></div><figcaption>One component, three alternatives. Fictional sample pages from the public demo.</figcaption></figure>
         </div>
 
         <ul class="types">
@@ -582,8 +487,15 @@ td{color:var(--muted)}
       <div>
         <h2>Design the process before the interface.</h2>
         <div class="prose">
-          <p>The board only works if the material reaching it is already organized. So the workflow starts upstream, before anyone opens the tool.</p>
+          <p>The client had already invested significant time in the book’s concept and generated pages. As the CEO of his company, he had limited time for review; we also worked remotely across time zones. The workflow needed to support focused, asynchronous decisions.</p><p>The board depends on prepared material, so the process starts before anyone opens the tool.</p>
         </div>
+
+        <ol class="workflow-visual" aria-label="The review workflow">
+          <li><span>01</span><strong>Sources</strong><small>Inspect versions</small></li>
+          <li><span>02</span><strong>Decisions</strong><small>Choose components</small></li>
+          <li><span>03</span><strong>Summary</strong><small>Gather approvals</small></li>
+          <li><span>04</span><strong>Review &amp; Export</strong><small>Check and hand off</small></li>
+        </ol>
 
         <ol class="steps">
           <li>
@@ -607,7 +519,7 @@ td{color:var(--muted)}
         <div class="pilot" role="table" aria-label="Review set sizes">
           <div class="pilot-row head" role="row"><span role="columnheader"></span><span role="columnheader">Source variants</span><span role="columnheader">Component groups</span><span role="columnheader">Options</span></div>
           <div class="pilot-row" role="row"><span class="rl" role="rowheader">Pilot review<em>Real project</em></span><b role="cell">7<small>source variants</small></b><b role="cell">13<small>component groups</small></b><b role="cell">55<small>options</small></b></div>
-          <div class="pilot-row" role="row"><span class="rl" role="rowheader">Public demo<em>Condensed</em></span><b role="cell">3<small>source variants</small></b><b role="cell">4<small>component groups</small></b><b role="cell">9<small>options</small></b></div>
+          <div class="pilot-row" role="row"><span class="rl" role="rowheader">Public demo<em>Condensed</em></span><b role="cell">3<small>source variants</small></b><b role="cell">4<small>component groups</small></b><b role="cell">11<small>options</small></b></div>
         </div>
         <p class="pilot-note">The pilot figures describe a single review set within the larger project, not its total volume of material. The board works from a prepared dataset; it doesn't recognize newly uploaded files on its own.</p>
       </div>
@@ -621,14 +533,8 @@ td{color:var(--muted)}
       <div>
         <h2>Five views, one record.</h2>
         <div class="prose">
-          <p>The Variant Decision Board is the interface of the system. It keeps the complete sources available while showing a focused view of their components, and it moves a reviewer from looking at drafts to approving a checked handoff.</p>
+          <p>The Variant Decision Board keeps full source pages available while bringing their components into focus. The client found it useful, and we used it to review selected pages from two volumes. The client made content decisions; I checked the extracted text before handoff.</p>
         </div>
-
-        <figure class="shot" style="margin-top:32px">
-          <div class="shot-bar" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div><span class="shot-url">laumujica.github.io/variant-reconciliation-system/demo</span></div>
-          <img src="img/vrs-demo-home.png" width="1176" height="1022" loading="lazy" alt="VRS public demo, Sources view: three source variants of a sample document, each with an Open source link and a notes field, under a 'Creative Collaboration' header showing 0 of 4 components resolved.">
-          <figcaption>The Sources view of the public demo. Sample content stands in for the client's material.</figcaption>
-        </figure>
 
         <div class="views" id="views">
           <div class="tabs" role="tablist" aria-label="Views of the review tool">
@@ -636,27 +542,32 @@ td{color:var(--muted)}
             <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1" type="button"><span class="k">02</span>Decisions</button>
             <button class="tab" role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1" type="button"><span class="k">03</span>Approved summary</button>
             <button class="tab" role="tab" id="t4" aria-selected="false" aria-controls="p4" tabindex="-1" type="button"><span class="k">04</span>Activity</button>
-            <button class="tab" role="tab" id="t5" aria-selected="false" aria-controls="p5" tabindex="-1" type="button"><span class="k">05</span>Text QA &amp; Export</button>
+            <button class="tab" role="tab" id="t5" aria-selected="false" aria-controls="p5" tabindex="-1" type="button"><span class="k">05</span>Review &amp; Export</button>
           </div>
           <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
             <h3>Inspect the full references.</h3>
             <p>Reviewers see each complete variant and can leave observations on it. Source notes and decision notes are separate on purpose: a comment on a draft is not a formal approval.</p>
+            <figure class="shot"><img src="img/demo-01-sources.webp" width="1348" height="925" loading="lazy" alt="Sources view showing the three fictional sample pages."><figcaption>The public demo keeps the complete sample pages available for reference.</figcaption></figure>
           </div>
           <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
             <h3>Decide by component.</h3>
             <p>Choose one option or several compatible ones, and approve with notes and reference files or links. Select <strong>None of these</strong>, which can be approved with a supplied alternative file or link, or exclude the component altogether.</p>
+            <figure class="shot"><img src="img/demo-02-decisions.webp" width="1348" height="925" loading="lazy" alt="Decisions view comparing process options from the sample pages."><figcaption>Options are grouped by component so the reviewer can compare and choose.</figcaption></figure>
           </div>
           <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
             <h3>See what has been kept.</h3>
             <p>The approved summary gathers the retained material in one place. Reviewers can inspect the wording and copy approved text or reference images.</p>
+            <figure class="shot"><img src="img/demo-03-summary.webp" width="1348" height="925" loading="lazy" alt="Approved summary displaying a selected sample introduction and its text."><figcaption>The approved summary brings selected material and source references together.</figcaption></figure>
           </div>
           <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
             <h3>Follow what happened.</h3>
-            <p>Activity lists recorded decisions and actions, so the reasoning behind the approved content stays traceable.</p>
+            <p>Activity records selections, approvals and changes, so both participants can follow the review as decisions evolve.</p>
+            <figure class="shot"><img src="img/demo-04-activity.webp" width="1348" height="925" loading="lazy" alt="Activity view showing review status and a sample action history."><figcaption>Activity records decisions and changes; this screenshot shows sample actions.</figcaption></figure>
           </div>
           <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
             <h3>Check the wording, then hand it off.</h3>
-            <p>A producer verifies the extracted text against what was approved and exports a Markdown handoff. In the public edition, editing approved text invalidates its QA confirmation, so a checked state can't go stale.</p>
+            <p>The Admin compares approved images with their extracted text and exports a Markdown handoff. Editing the text clears its QA confirmation so it can be checked again.</p>
+            <figure class="shot"><img src="img/demo-05-export.webp" width="1348" height="925" loading="lazy" alt="Review and Export view showing an approved sample crop next to its editable text."><figcaption>The Admin checks the selected text against its image before export.</figcaption></figure>
           </div>
         </div>
 
@@ -665,20 +576,7 @@ td{color:var(--muted)}
           <div><h3>Export is gated</h3><p>The review must be resolved and the applicable text checks confirmed before a handoff can be exported.</p></div>
           <div><h3>Merging stays human</h3><p>Multi-selection preserves compatible passages and notes describe how to combine them. The tool never writes merged text itself.</p></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= 05 AI & DEV ================= -->
-  <section class="sec" id="dev" data-sec>
-    <div class="wrap sec-grid">
-      <div class="sec-label"><span class="n">05</span><span class="t">AI &amp; development</span></div>
-      <div>
-        <h2>I directed the build; AI wrote the code.</h2>
-        <div class="prose">
-          <p>I defined what the tool should do and evaluated whether it did. My background in UX/UI and web development shaped navigation, component selection, feedback and approval states. My QA experience shaped what got tested.</p>
-        </div>
-
+        <div class="build-intro"><h3>From workflow rules to a working tool.</h3><p>I defined the interface behavior and evaluated each iteration. My UX/UI and QA experience shaped the navigation, selection modes, approval states and tests.</p></div>
         <div class="dev">
           <div class="dev-row">
             <h3>Specify behavior</h3>
@@ -690,7 +588,7 @@ td{color:var(--muted)}
           <div class="dev-row">
             <h3>Iterate toward shared use</h3>
             <div>
-              <p>The prototype grew through repeated iterations, from a local tool to one the client could open from anywhere, with decisions, notes, review state and activity retained between sessions.</p>
+              <p>At first, decisions lived only in the browser being used. When the client travelled, we realised his selections were unavailable on another device. I directed an update to shared cloud storage so we could both access the same review across locations and time zones.</p>
               <div class="evo" aria-label="Evolution of persistence"><span class="chip dim">Browser-local storage</span><span class="arr" aria-hidden="true">→</span><span class="chip">Shared data in Firebase Firestore</span><span class="arr" aria-hidden="true">→</span><span class="chip">Online access via Vercel</span></div>
             </div>
           </div>
@@ -709,12 +607,12 @@ td{color:var(--muted)}
   <!-- ================= 06 BOUNDARY ================= -->
   <section class="sec" id="boundary" data-sec>
     <div class="wrap sec-grid">
-      <div class="sec-label"><span class="n">06</span><span class="t">Feasibility</span></div>
+      <div class="sec-label"><span class="n">05</span><span class="t">Feasibility</span></div>
       <div>
         <h2>Testing how far automation could go.</h2>
         <div class="prose">
           <p>Approved content was the input to the next phase: rebuilding the book in InDesign with live text, vector elements and replaceable images. A flattened AI page has none of those, so I tested whether one could become an independently editable page without losing its look.</p>
-          <p>I ran <strong>four approaches across three source images</strong>, including vector conversion, scripted reconstruction and hybrid text-and-asset assembly.</p>
+          <p>After earlier explorations, my final round tested <strong>four approaches across three source images</strong>, including vector conversion, scripted reconstruction and hybrid text-and-asset assembly.</p>
         </div>
 
         <div class="find">
@@ -736,9 +634,22 @@ td{color:var(--muted)}
           </section>
         </div>
 
-        <div class="prose handoff">
-          <p>With the findings consolidated, the assessment was clear: partial editability had been demonstrated, and completing all five volumes would take more time and budget than the project had. I shared that with the client and <strong>recommended continuing with an InDesign automation specialist</strong>. The handoff included a client-facing report and a technical document covering the approaches tested, available files, open requirements and next steps, so my phase closed with documented evidence and a clear route forward.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="scope" data-sec>
+    <div class="wrap sec-grid">
+      <div class="sec-label"><span class="n">06</span><span class="t">Scope &amp; learning</span></div>
+      <div>
+        <h2>When the scope outgrew the plan.</h2>
+        <div class="prose">
+          <p>My initial audit had already shown that turning the image-based material into an editable book would be complex. As the project progressed, I explored several alternatives to find a workable production approach within the agreed time and budget.</p>
+          <p>The final tests built on that earlier work and helped clarify what could be reconstructed, what still required manual correction and what scaling would require. Completing the five volumes would take more time and investment than the project allowed.</p>
+          <p>I shared the assessment with the client, documented the work and open requirements, and <strong>recommended continuing with an InDesign automation specialist</strong>. The handoff included a client-facing report and a technical document covering the approaches tested, available files and next steps.</p>
         </div>
+        <div class="callout"><p><strong>What I would do differently:</strong> establish a separate diagnostic phase and use its findings to reach an explicit agreement on the production scope, timeline and budget before committing to the full build.</p></div>
       </div>
     </div>
   </section>
@@ -750,7 +661,7 @@ td{color:var(--muted)}
       <div>
         <h2>The real workflow, with sample content.</h2>
         <div class="prose">
-          <p>The public edition condenses the working prototype and replaces everything that belonged to the client. It keeps the source and component relationships and the selection modes, so the interaction is the real one. The sample material, <em>Creative Collaboration</em>, illustrates the workflow and isn't presented as another client project.</p>
+          <p>The public edition condenses the working prototype and replaces client material with fictional AI-generated pages. It retains the source relationships and selection modes; its Client and Admin roles are simulated for exploration.</p>
         </div>
 
         <div class="tbl-wrap">
@@ -760,7 +671,7 @@ td{color:var(--muted)}
               <tr><th scope="row">Content</th><td>Client-specific source material and identity</td><td>Replacement sample text, document previews and an independent visual style</td></tr>
               <tr><th scope="row">Persistence</th><td>Shared review data through Firebase Firestore</td><td>Browser-local decisions and notes</td></tr>
               <tr><th scope="row">Source files</th><td>A shared folder connected to Google Drive; the board read the links and generated the component crops</td><td>Sample documents and component previews bundled with the demo</td></tr>
-              <tr><th scope="row">Roles</th><td>A separate producer/admin workflow</td><td>Text QA and export open for exploration</td></tr>
+              <tr><th scope="row">Roles</th><td>A separate producer/admin workflow</td><td>Simulated Client and Admin roles; text QA and export available as Admin</td></tr>
               <tr><th scope="row">Decisions</th><td>Real client decisions</td><td>A fresh, resettable review for each browser</td></tr>
             </tbody>
           </table>
@@ -789,7 +700,7 @@ td{color:var(--muted)}
 
       <ul class="outcomes">
         <li><b>Identity manual</b><span>The first manual was AI-generated. I vectorized it and refined it to reflect the final decisions, so it could serve as the base and the limits for the initial Markdown file of rules.</span></li>
-        <li><b>Review system</b><span>A working tool for reviewing variants, recording decisions and preparing checked content for a pilot.</span></li>
+        <li><b>Review system</b><span>A working review tool used with the client on selected pages from two volumes, with decisions and checks kept together.</span></li>
         <li><b>Book production</b><span>Pilot layouts, print specifications and reconstruction tests that defined the requirements and limits of a scalable approach. The full five-volume book and print run went beyond the time and budget of my phase.</span></li>
       </ul>
 
@@ -817,67 +728,6 @@ td{color:var(--muted)}
 
 <script>
 (function(){
-  /* ---------- Hero schematic ---------- */
-  var root = document.getElementById('recon');
-  if (root) {
-    var groups = {};
-    var total = 3;
-    root.querySelectorAll('.group').forEach(function(g){ groups[g.dataset.group] = { el:g, mode:g.dataset.mode, sel:[] }; });
-    var list = document.getElementById('reconList');
-    var progress = document.getElementById('reconProgress');
-    var bar = document.getElementById('reconBar');
-    var qa = document.getElementById('reconQA');
-    var exp = document.getElementById('reconExport');
-    var gate = document.getElementById('reconGate');
-    var defaultGate = gate.textContent;
-
-    function render(){
-      var resolved = 0;
-      Object.keys(groups).forEach(function(k){
-        var g = groups[k], li = list.querySelector('[data-for="'+k+'"]'), out = li.lastElementChild;
-        li.className = '';
-        if (g.sel.length) {
-          resolved++;
-          if (g.sel[0] === 'Excluded') { li.className = 'set ex'; out.textContent = 'Excluded'; }
-          else { li.className = 'set'; out.textContent = g.sel.join(' + '); }
-        } else { out.textContent = 'Pending'; }
-        g.el.querySelectorAll('.opt').forEach(function(b){ b.setAttribute('aria-pressed', g.sel.indexOf(b.dataset.val) > -1 ? 'true' : 'false'); });
-      });
-      progress.textContent = resolved + ' of ' + total + ' resolved';
-      bar.firstElementChild.style.width = (resolved/total*100) + '%';
-      var all = resolved === total;
-      bar.classList.toggle('done', all);
-      qa.disabled = !all;
-      if (!all) { qa.checked = false; }
-      var ready = all && qa.checked;
-      exp.disabled = !ready;
-      exp.classList.toggle('ready', ready);
-      gate.textContent = ready ? 'Ready: the handoff can be exported.'
-        : all ? 'Every component is resolved. Confirm the text check to unlock export.'
-        : defaultGate;
-    }
-
-    root.addEventListener('click', function(e){
-      var b = e.target.closest('.opt');
-      if (!b) return;
-      var g = groups[b.closest('.group').dataset.group], v = b.dataset.val, i = g.sel.indexOf(v);
-      if (g.mode === 'multi') { if (i > -1) g.sel.splice(i,1); else g.sel.push(v); g.sel.sort(); }
-      else { g.sel = (i > -1) ? [] : [v]; }
-      qa.checked = false; /* changing a decision invalidates the text check */
-      render();
-    });
-    qa.addEventListener('change', render);
-    exp.addEventListener('click', function(){
-      if (exp.disabled) return;
-      gate.textContent = 'In the real tool, this downloads a Markdown handoff.';
-    });
-    document.getElementById('reconReset').addEventListener('click', function(){
-      Object.keys(groups).forEach(function(k){ groups[k].sel = []; });
-      qa.checked = false; render();
-    });
-    render();
-  }
-
   /* ---------- Tabs ---------- */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('#views .tab'));
   function select(t, focus){
