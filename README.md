@@ -8,7 +8,7 @@ I built it as a working portfolio: a site that can grow as my practice evolves. 
 
 **[Visit the website](https://lauramujica.com/)**
 
-**Documentation updated:** December 9, 2026
+**Documentation updated:** December 10, 2026
 
 ## Selected projects
 
@@ -37,7 +37,7 @@ The case studies therefore use a shared structure as a starting point, with spac
 
 As the case studies grew longer, moving through them became part of the experience to consider. Back-to-top controls were added to the main pages and adapted to the visual style of each project.
 
-The project cards also need further attention on mobile, particularly how their images and content share the available space.
+The project cards were adapted for mobile with horizontal images that give each project a more balanced presentation. The home heading and project footers were also adjusted for smaller screens. These updates are ready for further review on a mobile device.
 
 ### Improving legibility while respecting the identity
 
@@ -75,7 +75,7 @@ Further work includes checking contrast in context—including textured backgrou
 
 ## Backlog
 
-- Review project cards and image distribution on mobile.
+- Review the updated mobile layouts on different devices and refine them where needed.
 - Continue the accessibility review across the site and project pages.
 - Define and test accessible color combinations while preserving the visual identity.
 - Review the navigation menu and discuss possible improvements.
