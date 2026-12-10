@@ -28,6 +28,15 @@
 <link rel="stylesheet" href="/css/project-back-to-top.css?v=20261208">
 <script src="/js/project-back-to-top.js?v=20261208" defer></script>
   <script src="/js/projects/usados-copados.js?v=mockup-viewer-20261014" defer></script>
+
+<style>
+@media (max-width: 650px) {
+  footer.case-footer { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; column-gap:12px; row-gap:10px; }
+  footer.case-footer > a:first-child { grid-column:1; grid-row:1; justify-self:start; }
+  footer.case-footer > a:last-child { grid-column:2; grid-row:1; justify-self:end; }
+  footer.case-footer > span { grid-column:1 / -1; grid-row:2; width:100%; text-align:center; }
+}
+</style>
 </head>
 <body class="case-study usados-copados">
   <a class="skip-link" href="#main">Skip to content</a>

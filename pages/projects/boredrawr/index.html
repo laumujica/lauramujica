@@ -36,6 +36,15 @@
 <meta name="twitter:description" content="An independent branding project by Laura Mujica, expanded into a bilingual web app through design judgment and AI-assisted development.">
 <meta name="twitter:image" content="https://lauramujica.com/img/projects/boredrawr/social-en.png">
 <meta name="twitter:image:alt" content="Boredrawr: Stop searching for inspo. Start making. Orange, black and white brand artwork.">
+
+<style>
+@media (max-width: 650px) {
+  footer.footer { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; column-gap:12px; row-gap:10px; }
+  footer.footer > a:first-child { grid-column:1; grid-row:1; justify-self:start; }
+  footer.footer > a:last-child { grid-column:2; grid-row:1; justify-self:end; }
+  footer.footer > span { grid-column:1 / -1; grid-row:2; width:100%; text-align:center; }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
