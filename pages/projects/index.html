@@ -124,10 +124,11 @@
       grid-template-columns: 1fr;
     }
     #projects .proj-card-image {
-      width: 160px;
-      height: 160px;
+      width: min(200px, calc(100% - 2.5rem));
+      height: auto;
       aspect-ratio: 1 / 1;
       justify-self: center;
+      margin-bottom: 1.25rem;
     }
   }
 </style>

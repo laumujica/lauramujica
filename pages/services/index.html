@@ -255,6 +255,14 @@
           max-width: 520px;
         }
       }
+      @media (max-width: 640px) {
+        #services .tools-stack .tools-row { display:flex; flex-wrap:wrap; }
+        #services .tools-stack .tool-pill { flex:0 0 auto; }
+        #services .service-ai .svc-tag:nth-child(1) { order:1; }
+        #services .service-ai .svc-tag:nth-child(3) { order:2; }
+        #services .service-ai .svc-tag:nth-child(2) { order:3; }
+        #services .service-ai .svc-tag:nth-child(4) { order:4; }
+      }
       @media (max-width: 600px) {
         #services .service-row.service-featured {
           padding: 1rem 1.25rem;
@@ -359,7 +367,7 @@
               </div>
             </div>
           </article>
-          <article class="service-row service-featured">
+          <article class="service-row service-featured service-ai">
             <div class="svc-content">
               <h2 class="svc-name">AI &amp; Creative Process Optimization</h2>
               <p class="svc-desc">A structured review of creative workflows to identify repetitive tasks, bottlenecks and gaps, followed by practical improvements through clearer documentation, better use of digital tools, and AI where useful.</p>
