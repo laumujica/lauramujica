@@ -95,6 +95,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 /* ---------- Hero ---------- */
 .hero{padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero-topline{display:flex;justify-content:space-between;align-items:baseline;gap:16px;color:var(--muted);font-size:.95rem}.hero-year{flex:none}
 .crumb{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;color:var(--muted);font-size:.95rem;margin-bottom:28px}
 .crumb strong{color:var(--text);font-weight:600}
 .crumb .sep{color:var(--faint)}
@@ -387,9 +388,9 @@ td{color:var(--muted)}
   <!-- ================= HERO ================= -->
   <section class="hero on-sky">
     <div class="wrap">
+      <div class="hero-topline"><p class="crumb"><strong>Selected work</strong><span class="sep">/</span><span>Decision-Support Tool · Workflow Design</span></p><span class="hero-year">2026</span></div>
       <div class="hero-grid">
         <div>
-          <p class="crumb"><strong>Selected work</strong><span class="sep">/</span><span>Workflow design &amp; internal tool</span><span class="sep">/</span><span>2026</span></p>
           <h1>Variant Reconciliation System</h1>
           <p class="lede">A review tool that turns multiple page versions into a clear set of content decisions.</p>
           <p class="intro">A client needed to turn AI-generated page images into an editable printed book. My initial audit revealed competing versions and decisions to resolve before production. I designed a review process, defined the interface and directed its AI-assisted development. The public demo uses fictional content to protect the client's material.</p>
@@ -779,5 +780,19 @@ td{color:var(--muted)}
 })();
 </script>
 <button class="project-back-to-top project-back-to-top--vrs" type="button" aria-label="Back to top" title="Back to top"></button>
+<script>
+(function(){
+  var button = document.querySelector('.project-back-to-top--vrs');
+  var footer = document.querySelector('.site-footer');
+  if (!button || !footer) return;
+  function keepAboveFooter(){
+    var overlap = Math.max(0, window.innerHeight - footer.getBoundingClientRect().top);
+    button.style.bottom = (20 + overlap) + 'px';
+  }
+  window.addEventListener('scroll', keepAboveFooter, {passive:true});
+  window.addEventListener('resize', keepAboveFooter);
+  keepAboveFooter();
+})();
+</script>
 </body>
 </html>
