@@ -1,3 +1,4 @@
+:root{--portfolio-yellow:#F5D052}
 /* Shared case-study mobile navigation. Desktop layouts are unchanged. */
 .project-menu-toggle,.project-menu-overlay{display:none}
 .project-menu-overlay[hidden]{display:none!important}
@@ -120,7 +121,7 @@
   .project-menu-links a:hover,.project-menu-links a[aria-current="page"]{opacity:1}
   .project-menu-links a[aria-current="page"]{
     text-decoration:underline;
-    text-decoration-color:#F5D052;
+    text-decoration-color:var(--portfolio-yellow);
     text-decoration-thickness:3px;
     text-underline-offset:7px;
   }

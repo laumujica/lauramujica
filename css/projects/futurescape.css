@@ -1,5 +1,5 @@
 @font-face{font-family:Syne;src:url('/fonts/Syne-VariableFont_wght.ttf') format('truetype');font-weight:400 800;font-display:swap}
-.futurescape{--ink:#211269;--muted:#554d86;--paper:#f3f0fc;--acid:#f5ed41;color:var(--ink);background:var(--paper);font-family:Inter,Arial,sans-serif;line-height:1.6;overflow-x:clip}
+.futurescape{--ink:#211269;--muted:#554d86;--paper:#f3f0fc;--acid:var(--portfolio-yellow);color:var(--ink);background:var(--paper);font-family:Inter,Arial,sans-serif;line-height:1.6;overflow-x:clip}
 .futurescape ::selection{background:var(--acid);color:var(--ink)}
 .futurescape main{overflow-x:clip}
 .futurescape .case-container{width:min(1280px,calc(100% - 96px))}
