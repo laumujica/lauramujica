@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Teko:wght@300;400&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/case-study.css?v=footer-inter-20261013">
-<link rel="stylesheet" href="/css/projects/bavarus.css?v=20261211-redesign1">
+<link rel="stylesheet" href="/css/projects/bavarus.css?v=20261211-layout2">
 <link rel="stylesheet" href="/css/project-mobile-nav.css?v=20261014-responsive2">
 <script src="/js/project-mobile-nav.js?v=20261014-responsive2" defer></script>
 <link rel="stylesheet" href="/css/project-back-to-top.css?v=20261208">
@@ -71,7 +71,7 @@
         <div><dt>Type</dt><dd>Independent brand project</dd></div>
       </dl>
     </div>
-    <div class="hero-mark" aria-hidden="true"><span class="chev"></span></div>
+    <div class="hero-placeholder" aria-hidden="true"></div>
   </div>
 </section>
 
@@ -118,19 +118,21 @@
   <div class="case-container">
     <p class="label">03 — Target Audience</p>
     <h2 id="t-aud">Who is Bavarus for</h2>
-    <div class="split audience-layout">
-      <div class="asset-placeholder asset-photo" role="img" aria-label="Placeholder for the target audience car interior photograph"><span>Image placeholder</span><strong>Target audience · car interior</strong></div>
-      <div>
-      <div class="cards">
-        <div class="card"><p class="eyebrow">Age range</p><h3>30 – 65</h3></div>
-        <div class="card"><p class="eyebrow">Occupation</p><h3>Founders, executives &amp; collectors</h3></div>
-        <div class="card"><p class="eyebrow">Vehicles</p><h3>German performance · American classics · Modern EVs</h3></div>
+    <div class="audience-layout">
+      <div class="audience-visual">
+        <div class="asset-placeholder asset-photo" role="img" aria-label="Placeholder for the target audience car interior photograph"><span>Image placeholder</span><strong>Target audience · car interior</strong></div>
+        <div class="audience-archetype"><p class="eyebrow">Archetype</p><h3>The discerning owner</h3></div>
       </div>
-      <h3 style="margin-top:32px;font-size:1.1rem;letter-spacing:.18em;color:var(--text);font-weight:600">Core values</h3>
-      <ul class="tags"><li>Time efficiency</li><li>Discretion</li><li>Craftsmanship</li><li>Quiet status</li></ul>
-      <p class="eyebrow" style="margin-top:36px">Archetype</p>
-      <h3 style="font-size:2.4rem">The discerning owner</h3>
-      <blockquote class="quote" style="font-size:clamp(1.5rem,3.5vw,2.2rem);text-transform:none;font-family:var(--body);font-weight:400;font-style:italic;margin-bottom:0">“I'm not just a customer here. I'm known.”</blockquote>
+      <div class="audience-info">
+        <p class="eyebrow audience-profile">Profile</p>
+        <div class="audience-cards">
+          <div class="card"><p class="eyebrow">Age range</p><h3>30 – 65</h3></div>
+          <div class="card"><p class="eyebrow">Occupation</p><h3>Founders, executives &amp; collectors</h3></div>
+          <div class="card audience-vehicles"><p class="eyebrow">Vehicles</p><h3>German performance · American classics · Modern EVs</h3></div>
+        </div>
+        <h3 class="audience-values-title">Core values</h3>
+        <ul class="tags"><li>Time efficiency</li><li>Discretion</li><li>Craftsmanship</li><li>Quiet status</li></ul>
+        <blockquote class="audience-quote">“I'm not just a customer here. I'm known.”</blockquote>
       </div>
     </div>
   </div>
@@ -194,14 +196,14 @@
       <span class="arrow" aria-hidden="true">›</span>
       <div class="card"><p class="eyebrow">03 — Linguistic root</p><h3>Latin · Latinus / Latium</h3><p>I explored Latin forms as part of the research, looking for a distinctive name with a strong sound and a connection to the region.</p></div>
     </div>
-    <p class="eyebrow" style="margin-top:40px">Word transformation</p>
-    <p class="shift">
-      <span><small>Region · English</small>Bavaria</span><span aria-hidden="true">›</span>
-      <span><small>Adjective · Spanish</small>Bávaro</span><span aria-hidden="true">›</span>
-      <span class="last"><small>Adjective · Latin</small>Bavarus</span>
-    </p>
-    <p style="margin-top:24px">The resulting name connects the brand to this research and the premium character I wanted it to convey.</p>
-    <div class="naming-result"><img src="/img/projects/bavarus/claude-logo-full.webp" width="782" height="284" alt="Bavarus, premium car detail" loading="lazy"><ul class="tags"><li>Precise</li><li>Curated</li><li>Exclusive</li></ul></div>
+    <div class="naming-lower">
+      <div class="naming-transformation">
+        <p class="eyebrow">Word transformation</p>
+        <p class="shift"><span><small>Region · English</small>Bavaria</span><span aria-hidden="true">›</span><span><small>Adjective · Spanish</small>Bávaro</span><span aria-hidden="true">›</span><span class="last"><small>Adjective · Latin</small>Bavarus</span></p>
+        <p>The resulting name connects the brand to this research and the premium character I wanted it to convey.</p>
+      </div>
+      <div class="naming-result"><p class="eyebrow">The result</p><img src="/img/projects/bavarus/claude-logo-full.webp" width="782" height="284" alt="Bavarus, premium car detail" loading="lazy"><ul class="tags"><li>Precise</li><li>Curated</li><li>Exclusive</li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -242,11 +244,12 @@
   <div class="case-container">
     <p class="label">10 — Construction</p>
     <h2 id="t-sys">Logo grid</h2>
-    <div class="two">
+    <div class="two construction-grid">
       <div>
         <p class="eyebrow">Proportional grid · base unit X = stroke width</p>
         <div class="asset-placeholder asset-diagram" role="img" aria-label="Placeholder for Logo construction"><span>Image placeholder</span><strong>Logo construction</strong></div>
         <p style="font-size:1rem">Dashed box: clear space = 1X on all sides. No text or graphic element may enter this zone.</p>
+        <div class="construction-clear"><p class="eyebrow">Applied clear space — on background</p><div class="asset-placeholder asset-clear" role="img" aria-label="Placeholder for applied logo clear space example"><span>Image placeholder</span><strong>Applied clear space</strong></div></div>
       </div>
       <div>
         <p class="eyebrow">Measurement reference</p>
@@ -271,12 +274,17 @@
       </div>
     </div>
 
-    <p class="label" style="margin-top:80px">11 — Visual Identity</p>
-    <h2>Color &amp; typography</h2>
-    <div class="two">
+  </div>
+</section>
+
+<section id="color-type" aria-labelledby="t-color-type">
+  <div class="case-container">
+    <p class="label">11 — Visual Identity</p>
+    <h2 id="t-color-type">Color &amp; typography</h2>
+    <div class="two color-type-grid">
       <div>
         <p class="eyebrow">Color system</p>
-        <div class="sw" style="margin-top:8px">
+        <div class="sw brand-swatches">
           <div><i style="background:#0B0D10"></i><b>Automotive Black</b><span>#0B0D10<br>Deep, premium void. Primary background.</span></div>
           <div><i style="background:#009BDD"></i><b>Bavarus Blue</b><span>#009BDD<br>High-visibility contrast. Brand accent.</span></div>
           <div><i style="background:#FFFFFF"></i><b>Clinical White</b><span>#FFFFFF<br>Negative space &amp; grid lines.</span></div>
@@ -336,3 +344,4 @@
 <button class="project-back-to-top project-back-to-top--bavarus" type="button" aria-label="Back to top" title="Back to top"></button>
 </body>
 </html>
+
