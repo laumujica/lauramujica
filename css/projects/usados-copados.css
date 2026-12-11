@@ -247,7 +247,9 @@
   .prototype-action { justify-content: flex-start; }
   .prototype-overview { width: 100%; height: auto; }
   .prototype-flow-image, .prototype-flow-image img { height: auto; }
-  .prototype-interactive { width: min(390px, 100%); height: min(620px, 82vh); min-height: 500px; justify-self: center; }
+  .prototype-interactive { width: min(100%, 350px); height: auto; min-height: 0; justify-self: center; }
+  .prototype-embed { width: 100%; max-width: 100%; height: auto; aspect-ratio: 9 / 16; }
+  .prototype-embed iframe { position: absolute; inset: 0; transform: none; }
   .zoom-link::after, .image-tab-link::after { opacity: 1; font-size: .56rem; }
   .image-viewer__toolbar { align-items: flex-start; padding: 12px; }
   .image-viewer__toolbar > span { display: none; }
@@ -264,4 +266,4 @@
 }
 
 /* Match the existing image-zoom affordance without obscuring the button label. */
-.reflection-resources .resource-link.zoom-link::after{bottom:calc(100% + 8px);right:12px;background:var(--ink);color:#fff}
+.reflection-resources .resource-link.zoom-link::after{content:none}
