@@ -289,3 +289,23 @@ body.bavarus{font-size:1rem;line-height:1.6}
   .brand-swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:400px){#audience .audience-cards{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}#audience .audience-cards .card{padding:12px}.bavarus .case-contents a{padding:8px 12px}}
+
+/* Concept Overview: proportions from Bavarus PDF page 2. */
+.bavarus main #concept{padding:0}
+#concept .concept-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(600px,70.8vw,1000px)}
+#concept .concept-copy{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(64px,10vw,150px);min-width:0;padding:clamp(42px,5.4vw,78px) clamp(30px,4.2vw,64px) clamp(42px,5.4vw,78px) clamp(24px,6.1vw,88px)}
+#concept .concept-intro{min-width:0}
+#concept .concept-intro .label{margin-bottom:clamp(22px,2.5vw,36px)}
+#concept .concept-intro h2{margin:0;line-height:1.02}
+#concept .concept-intro .lead{max-width:39ch;margin:clamp(24px,3.8vw,54px) 0 0}
+#concept .concept-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.7vw,24px)}
+#concept .concept-stats .card{min-width:0}
+#concept .concept-media{width:100%;height:100%;min-height:0;aspect-ratio:auto;border:0}
+@media(max-width:700px){
+  #concept .concept-layout{grid-template-columns:minmax(0,1fr);min-height:0}
+  #concept .concept-copy{gap:48px;padding:48px var(--pad)}
+  #concept .concept-intro .label{margin-bottom:22px}
+  #concept .concept-intro .lead{margin-top:24px}
+  #concept .concept-media{height:auto;aspect-ratio:4/3}
+}
+@media(max-width:400px){#concept .concept-stats .card{padding:16px 12px}#concept .concept-stats .stat{font-size:.85rem}}
