@@ -487,3 +487,24 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #brand .pr article{min-height:clamp(290px,30vw,360px)}
 #brand .pr .tag{color:var(--foundation-caption)}
 @media(max-width:700px){#brand .pr article{min-height:0}}
+
+/* Exploration and visual identity, following the original presentation. */
+@font-face{font-family:"Viking Hell";src:url("/fonts/Viking-Hell.otf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+#process .cards{border-top:1px solid var(--line)}
+#process .logo-card.final{border-top:0;border-left:3px solid var(--blue)}
+@media(min-width:481px){#process .logo-card:nth-child(3){border-right:0}}
+#color-type .color-type-grid{align-items:stretch}
+#color-type .color-type-grid>div:first-child{display:flex;flex-direction:column;padding-bottom:20px}
+#color-type .color-type-grid>div>.eyebrow,#color-type .usage-ratio>.eyebrow{color:var(--text)}
+#color-type .swatch-hex{color:var(--blue-a11y)}
+#color-type .type-s>.eyebrow{color:var(--blue-a11y)}
+#color-type .type-s>p:not(.eyebrow){color:var(--text)}
+#color-type .viking-specimen{color:var(--white);font-family:"Viking Hell",var(--display);font-weight:400}
+#color-type .viking-display{font-size:clamp(2.4rem,4vw,3.5rem);line-height:1}
+#color-type .viking-alphabet{display:flex;flex-wrap:wrap;gap:0 .04em;margin-top:10px;font-size:clamp(.85rem,1.3vw,1.1rem);line-height:1.35;color:var(--text)}
+#color-type .usage-ratio{margin-top:auto;padding-top:clamp(36px,5vw,64px)}
+#color-type .usage-values{font-size:1rem;margin:8px 0 0}
+@media(max-width:900px){
+  #color-type .usage-ratio{margin-top:0;padding-top:36px}
+  #color-type .color-type-grid>div:first-child{padding-bottom:0}
+}
