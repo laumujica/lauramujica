@@ -553,3 +553,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
 @media(min-width:901px){#naming .naming-result .tags{margin-top:clamp(64px,7vw,82px)}}
 @media(max-width:900px){.apps figure.tall>.application-image{aspect-ratio:4 / 3}}
 @media(max-width:700px){.hero-art{width:min(100%,216px)}}
+
+/* Original identity artwork and staff image alignment. */
+#identity .identity-diagram{display:block;width:100%;height:auto;margin-top:clamp(32px,4vw,52px)}
+.apps figure>.application-image .staff-image{object-position:35% center}
