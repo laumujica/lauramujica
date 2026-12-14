@@ -429,3 +429,23 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #naming .naming-step-label{position:relative;width:0;height:1.3em;justify-self:center}
   #naming .naming-step-label>span{position:absolute;top:0;left:0;transform:translateX(-50%);white-space:nowrap}
 }
+
+/* Reading rhythm and case-study refinements. */
+.bavarus main :is(p,h1,h2,h3,dd,li){text-wrap:pretty}
+#audience .audience-quote{background:color-mix(in srgb,var(--bg) 94%,var(--blue));border:1px solid color-mix(in srgb,var(--bg) 70%,var(--blue));padding:clamp(24px,3vw,40px);font:italic 400 clamp(1.15rem,1.65vw,1.5rem)/1.45 var(--body);color:var(--white)}
+#audience .audience-quote::before{content:"“";display:block;color:var(--blue);font:800 3.4rem/.8 var(--display);margin-bottom:20px}
+.bavarus main #manifesto{padding:clamp(38px,4vw,56px) 0}
+#manifesto .manifesto-composition{position:relative;isolation:isolate;overflow:hidden;min-height:0;padding:clamp(20px,3vw,42px) 0;gap:0}
+#manifesto .manifesto-composition::before{content:"BAVARUS";position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);font:800 clamp(6rem,22vw,19rem)/1 var(--display);letter-spacing:.02em;color:var(--blue);opacity:.045;white-space:nowrap;pointer-events:none}
+#manifesto .manifesto-mark{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2vw,28px);width:100%;margin-bottom:clamp(22px,3vw,36px)}
+#manifesto .manifesto-mark::before,#manifesto .manifesto-mark::after{content:"";width:clamp(35px,5vw,70px);height:1px;background:var(--blue)}
+#manifesto .manifesto-mark .chev{font-size:clamp(4.4rem,7vw,6rem);margin:0;flex:none}
+#manifesto .manifesto-text{font-size:clamp(2.2rem,5.3vw,4.7rem);max-width:22ch;margin:0 auto clamp(22px,3vw,36px)}
+#manifesto .manifesto-text em{color:var(--blue)}
+#manifesto .manifesto-caption{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2vw,28px);margin:0;font-size:clamp(.75rem,1vw,1rem);color:var(--text)}
+#manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{content:"";width:clamp(34px,8vw,120px);height:1px;background:var(--text);opacity:.65;flex:none}
+@media(max-width:700px){
+  #manifesto .manifesto-composition{padding:28px 0}
+  #manifesto .manifesto-caption{letter-spacing:.1em;gap:12px}
+  #manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{width:clamp(16px,5vw,36px)}
+}
