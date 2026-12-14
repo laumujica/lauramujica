@@ -389,3 +389,25 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #naming .naming-step{gap:6px}
   #naming .naming-step-arrow{font-size:2rem;transform:rotate(90deg);justify-self:start;margin-left:12px}
 }
+
+/* Naming reference: shared label and word baselines with centered chevrons. */
+#naming .case-container>.eyebrow{color:var(--text)}
+#naming .naming-steps{grid-template-rows:auto auto;align-items:center;row-gap:12px;column-gap:clamp(12px,1.6vw,24px)}
+#naming .naming-step{display:contents}
+#naming .naming-step-label{grid-row:1;align-self:end}
+#naming .naming-word{grid-row:2;align-self:center}
+#naming .naming-step:nth-of-type(1) .naming-step-label,#naming .naming-step:nth-of-type(1) .naming-word{grid-column:1}
+#naming .naming-step:nth-of-type(2) .naming-step-label,#naming .naming-step:nth-of-type(2) .naming-word{grid-column:3}
+#naming .naming-step:nth-of-type(3) .naming-step-label,#naming .naming-step:nth-of-type(3) .naming-word{grid-column:5}
+#naming .naming-step-arrow{grid-row:2;align-self:center;justify-self:center;font-size:0;width:clamp(18px,1.8vw,25px);height:clamp(28px,2.8vw,38px);margin:0;background:var(--blue);clip-path:polygon(0 0,48% 0,100% 50%,48% 100%,0 100%,52% 50%)}
+#naming .flow .arrow{padding:0;font-size:0;width:clamp(22px,2.2vw,32px);height:clamp(34px,3.4vw,48px);background:var(--blue);clip-path:polygon(0 0,48% 0,100% 50%,48% 100%,0 100%,52% 50%);justify-self:center}
+#naming .flow{column-gap:clamp(12px,2vw,28px)}
+#naming .flow .card{align-self:stretch}
+@media(max-width:900px){
+  #naming .flow{row-gap:12px}
+}
+@media(max-width:600px){
+  #naming .naming-steps{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+  #naming .naming-step{display:flex;gap:6px}
+  #naming .naming-step-arrow{width:20px;height:30px;align-self:flex-start;margin-left:12px}
+}
