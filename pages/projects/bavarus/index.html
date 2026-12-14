@@ -32,7 +32,7 @@
 #concept{overflow-x:clip}
 #concept .concept-photo{position:relative;min-width:0;isolation:isolate;overflow:hidden}
 #concept .concept-photo::after{content:"";position:absolute;inset:1px 0 0 1px;background:#0878ab;opacity:.28;mix-blend-mode:color;pointer-events:none}
-#concept .concept-photo .concept-media{width:100%;height:100%;object-fit:cover;object-position:left center;filter:grayscale(1)}
+#concept .concept-photo .concept-media{width:100%;height:100%;object-fit:cover;object-position:25% center;filter:grayscale(1)}
 @media(min-width:701px){#concept .concept-photo{width:calc(100% + max(var(--pad), (100vw - var(--max)) / 2 + var(--pad)))}}
 @media(max-width:700px){#concept .concept-photo .concept-media{height:auto;aspect-ratio:4/3}}
 #reflection .reflection-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.75fr);gap:clamp(32px,5vw,72px);align-items:center;margin-top:24px}
