@@ -425,3 +425,8 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #naming .naming-step{display:flex;gap:6px}
   #naming .naming-step-arrow{width:20px;height:30px;align-self:flex-start;margin-left:12px;transform:rotate(90deg)}
 }
+
+/* Keep the naming sequence compact and clear of the result column. */
+@media(min-width:901px){
+  #naming .naming-steps{width:min(100%, max(86%, 390px))}
+}
