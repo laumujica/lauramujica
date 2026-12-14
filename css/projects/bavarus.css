@@ -474,3 +474,10 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #brand .pr article{min-height:clamp(260px,27vw,320px)}
 #brand .pr article>.n{position:static;align-self:flex-end;font-size:3rem;line-height:1}
 @media(max-width:700px){#brand .pr article{min-height:0}}
+
+/* Brand voice: compact traits and examples styled like the reference. */
+#voice .pr article{min-height:0}
+#voice .messages-heading{margin-top:48px;font-size:1.2rem;letter-spacing:.18em;font-weight:600;color:var(--text)}
+#voice .msg{background:var(--surface);border:1px solid color-mix(in srgb,var(--blue) 30%,var(--bg));padding:22px}
+#voice .msg .eyebrow{color:var(--blue-a11y);margin:0}
+#voice .msg p:not(.eyebrow){max-width:42ch;margin:.5em 0 0}
