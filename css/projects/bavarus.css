@@ -557,3 +557,20 @@ body.bavarus{font-size:1rem;line-height:1.6}
 /* Original identity artwork and staff image alignment. */
 #identity .identity-diagram{display:block;width:100%;height:auto;margin-top:clamp(32px,4vw,52px)}
 .apps figure>.application-image .staff-image{object-position:35% center}
+
+/* Final adjustments to the Bavarus case study. */
+.bavarus .hero{padding-top:clamp(60px,7vw,96px);padding-bottom:clamp(60px,7vw,96px)}
+.bavarus .meta{width:min(100%,420px)}
+.bavarus .meta div{padding:8px 0}
+@media(min-width:701px){
+  #concept .concept-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);min-height:clamp(500px,52vw,740px)}
+  #concept .concept-copy{gap:clamp(40px,5vw,70px)}
+}
+#brand .pr .n{opacity:.27}
+#manifesto .manifesto-caption{font-size:clamp(.8rem,1.15vw,1rem);gap:clamp(12px,2vw,28px)}
+#manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{width:clamp(12px,6vw,90px);flex:0 1 clamp(12px,6vw,90px)}
+#naming .naming-lower{border-block:0}
+#naming .naming-transformation,#naming .naming-result{padding-bottom:0}
+.apps figure>.application-image .staff-image{transform:scale(1.012);transform-origin:center bottom}
+.apps figure>.application-image .member-kit-image{object-position:35% center}
+@media(max-width:480px){#manifesto .manifesto-caption{font-size:.75rem;letter-spacing:.1em;gap:12px}}
