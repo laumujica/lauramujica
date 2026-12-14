@@ -533,3 +533,11 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #audience .audience-quote{background:var(--surface)}
 #reflection .project-resource--primary{background:var(--blue);border-color:var(--blue);color:var(--bg)}
 #reflection .project-resource--primary:hover{background:transparent;border-color:var(--blue-a11y);color:var(--blue-a11y)}
+
+/* Original Bavarus assets and closing refinements. */
+.hero-art{display:block;width:min(100%,420px);height:auto;justify-self:center}
+#applications .application-note strong{color:inherit}
+#manifesto{--manifesto-caption-gray:#a2adb9}
+#manifesto .manifesto-caption{color:var(--manifesto-caption-gray)}
+#reflection .project-resource:not(.project-resource--primary):hover{background:var(--white);border-color:var(--white);color:var(--bg)}
+@media(max-width:700px){.hero-art{width:min(100%,260px)}}
