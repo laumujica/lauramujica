@@ -317,3 +317,58 @@ body.bavarus{font-size:1rem;line-height:1.6}
 .project-facts dd{margin:0;color:var(--white);font:500 1rem/1.5 var(--body)}
 @media(max-width:700px){.project-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}}
 @media(max-width:360px){.project-facts{grid-template-columns:1fr}}
+
+/* Bavarus: spacing and alignment based on the original presentation. */
+#shift .lead{margin:22px 0 0;max-width:72ch}
+#shift .cmp{margin-top:clamp(32px,4vw,54px)}
+#shift .cmp th,#shift .cmp td{padding:clamp(18px,2.1vw,28px) 20px}
+#audience .audience-layout{margin-top:clamp(32px,4vw,52px)}
+#audience .audience-visual .asset-photo{aspect-ratio:1}
+#audience .audience-cards{gap:14px}
+#audience .audience-info{gap:0}
+#audience .audience-quote{margin-top:auto}
+#manifesto .manifesto-composition{min-height:clamp(400px,46vw,650px);display:flex;flex-direction:column;align-items:center;justify-content:center}
+#brand .pr,#voice .pr{margin-top:clamp(32px,4vw,52px)!important}
+#brand .pr article{min-height:clamp(350px,35vw,470px)}
+#brand .pr .tag{margin-top:auto}
+#voice .pr article{min-height:clamp(200px,20vw,260px)}
+#voice .msgs{margin-top:24px}
+#naming .flow{margin-top:32px}
+#naming .flow .card{padding:clamp(24px,3vw,40px) 20px}
+#naming .naming-lower{margin-top:clamp(32px,4vw,52px)}
+#naming .naming-transformation,#naming .naming-result{padding-top:clamp(28px,3vw,42px);padding-bottom:clamp(28px,3vw,42px)}
+#identity .asset-diagram{margin-top:clamp(32px,4vw,52px);aspect-ratio:16/8}
+#process .cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(32px,4vw,52px)}
+#process .logo-card{border-top:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent;min-width:0}
+#process .logo-card:first-child{border-left:1px solid var(--line)}
+#process .logo-card.final{border-top:3px solid var(--blue);background:var(--surface)}
+#process .logo-card .stage{flex:1;min-height:180px}
+#system .construction-grid,#color-type .color-type-grid{margin-top:clamp(32px,4vw,52px)}
+#system .construction-grid>div,#color-type .color-type-grid>div{min-width:0}
+#system .construction-clear{margin-top:clamp(36px,4vw,56px)}
+#color-type .brand-swatches{margin-top:24px}
+#summary .summary{margin-top:clamp(32px,4vw,52px);gap:0}
+#summary .summary .card{border:1px solid var(--line);padding:clamp(22px,3vw,40px)}
+#summary .summary .card:nth-child(2),#summary .summary .card:nth-child(3){border-color:var(--blue);background:var(--surface)}
+#summary .summary .card:nth-child(1),#summary .summary .card:nth-child(4){background:transparent}
+@media(max-width:900px){
+  #brand .pr article{min-height:290px}
+  #process .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #process .logo-card:nth-child(3){border-left:1px solid var(--line)}
+  #naming .flow .card{padding:24px 20px}
+}
+@media(max-width:700px){
+  #shift .cmp th,#shift .cmp td{padding:16px}
+  #audience .audience-quote{margin-top:28px}
+  #manifesto .manifesto-composition{min-height:0;padding:64px 0}
+  #brand .pr article,#voice .pr article{min-height:0}
+  #process .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #process .logo-card{padding:18px}
+  #process .logo-card .stage{min-height:120px}
+  #summary .summary .card{padding:24px}
+}
+@media(max-width:480px){
+  #process .cards{grid-template-columns:1fr}
+  #process .logo-card{border-left:1px solid var(--line)}
+  #summary .summary{grid-template-columns:1fr}
+}
