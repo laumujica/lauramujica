@@ -372,3 +372,20 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #process .logo-card{border-left:1px solid var(--line)}
   #summary .summary{grid-template-columns:1fr}
 }
+
+/* Naming: the word transformation follows the reference's visual progression. */
+#naming .naming-transformation>.eyebrow{color:var(--text)}
+#naming .naming-steps{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);align-items:end;gap:clamp(8px,1vw,16px);margin:clamp(28px,3vw,42px) 0}
+#naming .naming-step{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+#naming .naming-step-label{font:600 .88rem/1.3 var(--display);letter-spacing:.13em;color:var(--blue-a11y);text-transform:uppercase}
+#naming .naming-word{font:800 clamp(1.6rem,2.6vw,2.4rem)/1 var(--display);color:#a2adb9}
+#naming .naming-step:nth-of-type(2) .naming-word{color:#c9d0d8}
+#naming .naming-step:nth-of-type(3) .naming-word{color:var(--blue-a11y)}
+#naming .naming-step-arrow{font:800 2.5rem/1 var(--display);color:var(--blue-a11y)}
+#naming .naming-transformation>p:last-child{border-top:1px solid var(--line);padding-top:clamp(20px,2vw,28px)}
+#naming .naming-logo-placeholder{width:100%;min-height:130px;margin:14px 0;aspect-ratio:2.7/1}
+@media(max-width:600px){
+  #naming .naming-steps{grid-template-columns:minmax(0,1fr);align-items:start;gap:8px}
+  #naming .naming-step{gap:6px}
+  #naming .naming-step-arrow{font-size:2rem;transform:rotate(90deg);justify-self:start;margin-left:12px}
+}
