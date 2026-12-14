@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="/img/Favicon.png">
-<title>Bavarus | Naming &amp; Brand System</title>
+<title>Bavarus | Naming &amp; Brand Identity</title>
 <meta name="description" content="Bavarus: a client identity project combining strategy, naming and visual design for an automotive detailing brand.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +23,7 @@
 /* Lighter surfaces keep the highlighted cards distinct from the textured background. */
 #concept .concept-stats .card,#voice .msg,#naming .flow .card:nth-of-type(2),#process .sw > div{background:#26323e}
 #concept .concept-stats .stat,#voice .msg p:not(.eyebrow),#naming .flow .card:nth-of-type(2)>h3+p,#process .sw span{color:#edf2f7}
+#brand .pr .tag{color:var(--blue)}
 #concept .concept-stats .stat{font-family:var(--body);font-weight:500;letter-spacing:0;text-transform:none;line-height:1.4}
 #audience .audience-quote::before{margin-bottom:6px}
 #process .logo-card .stage{flex:0 0 clamp(180px,20vw,280px)}
@@ -30,7 +31,7 @@
 #color-type .usage-values span:nth-child(2){color:var(--blue-a11y)}
 #concept{overflow-x:clip}
 #concept .concept-photo{position:relative;min-width:0;isolation:isolate;overflow:hidden}
-#concept .concept-photo::after{content:"";position:absolute;inset:0;background:#0878ab;opacity:.28;mix-blend-mode:color;pointer-events:none}
+#concept .concept-photo::after{content:"";position:absolute;inset:1px 0 0 1px;background:#0878ab;opacity:.28;mix-blend-mode:color;pointer-events:none}
 #concept .concept-photo .concept-media{width:100%;height:100%;object-fit:cover;object-position:left center;filter:grayscale(1)}
 @media(min-width:701px){#concept .concept-photo{width:calc(100% + max(var(--pad), (100vw - var(--max)) / 2 + var(--pad)))}}
 @media(max-width:700px){#concept .concept-photo .concept-media{height:auto;aspect-ratio:4/3}}
@@ -93,7 +94,7 @@
 <section class="hero" id="top" style="padding-bottom:clamp(52px,6vw,80px)">
   <div class="case-container hero-grid">
     <div>
-      <p class="label">Branding Identity System · 2024</p>
+      <p class="label">Naming &amp; Brand Identity · 2024</p>
       <h1 class="logo-h"><img class="lg" src="/img/projects/bavarus/hero_logo-slogan.webp" width="2048" height="707" alt="Bavarus — Premium Car Detail"></h1>
     </div>
     <img class="hero-art" src="/img/projects/bavarus/hero_grid_chevron.webp" width="979" height="980" alt="" aria-hidden="true">
