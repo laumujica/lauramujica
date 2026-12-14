@@ -17,6 +17,9 @@
 <script src="/js/project-back-to-top.js?v=20261208" defer></script>
 <script src="/js/projects/bavarus.js?v=20261214-footer" defer></script>
 <style>
+/* A subtle, monochrome grain generated in the browser. */
+.bavarus main{position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 15%,#101d29 0%,#0c141c 38%,#0b1118 100%)}
+.bavarus main::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:#fff;filter:url(#bavarus-grain);opacity:.09}
 #concept .concept-stats .stat{font-family:var(--body);font-weight:500;letter-spacing:0;text-transform:none;line-height:1.4}
 #audience .audience-quote::before{margin-bottom:6px}
 #process .logo-card .stage{flex:0 0 clamp(180px,20vw,280px)}
@@ -66,6 +69,7 @@
 
 
 <main id="main">
+<svg aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;overflow:hidden"><filter id="bavarus-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="8" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></svg>
 
 <!-- HERO -->
 <section class="hero" id="top" style="padding-bottom:clamp(52px,6vw,80px)">
