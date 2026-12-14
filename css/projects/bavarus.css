@@ -527,3 +527,9 @@ body.bavarus{font-size:1rem;line-height:1.6}
   .bavarus-footer-inner>a:last-child{grid-column:2;grid-row:1;justify-self:end}
   .bavarus-footer-inner>span{grid-column:1/-1;grid-row:2;text-align:center}
 }
+
+/* Project note, audience quote, and primary closing action. */
+#applications .application-note{max-width:none;color:var(--text)}
+#audience .audience-quote{background:var(--surface)}
+#reflection .project-resource--primary{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+#reflection .project-resource--primary:hover{background:transparent;border-color:var(--blue-a11y);color:var(--blue-a11y)}
