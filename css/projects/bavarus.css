@@ -460,3 +460,9 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #manifesto .manifesto-text{width:fit-content;max-width:100%}
 #manifesto .manifesto-caption{width:100%}
 #manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{height:2px}
+
+/* Matching rules around the chevron and the caption. */
+#manifesto .manifesto-mark::before,#manifesto .manifesto-mark::after,
+#manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{
+  width:clamp(16px,8vw,120px);height:2px;flex:0 1 clamp(16px,8vw,120px);background:var(--text);opacity:.65
+}
