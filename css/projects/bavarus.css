@@ -140,13 +140,6 @@ h1.logo-h img{width:min(100%,640px);height:auto}
 .stage-box{position:relative;border:2px dashed var(--blue-a11y);margin:24px 0;padding:0;background:var(--bg)}
 .stage-box .in{margin:6% 4%;outline:1px dashed var(--line)}
 .stage-box img{width:100%;height:auto}
-.mtable{width:100%;border-collapse:collapse}
-.mtable th,.mtable td{padding:10px 0;border-bottom:1px solid var(--line);text-align:left}
-.mtable td{text-align:right;font-family:var(--display);color:var(--blue-a11y);font-weight:700;letter-spacing:.1em}
-.minsz{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
-.minsz div{background:var(--surface);padding:20px;text-align:center}
-.minsz img{margin:0 auto 10px}
-.minsz b{display:block;font-family:var(--display);font-size:1.8rem;color:var(--blue-a11y)}
 .ratio{display:flex;height:16px;margin-top:12px;border:1px solid var(--line)}
 .ratio span:nth-child(1){flex:60;background:var(--bg)}.ratio span:nth-child(2){flex:20;background:var(--blue)}.ratio span:nth-child(3){flex:20;background:var(--white)}
 .type-s{background:var(--surface);padding:24px;margin-top:16px}
@@ -160,7 +153,6 @@ h1.logo-h img{width:min(100%,640px);height:auto}
 .apps figcaption b{color:var(--blue-a11y);margin-right:8px}
 .two{display:grid;gap:32px;grid-template-columns:1fr 1fr;align-items:start}
 @media (max-width:900px){.apps,.two{grid-template-columns:1fr}.apps .tall{grid-row:auto}}
-@media (max-width:480px){.minsz{grid-template-columns:1fr}}
 
 /* Portfolio header: same structure and styling as the other case studies. */
 @font-face{font-family:Syne;src:url('/fonts/Syne-VariableFont_wght.ttf') format('truetype');font-weight:400 800;font-display:swap}
@@ -257,9 +249,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
 .naming-result{border-left:1px solid var(--line);padding:26px 0 26px 28px;margin:0;align-content:start;justify-items:center;text-align:center}
 .naming-result .tags{justify-content:center}
 /* Construction and typography: two grounded columns like the reference. */
-.construction-grid,.color-type-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px)}
-.construction-clear{margin-top:32px}
-.asset-clear{aspect-ratio:16/5;min-height:100px;margin-top:14px}
+.color-type-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px)}
 .brand-swatches{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .brand-swatches div{background:transparent;padding:0;min-width:0}
 .brand-swatches i{height:clamp(80px,10vw,145px)}
@@ -272,7 +262,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
   .bavarus .hero-grid{grid-template-columns:1fr 1fr}
   #naming .flow{grid-template-columns:1fr}
   #naming .flow .arrow{transform:rotate(90deg);justify-self:center}
-  .construction-grid,.color-type-grid{grid-template-columns:1fr}
+  .color-type-grid{grid-template-columns:1fr}
   .color-type-grid>div+div{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}
 }
 @media(max-width:700px){
@@ -343,9 +333,8 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #process .logo-card:first-child{border-left:1px solid var(--line)}
 #process .logo-card.final{border-top:3px solid var(--blue);background:var(--surface)}
 #process .logo-card .stage{flex:1;min-height:180px}
-#system .construction-grid,#color-type .color-type-grid{margin-top:clamp(32px,4vw,52px)}
-#system .construction-grid>div,#color-type .color-type-grid>div{min-width:0}
-#system .construction-clear{margin-top:clamp(36px,4vw,56px)}
+#color-type .color-type-grid{margin-top:clamp(32px,4vw,52px)}
+#color-type .color-type-grid>div{min-width:0}
 #color-type .brand-swatches{margin-top:24px}
 #summary .summary{margin-top:clamp(32px,4vw,52px);gap:0}
 #summary .summary .card{border:1px solid var(--line);padding:clamp(22px,3vw,40px)}
@@ -430,3 +419,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
 @media(min-width:901px){
   #naming .naming-steps{width:min(100%, max(86%, 390px))}
 }
+
+/* Center the labels over the words without shifting the chevrons. */
+@media(min-width:901px){#naming .naming-step-label{justify-self:center;text-align:center}}
+@media(max-width:900px){#naming .naming-step{align-items:center}}
