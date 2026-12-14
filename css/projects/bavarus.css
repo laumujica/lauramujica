@@ -423,3 +423,9 @@ body.bavarus{font-size:1rem;line-height:1.6}
 /* Center the labels over the words without shifting the chevrons. */
 @media(min-width:901px){#naming .naming-step-label{justify-self:center;text-align:center}}
 @media(max-width:900px){#naming .naming-step{align-items:center}}
+
+/* Center each label on its word, without changing the grid tracks. */
+@media(min-width:901px){
+  #naming .naming-step-label{position:relative;width:0;height:1.3em;justify-self:center}
+  #naming .naming-step-label>span{position:absolute;top:0;left:0;transform:translateX(-50%);white-space:nowrap}
+}
