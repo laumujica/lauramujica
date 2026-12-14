@@ -436,7 +436,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #audience .audience-quote::before{content:"“";display:block;color:var(--blue);font:800 3.4rem/.8 var(--display);margin-bottom:20px}
 .bavarus main #manifesto{padding:clamp(38px,4vw,56px) 0}
 #manifesto .manifesto-composition{position:relative;isolation:isolate;overflow:hidden;min-height:0;padding:clamp(20px,3vw,42px) 0;gap:0}
-#manifesto .manifesto-composition::before{content:"BAVARUS";position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);font:800 clamp(6rem,22vw,19rem)/1 var(--display);letter-spacing:.02em;color:var(--blue);opacity:.045;white-space:nowrap;pointer-events:none}
+#manifesto .manifesto-composition::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100%,1000px);aspect-ratio:1340 / 281;background:url("/img/projects/bavarus/logo-no-chevron-blue.png") center / contain no-repeat;opacity:.04;pointer-events:none}
 #manifesto .manifesto-mark{display:flex;align-items:center;justify-content:center;gap:clamp(16px,2vw,28px);width:100%;margin-bottom:clamp(22px,3vw,36px)}
 #manifesto .manifesto-mark::before,#manifesto .manifesto-mark::after{content:"";width:clamp(35px,5vw,70px);height:1px;background:var(--blue)}
 #manifesto .manifesto-mark .chev{font-size:clamp(4.4rem,7vw,6rem);margin:0;flex:none}
