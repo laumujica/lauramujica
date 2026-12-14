@@ -411,3 +411,17 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #naming .naming-step{display:flex;gap:6px}
   #naming .naming-step-arrow{width:20px;height:30px;align-self:flex-start;margin-left:12px}
 }
+
+/* Naming: center each arrow in the actual gap between the words. */
+@media(min-width:901px){
+  #naming .naming-steps{grid-template-columns:max-content minmax(24px,1fr) max-content minmax(24px,1fr) max-content;column-gap:0}
+  #naming .naming-step-label{width:0;white-space:nowrap}
+}
+#naming .flow .card>.eyebrow{margin:0 0 18px}
+#naming .flow .card>h3{margin:0 0 14px}
+#naming .flow .card>h3+p{margin:0;line-height:1.6}
+@media(max-width:900px){
+  #naming .naming-steps{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+  #naming .naming-step{display:flex;gap:6px}
+  #naming .naming-step-arrow{width:20px;height:30px;align-self:flex-start;margin-left:12px;transform:rotate(90deg)}
+}
