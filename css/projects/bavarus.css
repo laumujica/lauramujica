@@ -574,3 +574,15 @@ body.bavarus{font-size:1rem;line-height:1.6}
 .apps figure>.application-image .staff-image{transform:scale(1.012);transform-origin:center bottom}
 .apps figure>.application-image .member-kit-image{object-position:35% center}
 @media(max-width:480px){#manifesto .manifesto-caption{font-size:.75rem;letter-spacing:.1em;gap:12px}}
+
+/* Hero spacing, concept statistics and the naming result. */
+.bavarus .hero{padding-bottom:clamp(20px,3vw,36px)}
+.project-facts{padding-bottom:clamp(60px,7vw,96px)}
+#concept .concept-stats{max-width:420px}
+#concept .concept-stats .card{padding:16px 18px}
+#concept .concept-stats .num{font-size:1.9rem}
+#concept .concept-stats .stat{font-size:.85rem}
+@media(min-width:901px){
+  #naming .naming-result img{margin-top:clamp(32px,3.5vw,41px)}
+  #naming .naming-result .tags{margin-top:clamp(32px,3.5vw,41px)}
+}
