@@ -466,3 +466,6 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{
   width:clamp(16px,8vw,120px);height:2px;flex:0 1 clamp(16px,8vw,120px);background:var(--text);opacity:.65
 }
+
+/* Short blue rules beside the manifesto chevron. */
+#manifesto .manifesto-mark::before,#manifesto .manifesto-mark::after{width:clamp(35px,5vw,60px);flex:0 0 clamp(35px,5vw,60px);height:2px;background:var(--blue);opacity:1}
