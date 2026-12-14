@@ -20,6 +20,9 @@
 /* A subtle, monochrome grain generated in the browser. */
 .bavarus main{position:relative;isolation:isolate;background:linear-gradient(to right,#101e2a 0%,#0b1119 55%,#090c10 100%)}
 .bavarus main::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:#fff;filter:url(#bavarus-grain);opacity:.09}
+/* Lighter surfaces keep the highlighted cards distinct from the textured background. */
+#concept .concept-stats .card,#voice .msg,#naming .flow .card:nth-of-type(2),#process .sw > div{background:#26323e}
+#concept .concept-stats .stat,#voice .msg p:not(.eyebrow),#naming .flow .card:nth-of-type(2)>h3+p,#process .sw span{color:#edf2f7}
 #concept .concept-stats .stat{font-family:var(--body);font-weight:500;letter-spacing:0;text-transform:none;line-height:1.4}
 #audience .audience-quote::before{margin-bottom:6px}
 #process .logo-card .stage{flex:0 0 clamp(180px,20vw,280px)}
@@ -228,7 +231,6 @@
       </div>
       <div class="naming-result"><p class="eyebrow">The result</p><img src="/img/projects/bavarus/naming_the-result.webp" width="1731" height="488" alt="Bavarus — Premium Car Detail" loading="lazy"><ul class="tags"><li>Precise</li><li>Curated</li><li>Exclusive</li></ul></div>
     </div>
-    <p style="margin:24px 0 0">The blue A marks the stressed syllable in Bavarus. The chevron above it reinforces that emphasis and gives the wordmark its distinctive focal point.</p>
   </div>
 </section>
 
