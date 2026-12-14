@@ -449,3 +449,8 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #manifesto .manifesto-caption{letter-spacing:.1em;gap:12px}
   #manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{width:clamp(16px,5vw,36px)}
 }
+
+/* The manifesto caption remains on one line between balanced rules. */
+#manifesto .manifesto-caption{width:min(100%,700px);max-width:none;white-space:nowrap;font:300 clamp(.65rem,1vw,.85rem)/1.2 'Teko',var(--display);letter-spacing:.28em;gap:clamp(16px,2.5vw,36px)}
+#manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{width:auto;min-width:0;flex:1}
+@media(max-width:480px){#manifesto .manifesto-caption{font-size:.625rem;letter-spacing:.1em;gap:8px}}
