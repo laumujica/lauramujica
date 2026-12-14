@@ -8,10 +8,11 @@ I built it as a working portfolio: a site that can grow as my practice evolves. 
 
 **[Visit the website](https://lauramujica.com/)**
 
-**Documentation updated:** December 10, 2026
+**Documentation updated:** December 14, 2026
 
 ## Selected projects
 
+- **Bavarus** — A client identity project spanning strategy, naming, and visual identity, with a proposed service experience.
 - **Boredrawr** — A visual identity developed into a bilingual creative prompt generator.
 - **Futurescape Chronicles** — An editorial concept exploring art direction and human-directed AI imagery.
 - **Usados Copados** — A second-hand marketplace concept exploring interface design and reusable patterns.
@@ -37,7 +38,7 @@ The case studies therefore use a shared structure as a starting point, with spac
 
 As the case studies grew longer, moving through them became part of the experience to consider. Back-to-top controls were added to the main pages and adapted to the visual style of each project.
 
-The project cards were adapted for mobile with horizontal images that give each project a more balanced presentation. The home heading and project footers were also adjusted for smaller screens. These updates are ready for further review on a mobile device.
+The project cards were adapted for mobile with horizontal images that give each project a more balanced presentation. The Bavarus card has been reviewed on mobile; its full case study still needs a mobile review and adjustments. The home heading and project footers were also adjusted for smaller screens and remain open to further device review.
 
 ### Improving legibility while respecting the identity
 
@@ -75,6 +76,7 @@ Further work includes checking contrast in context—including textured backgrou
 
 ## Backlog
 
+- Review and refine the Bavarus case study on mobile, including its layout, typography, images, and navigation.
 - Review the updated mobile layouts on different devices and refine them where needed.
 - Continue the accessibility review across the site and project pages.
 - Define and test accessible color combinations while preserving the visual identity.
