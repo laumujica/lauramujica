@@ -469,3 +469,8 @@ body.bavarus{font-size:1rem;line-height:1.6}
 
 /* Short blue rules beside the manifesto chevron. */
 #manifesto .manifesto-mark::before,#manifesto .manifesto-mark::after{width:clamp(35px,5vw,60px);flex:0 0 clamp(35px,5vw,60px);height:2px;background:var(--blue);opacity:1}
+
+/* Foundation: reserve space for the numbers and shorten the panels. */
+#brand .pr article{min-height:clamp(260px,27vw,320px)}
+#brand .pr article>.n{position:static;align-self:flex-end;font-size:3rem;line-height:1}
+@media(max-width:700px){#brand .pr article{min-height:0}}
