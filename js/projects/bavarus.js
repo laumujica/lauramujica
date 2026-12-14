@@ -1,6 +1,6 @@
 (function(){
   var button = document.querySelector('.project-back-to-top--bavarus');
-  var footer = document.querySelector('.case-footer');
+  var footer = document.querySelector('.bavarus-footer');
   if (!button || !footer) return;
   function keepAboveFooter(){
     var overlap = Math.max(0, window.innerHeight - footer.getBoundingClientRect().top);

@@ -508,3 +508,22 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #color-type .usage-ratio{margin-top:0;padding-top:36px}
   #color-type .color-type-grid>div:first-child{padding-bottom:0}
 }
+
+/* Application context, reflection and project links. */
+#applications .application-note{margin:clamp(32px,4vw,48px) 0 0;max-width:75ch;color:var(--text);font-size:1rem;line-height:1.65}
+#applications .application-note strong{color:var(--white)}
+#reflection .reflection-placeholder{margin:24px 0 0;color:var(--text);font-style:italic}
+#reflection .project-resources{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+#reflection .project-resource{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:1px solid var(--blue-a11y);border-radius:8px;color:var(--white);font-weight:600;text-decoration:none}
+#reflection .project-resource:hover{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+/* Shared portfolio footer treatment. */
+.bavarus-footer{background:#fff;color:#000;border:0;padding:0;font:400 15px/1.4 Inter,Arial,sans-serif}
+.bavarus-footer .bavarus-footer-inner{width:min(1280px,calc(100% - 96px));margin:0 auto;padding:30px 0;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.bavarus-footer a{color:#000;text-decoration:none}
+.bavarus-footer a:hover{color:#000;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:650px){
+  .bavarus-footer .bavarus-footer-inner{width:calc(100% - 36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;column-gap:12px;row-gap:10px;line-height:1.6}
+  .bavarus-footer-inner>a:first-child{grid-column:1;grid-row:1;justify-self:start}
+  .bavarus-footer-inner>a:last-child{grid-column:2;grid-row:1;justify-self:end}
+  .bavarus-footer-inner>span{grid-column:1/-1;grid-row:2;text-align:center}
+}
