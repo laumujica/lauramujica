@@ -481,3 +481,9 @@ body.bavarus{font-size:1rem;line-height:1.6}
 #voice .msg{background:var(--surface);border:1px solid color-mix(in srgb,var(--blue) 30%,var(--bg));padding:22px}
 #voice .msg .eyebrow{color:var(--blue-a11y);margin:0}
 #voice .msg p:not(.eyebrow){max-width:42ch;margin:.5em 0 0}
+
+/* Foundation: restore breathing room and soften closing captions. */
+#brand{--foundation-caption:#a2adb9}
+#brand .pr article{min-height:clamp(290px,30vw,360px)}
+#brand .pr .tag{color:var(--foundation-caption)}
+@media(max-width:700px){#brand .pr article{min-height:0}}
