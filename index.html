@@ -27,38 +27,43 @@
 <link rel="stylesheet" href="/css/styles.css?v=heading-navigation-20261208">
 <style>@media(max-width:640px){.home-name{font-size:clamp(1.2rem,6vw,1.65rem);line-height:1.05}.home-name span{display:block;white-space:nowrap}}</style>
 <style>
-/* Home editorial preview */
-.home-more{position:relative;z-index:1;background:#fff;color:#171717}
-.home-section{max-width:1200px;margin:auto;padding:clamp(64px,8vw,112px) clamp(24px,5vw,64px)}
-.home-section + .home-section{border-top:1px solid #e5e2e3}
-.home-kicker{font:700 .75rem/1.2 'Inter',sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#a72857;margin:0 0 22px}
-.home-section h2{font:800 clamp(2rem,4.6vw,3.6rem)/1.05 'Syne',sans-serif;letter-spacing:-.035em;max-width:20ch;margin:0 0 32px}
-.home-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
-.home-project{display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
-.home-project figure{margin:0 0 24px;aspect-ratio:16/10;overflow:hidden;background:#f3f0f1}
-.home-project img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
-.home-project:hover img{transform:scale(1.025)}
-.home-project h3{font:800 clamp(1.35rem,2vw,1.8rem)/1.15 'Syne',sans-serif;margin:0 0 12px}
-.home-project p,.home-about-copy,.home-contact-copy{font:400 1rem/1.7 'Inter',sans-serif;max-width:58ch;margin:0 0 18px;color:#343434}
-.home-project .home-project-tags{font-size:.72rem;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;color:#666}
-.home-text-link{display:inline-block;color:#a72857;font-weight:700;text-decoration:none;border-bottom:2px solid #e4b435;padding-bottom:5px}
-.home-text-link:hover{color:#171717}
-.home-all-projects{margin-top:40px}
-.home-split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,80px)}
-.home-services-list{list-style:none;margin:0 0 32px;padding:0;border-top:1px solid #ddd}
-.home-services-list li{padding:16px 0;border-bottom:1px solid #ddd;font:700 clamp(1.05rem,1.5vw,1.3rem)/1.35 'Syne',sans-serif}
-.home-contact{background:#f8f4f5}
-.home-contact .home-section{border:0}
-.home-contact-links{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-.home-footer{position:relative;z-index:1;background:#fff;color:#252525;border-top:1px solid #e5e2e3}
-.home-footer-inner{max-width:1200px;margin:auto;padding:28px clamp(24px,5vw,64px);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font:400 .8rem/1.5 'Inter',sans-serif}
-.home-footer-mark{font:800 1rem 'Syne',sans-serif;letter-spacing:.08em}
-.home-footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.home-footer a{color:#343434;text-decoration:none}
+/* Home preview, using the portfolio's existing typography and palette. */
+.home-more{position:relative;z-index:1;color:#fff}
+.home-content{max-width:860px;margin:0 auto;padding:0 2.5rem}
+.home-block{padding:4.5rem 0;border-top:1px solid rgba(255,255,255,.28)}
+.home-label{display:flex;align-items:center;gap:10px;font:500 .68rem/1.3 'Inter',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin:0 0 1.25rem}
+.home-label::before{content:"";display:block;width:18px;height:2px;background:var(--yellow)}
+.home-more h2{font:800 clamp(1.6rem,4vw,2.2rem)/1.05 'Syne',sans-serif;letter-spacing:0;margin:0 0 2rem;color:#fff}
+.home-projects{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.35)}
+.home-case{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:2rem;align-items:center;padding:1.6rem 0;border-bottom:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none}
+.home-case-copy{min-width:0}
+.home-case h3{font:800 clamp(1.1rem,2vw,1.4rem)/1.2 'Syne',sans-serif;color:#fff;margin:0 0 .65rem}
+.home-case p,.home-text{font:400 1rem/1.75 'Inter',sans-serif;color:#fff;margin:0 0 .85rem}
+.home-case .home-meta{font:500 .7rem/1.5 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin:.7rem 0 0}
+.home-case figure{margin:0;width:100%;aspect-ratio:4/3;overflow:hidden;background:rgba(255,255,255,.12)}
+.home-case img{display:block;width:100%;height:100%;object-fit:cover}
+.home-case .home-arrow{display:inline-block;color:#fff;font:700 .82rem/1.4 'Syne',sans-serif;margin-top:.35rem}
+.home-case:hover .home-arrow,.home-link:hover{color:var(--yellow)}
+.home-link{display:inline-block;font:700 .82rem/1.4 'Syne',sans-serif;color:#fff;text-decoration:none;border-bottom:2px solid var(--yellow);padding-bottom:5px}
+.home-all{margin-top:1.75rem}
+.home-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,4rem)}
+.home-pair .home-block{min-width:0}
+.home-services-list{list-style:none;padding:0;margin:0 0 1.75rem}
+.home-services-list li{font:700 1rem/1.4 'Syne',sans-serif;padding:.65rem 0;border-bottom:1px solid rgba(255,255,255,.24)}
+.home-services-list li:first-child{border-top:1px solid rgba(255,255,255,.24)}
+.home-contact-block{display:flex;justify-content:space-between;align-items:center;gap:2rem}
+.home-contact-block h2{margin-bottom:.7rem}
+.home-contact-block p{margin:0;max-width:46ch}
+.home-contact-actions{display:flex;align-items:flex-start;gap:1.2rem;flex-direction:column;flex-shrink:0}
+footer.home-footer{position:relative;z-index:1;margin:0;padding:0;background:#fff;color:#222;border:0;display:block}
+.home-footer-inner{max-width:860px;margin:auto;padding:1.5rem 2.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font:400 .75rem/1.5 'Inter',sans-serif}
+.home-footer-mark{font:800 1rem/1 'Syne',sans-serif;letter-spacing:.08em}
+.home-footer-links{display:flex;gap:1.25rem;flex-wrap:wrap}
+.home-footer a{color:#333;text-decoration:none}
 .home-footer a:hover{color:#a72857}
-.home-more a:focus-visible,.home-footer a:focus-visible{outline:3px solid #a72857;outline-offset:4px}
-@media(max-width:700px){.home-project-grid,.home-split{grid-template-columns:1fr}.home-project-grid{gap:40px}.home-footer-inner{align-items:flex-start;flex-direction:column}.home-section h2{margin-bottom:24px}}
-@media(prefers-reduced-motion:reduce){.home-project img{transition:none}}
+.home-more a:focus-visible,.home-footer a:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+@media(max-width:700px){.home-content{padding:0 1.5rem}.home-block{padding:3.25rem 0}.home-pair{grid-template-columns:1fr;gap:0}.home-contact-block{align-items:flex-start;flex-direction:column}.home-footer-inner{padding:1.5rem;align-items:flex-start}.home-case{grid-template-columns:minmax(0,1fr) minmax(100px,32%);gap:1rem}}
+@media(max-width:420px){.home-case{grid-template-columns:1fr}.home-case figure{grid-row:1;max-width:100%;aspect-ratio:16/9}.home-case-copy{grid-row:2}}
 </style>
 </head>
 <body class="selection-branded">
@@ -119,49 +124,44 @@
 
 
 <main class="home-more">
-  <section class="home-section" id="home-projects" aria-labelledby="home-projects-title">
-    <p class="home-kicker">Projects</p>
-    <h2 id="home-projects-title">A closer look at my work.</h2>
-    <div class="home-project-grid">
-      <a class="home-project" href="/pages/projects/vrs/">
-        <figure><img src="/img/projects/vrs/vrs-cover.png?v=20261210" alt="" loading="lazy"></figure>
-        <h3>Variant Reconciliation System</h3>
-        <p>A review tool that brings content decisions together before production.</p>
-        <p class="home-project-tags">Workflow Design · Decision Architecture · AI-Assisted Development</p>
-        <span class="home-text-link">Explore the case study →</span>
-      </a>
-      <a class="home-project" href="/pages/projects/bavarus/">
-        <figure><img src="/img/projects/bavarus/project-card.webp?v=20261214-2" alt="" loading="lazy"></figure>
-        <h3>Bavarus</h3>
-        <p>A brand identity project that grew into a proposal for a more personal car-care experience.</p>
-        <p class="home-project-tags">Brand Strategy · Naming · Visual Identity</p>
-        <span class="home-text-link">Explore the case study →</span>
-      </a>
+  <div class="home-content">
+    <section class="home-block" id="home-projects" aria-labelledby="home-projects-title">
+      <p class="home-label">Projects</p>
+      <h2 id="home-projects-title">A closer look at my work.</h2>
+      <div class="home-projects">
+        <a class="home-case" href="/pages/projects/vrs/">
+          <div class="home-case-copy"><h3>Variant Reconciliation System</h3><p>A review tool that brings content decisions together before production.</p><p class="home-meta">Workflow Design · Decision Architecture · AI-Assisted Development</p><span class="home-arrow">Explore the case study →</span></div>
+          <figure><img src="/img/projects/vrs/vrs-cover.png?v=20261210" alt="" loading="lazy"></figure>
+        </a>
+        <a class="home-case" href="/pages/projects/bavarus/">
+          <div class="home-case-copy"><h3>Bavarus</h3><p>A brand identity project that grew into a proposal for a more personal car-care experience.</p><p class="home-meta">Brand Strategy · Naming · Visual Identity</p><span class="home-arrow">Explore the case study →</span></div>
+          <figure><img src="/img/projects/bavarus/project-card.webp?v=20261214-2" alt="" loading="lazy"></figure>
+        </a>
+      </div>
+      <div class="home-all"><a class="home-link" href="/pages/projects/">View all projects →</a></div>
+    </section>
+    <div class="home-pair">
+      <section class="home-block" aria-labelledby="home-about-title">
+        <p class="home-label">About</p><h2 id="home-about-title">A designer who looks at the whole picture.</h2>
+        <p class="home-text">I’m Laura, a senior designer with over 15 years of experience across brand identity, visual design and digital projects. I’m interested in how creative work gets done—and in making the systems behind it clearer and easier to use.</p>
+        <a class="home-link" href="/pages/about/">More about me →</a>
+      </section>
+      <section class="home-block" aria-labelledby="home-services-title">
+        <p class="home-label">Services</p><h2 id="home-services-title">Ways we can work together.</h2>
+        <ul class="home-services-list"><li>Brand Identity</li><li>Visual Design &amp; Design Systems</li><li>Web Design &amp; Development</li><li>AI &amp; Creative Process Optimization</li></ul>
+        <a class="home-link" href="/pages/services/">Explore my services →</a>
+      </section>
     </div>
-    <div class="home-all-projects"><a class="home-text-link" href="/pages/projects/">View all projects →</a></div>
-  </section>
-  <section class="home-section home-split" aria-labelledby="home-about-title">
-    <div><p class="home-kicker">About</p><h2 id="home-about-title">A designer who looks at the whole picture.</h2></div>
-    <div><p class="home-about-copy">I’m Laura, a senior designer with over 15 years of experience across brand identity, visual design and digital projects. I’m interested in how creative work gets done—and in making the systems behind it clearer and easier to use.</p><a class="home-text-link" href="/pages/about/">More about me →</a></div>
-  </section>
-  <section class="home-section home-split" aria-labelledby="home-services-title">
-    <div><p class="home-kicker">Services</p><h2 id="home-services-title">Ways we can work together.</h2></div>
-    <div><ul class="home-services-list"><li>Brand Identity</li><li>Visual Design &amp; Design Systems</li><li>Web Design &amp; Development</li><li>AI &amp; Creative Process Optimization</li></ul><a class="home-text-link" href="/pages/services/">Explore my services →</a></div>
-  </section>
-  <div class="home-contact">
-    <section class="home-section home-split" aria-labelledby="home-contact-title">
-      <div><p class="home-kicker">Contact</p><h2 id="home-contact-title">Have something in mind?</h2></div>
-      <div><p class="home-contact-copy">Whether you’re building a brand, developing a digital experience or looking for a better way to work, I’d love to hear about it.</p><div class="home-contact-links"><a class="home-text-link" href="/pages/contact/">Get in touch →</a><a class="home-text-link" href="/docs/resume-laura-mujica.html" target="_blank" rel="noopener noreferrer">View my resumé ↗</a></div></div>
+    <section class="home-block home-contact-block" aria-labelledby="home-contact-title">
+      <div><p class="home-label">Contact</p><h2 id="home-contact-title">Have something in mind?</h2><p class="home-text">Whether you’re building a brand, developing a digital experience or looking for a better way to work, I’d love to hear about it.</p></div>
+      <div class="home-contact-actions"><a class="home-link" href="/pages/contact/">Get in touch →</a><a class="home-link" href="/docs/resume-laura-mujica.html" target="_blank" rel="noopener noreferrer">View my resumé ↗</a></div>
     </section>
   </div>
 </main>
-<footer class="home-footer">
-  <div class="home-footer-inner">
-    <span class="home-footer-mark">LM ⚡</span>
-    <span>© 2026 Laura Mujica · All rights reserved.</span>
-    <div class="home-footer-links"><a href="https://www.linkedin.com/in/lauraamujica/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.behance.net/laura_mujica" target="_blank" rel="noopener noreferrer">Behance ↗</a><a href="https://github.com/laumujica" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
-  </div>
-</footer>
+<footer class="home-footer"><div class="home-footer-inner">
+  <span class="home-footer-mark">LM ⚡</span><span>© 2026 Laura Mujica · All rights reserved.</span>
+  <div class="home-footer-links"><a href="https://www.linkedin.com/in/lauraamujica/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.behance.net/laura_mujica" target="_blank" rel="noopener noreferrer">Behance ↗</a><a href="https://github.com/laumujica" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+</div></footer>
 
 <script src="/js/main.js?v=site-nav-20261013"></script>
 </body>
