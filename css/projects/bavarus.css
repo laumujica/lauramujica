@@ -588,7 +588,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
 }
 
 /* Mobile adaptations: keep the desktop case study intact. */
-.cmp-mobile{display:none}
+.cmp-mobile,.lockup-mobile{display:none}
 @media(max-width:640px){
   .bavarus .hero-art,.bavarus #reflection .reflection-art{display:none}
   .bavarus .hero h1.logo-h img{width:min(85%,480px);margin-inline:auto}
@@ -601,6 +601,8 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #shift .cmp-mobile th{width:32%;background:transparent}
   #shift .cmp-mobile td{background:var(--surface);font-size:1.1rem;line-height:1.25}
   #shift .cmp-mobile td::before{content:none}
+  #audience .tags{gap:4px}
+  #audience .tags li{font-size:.75rem;letter-spacing:.04em;padding:4px 5px}
   #brand .pr article{padding:20px;gap:8px}
   #brand .pr article>.n{position:absolute;right:16px;top:16px;font-size:2rem}
   #brand .pr article h3{padding-right:48px}
@@ -627,6 +629,14 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #naming .naming-steps{align-items:center;gap:0}
   #naming .naming-step{align-items:center;text-align:center}
   #naming .naming-step-arrow{width:30px;height:20px;align-self:center;margin:14px 0;transform:none;clip-path:polygon(0 0,50% 48%,100% 0,100% 45%,50% 100%,0 45%)}
+  #identity .identity-diagram,#identity .sr-only{display:none}
+  #identity .lockup-mobile{display:block;margin-top:36px}
+  #identity .lockup-mobile-logo{width:min(100%,320px);height:auto;margin:0 auto 36px}
+  #identity .lockup-details{border-top:1px solid var(--line)}
+  #identity .lockup-details article{padding:24px 0;border-bottom:1px solid var(--line)}
+  #identity .lockup-details .eyebrow{margin:0 0 8px}
+  #identity .lockup-details h3{margin:0 0 12px}
+  #identity .lockup-details article>p:last-child{margin:0}
   .bavarus #process .logo-card .stage{flex:0 0 110px;min-height:110px}
   #process .logo-card{gap:12px}
   #process .sw{grid-template-columns:repeat(2,minmax(0,1fr))}
