@@ -602,7 +602,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #shift .cmp-mobile td{background:var(--surface);font-size:1.1rem;line-height:1.25}
   #shift .cmp-mobile td::before{content:none}
   #audience .tags{gap:4px}
-  #audience .tags li{font-size:.75rem;letter-spacing:.04em;padding:4px 5px}
+  #audience .tags li{flex:1 1 auto;text-align:center;white-space:nowrap;font-size:clamp(.7rem,3.1vw,.85rem);letter-spacing:.04em;padding:4px 5px}
   #brand .pr article{padding:20px;gap:8px}
   #brand .pr article>.n{position:absolute;right:16px;top:16px;font-size:2rem}
   #brand .pr article h3{padding-right:48px}
@@ -618,7 +618,7 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #manifesto .manifesto-text{font-size:clamp(1.55rem,7vw,2rem);line-height:1.05}
   #manifesto .manifesto-caption{font-size:clamp(.72rem,2.8vw,.88rem);letter-spacing:.08em;gap:8px}
   #manifesto .manifesto-caption::before,#manifesto .manifesto-caption::after{min-width:8px;flex:1 1 0}
-  #naming .flow{row-gap:0}
+  #naming .flow{row-gap:0;border-top:0;padding-bottom:20px}
   #naming .flow .card{padding-block:0}
   #naming .flow .card:nth-of-type(2){padding-block:24px}
   #naming .flow .arrow{width:34px;height:22px;margin:24px 0;transform:none;clip-path:polygon(0 0,50% 48%,100% 0,100% 45%,50% 100%,0 45%)}
@@ -632,8 +632,9 @@ body.bavarus{font-size:1rem;line-height:1.6}
   #identity .identity-diagram,#identity .sr-only{display:none}
   #identity .lockup-mobile{display:block;margin-top:36px}
   #identity .lockup-mobile-logo{width:min(100%,320px);height:auto;margin:0 auto 36px}
-  #identity .lockup-details{border-top:1px solid var(--line)}
+  #identity .lockup-details{border-top:0}
   #identity .lockup-details article{padding:24px 0;border-bottom:1px solid var(--line)}
+  #identity .lockup-details article:last-child{border-bottom:0}
   #identity .lockup-details .eyebrow{margin:0 0 8px}
   #identity .lockup-details h3{margin:0 0 12px}
   #identity .lockup-details article>p:last-child{margin:0}
