@@ -15,6 +15,21 @@ document.addEventListener('keydown', event => {
 // Each gallery accepts Laura's approved originals: [{src, alt}, ...].
 // Until supplied, three neutral preview slides allow the carousel to be reviewed.
 const galleries = {
+  '01': [
+    {layout: 'triptych', group: [
+      {src: './assets/la-fabrica/identity/identity_vertical-logo-years-white.webp', alt: 'Vertical anniversary logo on white'},
+      {src: './assets/la-fabrica/identity/identity_vertical-logo-years-green.webp', alt: 'Vertical anniversary logo on green'},
+      {src: './assets/la-fabrica/identity/identity_vertical-logo-years-yellow.webp', alt: 'Vertical anniversary logo on yellow'}
+    ], kind: 'Vertical logo — Color variations'},
+    {src: './assets/la-fabrica/identity/identity_before-afer.webp', alt: 'Comparison of the previous chicken logo and the redesigned stacked La Fábrica logo', kind: 'Before & after — Brand redesign', white: true},
+    {layout: 'lockups', group: [
+      {src: './assets/la-fabrica/identity/identity_vertical-logo-slogan.webp', alt: 'Stacked La Fábrica logo with the tagline'},
+      {src: './assets/la-fabrica/identity/identity_full-horizontal-logo.webp', alt: 'Horizontal La Fábrica logo with the tagline and anniversary mark'}
+    ], kind: 'Logo lockups — Tagline integration'},
+    {src: './assets/la-fabrica/identity/identity_horizontal-logo-year.webp', alt: 'Horizontal anniversary logo in three brand color variations', kind: 'Horizontal logo — Color variations', white: true},
+    {src: './assets/la-fabrica/identity/identity_isotype.webp', alt: 'Brand symbol in three brand color variations', kind: 'Brand symbol — Color variations', white: true},
+    {src: './assets/la-fabrica/identity/identity_visual-sistem.webp', alt: 'Original visual system showing typography and corrected Pantone, CMYK, RGB and hexadecimal color specifications', kind: 'Visual system — Typography & color specifications', white: true}
+  ],
   '02': [
     {src: './assets/la-fabrica/labels/labels_pack-chiken_mila_1-ink_mockup.webp', alt: 'AI-generated mockup of the single-ink chicken cutlet label on a packaged product', kind: 'AI-generated mockup'},
     {src: './assets/la-fabrica/labels/labels_pack-chiken_mila_1-ink.webp', alt: 'Original single-ink chicken cutlet label artwork', kind: 'Original label artwork', white: true},
@@ -78,10 +93,29 @@ function stepIndex(index, step, length) { return (index + step + length) % lengt
 
 function renderMedia(image, placeholder, item) {
   const hasImage = Boolean(item.src);
+  const hasGroup = Boolean(item.group?.length);
   image.hidden = !hasImage;
-  placeholder.hidden = hasImage;
+  placeholder.hidden = hasImage || hasGroup;
   image.classList.toggle('gallery-image-white', Boolean(item.white));
   image.classList.toggle('gallery-image-yellow', Boolean(item.yellow));
+  let group = image.parentElement.querySelector('.gallery-image-group');
+  if (hasGroup) {
+    if (!group) {
+      group = document.createElement('div');
+      image.after(group);
+    }
+    group.className = 'gallery-image-group gallery-image-group--' + item.layout;
+    group.hidden = false;
+    group.replaceChildren(...item.group.map(part => {
+      const child = document.createElement('img');
+      child.alt = part.alt;
+      child.src = part.src;
+      return child;
+    }));
+  } else if (group) {
+    group.hidden = true;
+    group.replaceChildren();
+  }
   if (hasImage) {
     image.src = item.src;
     image.alt = item.alt;

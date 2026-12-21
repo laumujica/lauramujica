@@ -88,6 +88,17 @@
 .gallery-open img.gallery-image-yellow,.dialog-image.gallery-image-yellow {background:#F2C500}
 .gallery-open img.gallery-image-yellow {object-fit:contain}
 .dialog-image.gallery-image-yellow {width:auto;height:auto;max-width:100%;max-height:100%}
+/* Identity variations share one slide; all original artwork remains intact. */
+.showcase-work[data-gallery="01"] .gallery-open img.gallery-image-white {object-fit:contain;background:#fff}
+.gallery-image-group {display:grid;min-width:0;min-height:0;overflow:hidden;background:#fff;grid-template-rows:minmax(0,1fr)}
+.gallery-image-group[hidden] {display:none}
+.gallery-image-group--triptych {grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery-image-group--lockups {grid-template-columns:minmax(0,1159fr) minmax(0,1965fr)}
+.gallery-open .gallery-image-group {width:100%;aspect-ratio:4/3}
+.gallery-open .gallery-image-group img,.dialog-image-stage .gallery-image-group img {display:block;width:100%;height:100%;min-width:0;min-height:0;aspect-ratio:auto;object-fit:contain}
+.gallery-open .gallery-image-group--triptych img {object-fit:cover}
+.dialog-image-stage .gallery-image-group--triptych {width:min(100%,105vh);width:min(100%,105dvh);aspect-ratio:3477/2048}
+.dialog-image-stage .gallery-image-group--lockups {width:min(100%,95vh);width:min(100%,95dvh);aspect-ratio:3124/2048}
 .signage-proposal-link {grid-column:1/-1;text-align:center;margin-top:-.5rem}
 .gallery-controls button,.dialog-top button {
   display:grid;place-items:center;min-width:44px;min-height:44px;
