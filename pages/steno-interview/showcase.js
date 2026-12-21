@@ -33,6 +33,12 @@ const galleries = {
     {src: './assets/la-fabrica/signage/1_signageL1_digital-asset.webp', alt: 'Original large-format signage artwork for La Fábrica’s first store', kind: 'Original artwork\n4.95 × 2.13 m · 194.9 × 83.9 in'},
     {src: './assets/la-fabrica/signage/3_signageL1_digital-composition.webp', alt: 'Digital composition of the proposed signage on the original storefront', kind: 'Digital mockup'}
   ],
+  '04': [
+    {src: './assets/la-fabrica/signage/4_signageL2_final-product.webp', alt: 'Photograph of the finished storefront signage for La Fábrica’s second location', kind: 'Final installation'},
+    {src: './assets/la-fabrica/signage/2_signageL2_manual-sketch.webp', alt: 'Hand-drawn sketch of the second store facade and awning', kind: 'Hand-drawn concept'},
+    {src: './assets/la-fabrica/signage/1_signageL2_digital-asset.webp', alt: 'Original large-format signage artwork listing the products sold at the second store', kind: 'Original artwork\n2.80 × 1.20 m · 110.2 × 47.2 in'},
+    {src: './assets/la-fabrica/signage/3_signageL2_digital-composition.webp', alt: 'Digital composition showing the proposed signage on the second storefront', kind: 'Digital mockup'}
+  ],
   '06': [
     {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad'},
     {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-front.webp', alt: 'Single-ink promotional flyer with product price lists, delivery and ordering information', kind: 'Promotional flyer — Front'},
