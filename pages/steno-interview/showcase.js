@@ -15,6 +15,12 @@ document.addEventListener('keydown', event => {
 // Each gallery accepts Laura's approved originals: [{src, alt}, ...].
 // Until supplied, three neutral preview slides allow the carousel to be reviewed.
 const galleries = {
+  '13': [{src: '../../img/projects/usados-copados/03_usadoscopados_style-guide.jpg', alt: 'Usados Copados original visual identity style guide', contain: true}],
+  '14': [
+    {src: '../../img/projects/usados-copados/04_usadoscopados_UI-componentes.jpg', alt: 'Original Figma UI kit containing components and variants', contain: true, kind: 'UI kit'},
+    {src: '../../img/projects/usados-copados/05_usadoscopados_component.jpg', alt: 'Component system and atomic organization', contain: true, kind: 'Component organization'},
+    {src: '../../img/projects/usados-copados/06b_usadoscopados_layers.png', alt: 'Original Figma layer organization', contain: true, kind: 'Figma layers'}
+  ],
   '11': [{src: './assets/ueni/UENI_web-example-1.webp', alt: 'Full community counseling homepage designed at UENI, featuring a warm palette and empathetic photography', position: 'center top', longPage: true}],
   '12': [{src: './assets/ueni/UENI_web-example-2.webp', alt: 'Full business consulting homepage designed at UENI, featuring a blue and orange palette and professional imagery', position: 'center top', longPage: true}],
   '01': [
@@ -253,3 +259,45 @@ document.querySelectorAll('[data-notes]').forEach(button => {
 document.getElementById('notes-close').addEventListener('click', () => notesDialog.close());
 notesDialog.addEventListener('click', event => { if (event.target === notesDialog) notesDialog.close(); });
 notesDialog.addEventListener('close', () => { notesOpener?.focus(); notesOpener = null; });
+
+/* Web demonstrations based on the inspected Figma component properties, not a replacement for the Figma file. */
+const ucVariant = document.getElementById('uc-variant');
+const ucPrimary = document.getElementById('uc-primary-preview');
+ucVariant.addEventListener('change', () => { ucPrimary.dataset.variant = ucVariant.value; });
+const ucChip = document.getElementById('uc-filter-chip');
+ucChip.addEventListener('click', () => {
+  const selected = ucChip.getAttribute('aria-pressed') !== 'true';
+  ucChip.setAttribute('aria-pressed', String(selected));
+  document.getElementById('uc-chip-status').textContent = 'Filter chip: Selected = ' + (selected ? 'True' : 'False') + ' · Click to toggle';
+});
+const ucWidth = document.getElementById('uc-card-width');
+const ucCard = document.getElementById('uc-product-card');
+ucWidth.addEventListener('input', () => {
+  const width = ucWidth.value + 'px';
+  ucCard.style.setProperty('--uc-width', width);
+  document.getElementById('uc-card-width-output').value = ucWidth.value + ' px';
+});
+/* Open the actual design file, targeted to the selected original component. */
+const figmaDialog = document.getElementById('figma-dialog');
+const figmaOpen = document.getElementById('figma-open');
+const figmaFrame = document.getElementById('figma-frame');
+const figmaDirect = document.getElementById('figma-direct');
+const figmaTabs = [...figmaDialog.querySelectorAll('[data-figma-node]')];
+let activeFigmaNode = '916-7206';
+function setFigmaNode(node) {
+  activeFigmaNode = node;
+  figmaTabs.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.figmaNode === node)));
+  const figmaPath = '/design/vN3JBEAWVuOlprHGdol2je/Usados-Copados?node-id=' + node + '&page-id=901%3A6125';
+  figmaFrame.src = 'https://embed.figma.com' + figmaPath + '&embed-host=share';
+  figmaDirect.href = 'https://www.figma.com' + figmaPath;
+}
+figmaOpen.addEventListener('click', () => {
+  figmaDialog.showModal();
+  setFigmaNode(activeFigmaNode);
+});
+figmaTabs.forEach(button => button.addEventListener('click', () => {
+  if (activeFigmaNode !== button.dataset.figmaNode) setFigmaNode(button.dataset.figmaNode);
+}));
+document.getElementById('figma-close').addEventListener('click', () => figmaDialog.close());
+figmaDialog.addEventListener('click', event => { if (event.target === figmaDialog) figmaDialog.close(); });
+figmaDialog.addEventListener('close', () => { figmaFrame.removeAttribute('src'); figmaOpen.focus(); });
