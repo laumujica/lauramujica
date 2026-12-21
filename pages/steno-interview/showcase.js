@@ -39,6 +39,11 @@ const galleries = {
     {src: './assets/la-fabrica/signage/1_signageL2_digital-asset.webp', alt: 'Original large-format signage artwork listing the products sold at the second store', kind: 'Original artwork\n2.80 × 1.20 m · 110.2 × 47.2 in'},
     {src: './assets/la-fabrica/signage/3_signageL2_digital-composition.webp', alt: 'Digital composition showing the proposed signage on the second storefront', kind: 'Digital mockup'}
   ],
+  '10': [
+    {src: './assets/la-fabrica/uniforms/uniforms_green-tshirt.webp', alt: 'Original green staff T-shirt design mockup with the white and yellow La Fábrica logo', kind: 'Original design mockup — Green T-shirt', yellow: true},
+    {src: './assets/la-fabrica/uniforms/uniforms_white-tshirt.webp', alt: 'Original white staff T-shirt design mockup with the green and yellow La Fábrica logo', kind: 'Original design mockup — White T-shirt', yellow: true},
+    {src: './assets/la-fabrica/uniforms/uniforms_hats.webp', alt: 'Original white and green cap design mockups with the La Fábrica symbol', kind: 'Original design mockups — Caps'}
+  ],
   '06': [
     {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad'},
     {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-front.webp', alt: 'Single-ink promotional flyer with product price lists, delivery and ordering information', kind: 'Promotional flyer — Front'},
@@ -76,6 +81,7 @@ function renderMedia(image, placeholder, item) {
   image.hidden = !hasImage;
   placeholder.hidden = hasImage;
   image.classList.toggle('gallery-image-white', Boolean(item.white));
+  image.classList.toggle('gallery-image-yellow', Boolean(item.yellow));
   if (hasImage) {
     image.src = item.src;
     image.alt = item.alt;
