@@ -68,6 +68,8 @@
 .gallery-open img,.gallery-placeholder {display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery-placeholder {background:var(--white08)}
 .showcase-work[data-gallery="06"] .gallery-open img {object-position:center top}
+.showcase-work[data-gallery="03"] .gallery-open img {object-position:center 7.5%}
+.showcase-work[data-gallery="04"] .gallery-open img {object-position:center top}
 .gallery-open img[hidden],.gallery-open .gallery-placeholder[hidden] {display:none}
 .gallery-open::after {
   content:"↗";position:absolute;top:10px;right:10px;
