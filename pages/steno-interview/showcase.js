@@ -15,6 +15,18 @@ document.addEventListener('keydown', event => {
 // Each gallery accepts Laura's approved originals: [{src, alt}, ...].
 // Until supplied, three neutral preview slides allow the carousel to be reviewed.
 const galleries = {
+  '02': [
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_mila_1-ink_mockup.webp', alt: 'AI-generated mockup of the single-ink chicken cutlet label on a packaged product', kind: 'AI-generated mockup'},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_mila_1-ink.webp', alt: 'Original single-ink chicken cutlet label artwork', kind: 'Original label artwork', white: true},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb_1-ink.webp', alt: 'Original single-ink chicken burger label artwork', kind: 'Original label artwork', white: true},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb_1-ink_mockup.webp', alt: 'AI-generated mockup of the single-ink chicken burger label on a packaged product', kind: 'AI-generated mockup'},
+    {src: './assets/la-fabrica/labels/labels_nutritional-info_1-ink.webp', alt: 'Original black-ink chicken cutlet label with nutritional information', kind: 'Original label artwork'},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_mila-posed.webp', alt: 'Chicken cutlet label imposition on a print sheet with trim marks', kind: 'Prepress imposition'},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb-posed.webp', alt: 'Chicken burger label imposition on a print sheet with simple cuts', kind: 'Prepress imposition'},
+    {src: './assets/la-fabrica/labels/LF_labels-cajoncito_mockup.webp', alt: 'AI-generated mockup of a yellow chicken meatball display label at a deli counter', kind: 'AI-generated mockup'},
+    {src: './assets/la-fabrica/labels/LF_etiquetas-cajoncitos-posado_exported.webp', alt: 'Exported full-color display label imposition with print specifications and trim marks', kind: 'Prepress imposition'},
+    {src: './assets/la-fabrica/labels/LF_labels-cajoncito-posed(2).webp', alt: 'Illustrator workspace for the display label imposition, showing guides and alignment', kind: 'Illustrator workspace'}
+  ],
   '08': [
     {src: './assets/la-fabrica/photography/LF_photography1.JPG', alt: 'Stuffed chicken roulade with mixed salad'},
     {src: './assets/la-fabrica/photography/LF_photography2.JPG', alt: 'Sliced chicken roulade and cherry tomatoes'},
@@ -34,6 +46,7 @@ const dialogImage = document.getElementById('dialog-image');
 const dialogPlaceholder = document.querySelector('#dialog-stage .gallery-placeholder');
 const dialogTitle = document.getElementById('dialog-title');
 const dialogControls = document.getElementById('dialog-controls');
+const dialogKind = document.getElementById('dialog-kind');
 let activeGallery = null;
 let activeIndex = 0;
 let opener = null;
@@ -43,6 +56,7 @@ function renderMedia(image, placeholder, item) {
   const hasImage = Boolean(item.src);
   image.hidden = !hasImage;
   placeholder.hidden = hasImage;
+  image.classList.toggle('gallery-image-white', Boolean(item.white));
   if (hasImage) {
     image.src = item.src;
     image.alt = item.alt;
@@ -51,9 +65,14 @@ function renderMedia(image, placeholder, item) {
     image.alt = '';
   }
 }
+function renderKind(element, item) {
+  element.textContent = item.kind || '';
+  element.hidden = !item.kind;
+}
 function renderDialog() {
   const item = activeGallery.images[activeIndex];
   renderMedia(dialogImage, dialogPlaceholder, item);
+  renderKind(dialogKind, item);
   dialogTitle.textContent = activeGallery.title;
   dialogControls.hidden = activeGallery.images.length < 2;
   document.getElementById('dialog-count').textContent = (activeIndex + 1) + ' / ' + activeGallery.images.length;
@@ -76,22 +95,28 @@ document.querySelectorAll('[data-gallery]').forEach(figure => {
   media.replaceChildren(button);
   let index = 0;
   const count = document.createElement('span');
+  const kind = document.createElement('span');
+  kind.className = 'gallery-kind';
+  const position = document.createElement('div');
+  position.className = 'gallery-position';
+  position.setAttribute('aria-live', 'polite');
+  position.append(kind, count);
   function render() {
     renderMedia(image, placeholder, images[index]);
+    renderKind(kind, images[index]);
     count.textContent = (index + 1) + ' / ' + images.length;
     button.setAttribute('aria-label', 'Enlarge ' + title + ', image ' + (index + 1) + ' of ' + images.length);
   }
   if (images.length > 1) {
     const controls = document.createElement('div');
     controls.className = 'gallery-controls';
-    count.setAttribute('aria-live', 'polite');
     for (const step of [-1, 1]) {
       const control = document.createElement('button');
       control.type = 'button';
       control.textContent = step === -1 ? '←' : '→';
       control.setAttribute('aria-label', (step === -1 ? 'Previous ' : 'Next ') + title + ' image');
       control.addEventListener('click', () => { index = stepIndex(index, step, images.length); render(); });
-      if (step === 1) controls.append(count);
+      if (step === 1) controls.append(position);
       controls.append(control);
     }
     media.append(controls);

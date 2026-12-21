@@ -9,9 +9,9 @@
   <link rel="icon" type="image/png" href="../../img/Favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css?v=heading-navigation-20261208">
-  <link rel="stylesheet" href="./showcase.css?v=20261221-gallery-caption">
+  <link rel="stylesheet" href="./showcase.css?v=20261221-product-labels">
   <script src="../../js/main.js?v=site-nav-20261013" defer></script>
-  <script src="./showcase.js?v=20261221-gallery-caption" defer></script>
+  <script src="./showcase.js?v=20261221-product-labels" defer></script>
 </head>
 <body class="selection-branded showcase-page">
   <canvas class="noise" id="noiseCanvas" aria-hidden="true"></canvas>
@@ -67,7 +67,10 @@
         </figure>
         <figure class="showcase-work" data-gallery="02">
           <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
-          <figcaption>Product labels</figcaption>
+          <figcaption>
+            <span class="showcase-work-title">Product labels</span>
+            <p class="svc-desc showcase-work-desc">I designed product and counter-display labels, balancing brand consistency with clear product and nutritional information. My work included single-ink adaptations, prepress imposition, and print-ready artwork.</p>
+          </figcaption>
         </figure>
         <figure class="showcase-work" data-gallery="03">
           <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
@@ -144,7 +147,10 @@
     <div class="dialog-image-stage" id="dialog-stage"><div class="gallery-placeholder" aria-hidden="true"></div><img class="dialog-image" id="dialog-image" alt="" hidden></div>
     <div class="gallery-controls" id="dialog-controls" hidden>
       <button type="button" data-dialog-step="-1" aria-label="Previous image">←</button>
-      <span id="dialog-count" aria-live="polite"></span>
+      <div class="gallery-position" aria-live="polite">
+        <span class="gallery-kind" id="dialog-kind" hidden></span>
+        <span id="dialog-count"></span>
+      </div>
       <button type="button" data-dialog-step="1" aria-label="Next image">→</button>
     </div>
   </dialog>

@@ -77,6 +77,10 @@
 .gallery-open:hover::after {background:var(--yellow);color:var(--pink-dark)}
 .gallery-controls {display:flex;align-items:center;justify-content:center;gap:12px;padding:8px;font-size:.8rem}
 .gallery-controls[hidden] {display:none}
+.gallery-position {display:grid;justify-items:center;gap:.15rem;min-width:0;text-align:center}
+.gallery-kind {font-size:.75rem;line-height:1.25;color:var(--white80)}
+.gallery-kind[hidden] {display:none}
+.gallery-open img.gallery-image-white,.dialog-image.gallery-image-white {background:#fff}
 .gallery-controls button,.dialog-top button {
   display:grid;place-items:center;min-width:44px;min-height:44px;
   border:1px solid var(--white40);border-radius:50%;background:transparent;color:var(--white);
