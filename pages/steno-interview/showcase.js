@@ -14,7 +14,20 @@ document.addEventListener('keydown', event => {
 
 // Each gallery accepts Laura's approved originals: [{src, alt}, ...].
 // Until supplied, three neutral preview slides allow the carousel to be reviewed.
-const galleries = {};
+const galleries = {
+  '08': [
+    {src: './assets/la-fabrica/photography/LF_photography1.JPG', alt: 'Stuffed chicken roulade with mixed salad'},
+    {src: './assets/la-fabrica/photography/LF_photography2.JPG', alt: 'Sliced chicken roulade and cherry tomatoes'},
+    {src: './assets/la-fabrica/photography/LF_photography3.webp', alt: 'Breaded cutlet on a patterned pink background'},
+    {src: './assets/la-fabrica/photography/LF_photography4.webp', alt: 'Breaded patty served with lemon and carrots'},
+    {src: './assets/la-fabrica/photography/LF_photography5.webp', alt: 'Breaded croquettes with herbs and grains'},
+    {src: './assets/la-fabrica/photography/LF_photography6.webp', alt: 'Assorted breaded products with sliced tomatoes'},
+    {src: './assets/la-fabrica/photography/LF_photography7.webp', alt: 'Croquettes and salad on a checkered table'},
+    {src: './assets/la-fabrica/photography/LF_photography8.webp', alt: 'Breaded drumstick-shaped products on a blue backdrop'},
+    {src: './assets/la-fabrica/photography/LF_photography9.webp', alt: 'Breaded patties and a drumstick-shaped product on a black plate'},
+    {src: './assets/la-fabrica/photography/LF_photography10.webp', alt: 'Breaded cutlets on a black plate with tomato and herbs'}
+  ]
+};
 const previewSlides = Array.from({length:3}, () => ({src:null, alt:''}));
 const dialog = document.getElementById('work-dialog');
 const dialogImage = document.getElementById('dialog-image');
