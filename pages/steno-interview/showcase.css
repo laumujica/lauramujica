@@ -194,39 +194,19 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
   .showcase-page *, .showcase-page *::before, .showcase-page *::after {scroll-behavior:auto!important;transition:none!important}
 }
 
-/* Figma evidence uses existing project imagery; the previews below illustrate actual component properties. */
-.figma-open {cursor:pointer;font-family:inherit}
-.usados-evidence {margin-top:1.5rem}
-.uc-demo-heading {margin:2rem 0 .45rem;font-size:1.05rem}
-.uc-demo-intro {max-width:640px;margin:0 0 1rem}
-.uc-demo-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.uc-demo {display:flex;flex-direction:column;gap:.65rem;min-width:0;padding:1rem}
-.uc-demo .svc-name {font-size:.95rem;line-height:1.4;margin:0}
-.uc-demo-stage {display:flex;align-items:center;justify-content:center;min-height:156px;padding:12px;border-radius:8px;background:#fff;color:#171717;overflow:hidden}
-.uc-variant-stage {flex-direction:column;gap:16px}
-.uc-primary-preview {box-sizing:border-box;display:flex;flex:0 0 auto;align-items:center;justify-content:center;width:159px;height:39px;border:2px solid transparent;border-radius:94px;background:#ffdf70;color:#000;font:500 14px/1 Roboto,Arial,sans-serif}
-.uc-primary-preview[data-variant="pressed"] {background:#fee695}
-.uc-primary-preview[data-variant="selected"] {background:#f4cf4f}
-.uc-primary-preview[data-variant="outline"] {background:transparent;border-color:#ffdf70}
-.uc-primary-preview[data-variant="disabled"] {background:#ffdf70}
-.uc-filter-chip {box-sizing:border-box;display:flex;align-items:center;gap:8px;width:102px;height:32px;padding:6px 16px 6px 8px;border:1px solid #605d62;border-radius:8px;background:transparent;color:#605d62;font:500 14px/1 Roboto,Arial,sans-serif;cursor:pointer}
-.uc-filter-chip[aria-pressed="true"] {background:#fee695;color:#302d32}
-.uc-filter-chip svg {width:18px;height:18px;flex-shrink:0;color:#00a99b}
-.uc-control-label {display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.8rem;font-weight:500;color:var(--white)}
-.uc-select {width:100%;height:38px;padding:0 .5rem;border-radius:6px;border:1px solid var(--white40);background:var(--pink-dark);color:var(--white);font:400 .85rem Inter,sans-serif}
-.uc-select option {background:var(--pink-dark);color:var(--white)}
-.uc-detail {font-size:.75rem;line-height:1.4;color:var(--white80);margin:0;text-wrap:pretty}
-.uc-layout-stage {min-height:156px}
-.uc-product-card {--uc-width:160px;display:flex;flex-direction:column;width:max-content;max-width:100%;border:.5px solid #605d62;border-radius:5.325px;background:#fff;overflow:hidden;color:#171717;font:400 8px/1.2 Roboto,Arial,sans-serif}
-.uc-product-head {box-sizing:border-box;width:var(--uc-width);max-width:100%;height:auto;min-height:32px;display:flex;align-items:center;padding:7px}
-.uc-product-head strong,.uc-product-head small {display:block;font-size:8px}
-.uc-product-head small {font-size:7px}
-.uc-product-image {display:block;width:100%;height:86px;object-fit:cover}
-.uc-product-foot {box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;width:var(--uc-width);max-width:100%;min-height:18px;padding:0 5px 2px 7px;color:#605d62;font-size:7px}
-.uc-product-foot span:last-child {font-size:14px;color:#171717}
-#uc-card-width {width:100%;height:38px;margin:0;accent-color:var(--yellow);cursor:ew-resize}
-#uc-card-width-output {white-space:nowrap;color:var(--yellow);font-variant-numeric:tabular-nums}
-.usados-case-link {margin-top:1rem}
+/* Compact introduction and evidence cards: original Figma material only. */
+.usados-intro-layout {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(18px,3vw,32px);align-items:center;position:relative}
+.usados-intro-layout .showcase-notes-trigger {position:absolute;top:0;right:0;z-index:1;margin:8px}
+.usados-intro-copy {min-width:0}
+.usados-intro-copy .figma-links {display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;margin-top:1rem}
+.usados-intro-copy .figma-open {font-family:inherit;cursor:pointer;white-space:normal;text-align:left;max-width:100%}
+.usados-intro-layout .usados-hero-image {margin:0;min-width:0}
+.usados-evidence-heading {margin:2rem 0 .75rem;font-size:1.05rem}
+.usados-evidence {margin-top:.75rem;gap:1.5rem 12px}
+.usados-evidence .gallery-controls {box-sizing:border-box;min-height:60px}
+.usados-evidence .gallery-static {display:flex;align-items:center;justify-content:center;color:var(--white80)}
+.gallery-image-group--component-structure {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px}
+.dialog-image-stage .gallery-image-group--component-structure {width:min(100%,140vh);width:min(100%,140dvh);aspect-ratio:1.7}
 .figma-dialog.work-dialog {height:calc(100dvh - 32px);width:min(100% - 32px,1100px)}
 .figma-dialog.work-dialog[open] {grid-template-rows:auto auto minmax(0,1fr) auto;gap:.65rem}
 .figma-dialog .dialog-top {margin:0}
@@ -236,7 +216,10 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
 .figma-frame {width:100%;height:100%;border:0;min-height:0;border-radius:8px;background:#fff}
 .figma-dialog-footer {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.75rem;line-height:1.5;color:var(--white80)}
 .figma-dialog-footer a {white-space:nowrap}
+
 @media(max-width:640px) {
-  .uc-demo-grid {grid-template-columns:minmax(0,1fr)}
+  .usados-intro-layout {grid-template-columns:minmax(0,1fr);align-items:start;gap:1.25rem}
+  .usados-intro-layout .showcase-notes-trigger {margin:0}
+  .usados-intro-copy .page-eyebrow {padding-right:46px}
   .figma-dialog-footer {align-items:flex-start;flex-direction:column;gap:4px}
 }
