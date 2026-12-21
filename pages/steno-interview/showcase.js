@@ -61,7 +61,7 @@ function renderDialog() {
 document.querySelectorAll('[data-gallery]').forEach(figure => {
   const selected = galleries[figure.dataset.gallery];
   const images = selected?.length ? selected : previewSlides;
-  const title = figure.querySelector('figcaption').textContent;
+  const title = (figure.querySelector('.showcase-work-title') || figure.querySelector('figcaption')).textContent.trim();
   const media = figure.querySelector('.showcase-work-media');
   const button = document.createElement('button');
   button.type = 'button';
