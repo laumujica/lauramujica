@@ -12,28 +12,42 @@ document.addEventListener('keydown', event => {
   }
 });
 
-// Add only Laura's approved original images to the numbered galleries.
-// Each entry is an array of {src, alt}. Empty frames have no interactive control.
+// Each gallery accepts Laura's approved originals: [{src, alt}, ...].
+// Until supplied, three neutral preview slides allow the carousel to be reviewed.
 const galleries = {};
+const previewSlides = Array.from({length:3}, () => ({src:null, alt:''}));
 const dialog = document.getElementById('work-dialog');
 const dialogImage = document.getElementById('dialog-image');
+const dialogPlaceholder = document.querySelector('#dialog-stage .gallery-placeholder');
 const dialogTitle = document.getElementById('dialog-title');
 const dialogControls = document.getElementById('dialog-controls');
 let activeGallery = null;
 let activeIndex = 0;
 let opener = null;
 function stepIndex(index, step, length) { return (index + step + length) % length; }
+
+function renderMedia(image, placeholder, item) {
+  const hasImage = Boolean(item.src);
+  image.hidden = !hasImage;
+  placeholder.hidden = hasImage;
+  if (hasImage) {
+    image.src = item.src;
+    image.alt = item.alt;
+  } else {
+    image.removeAttribute('src');
+    image.alt = '';
+  }
+}
 function renderDialog() {
   const item = activeGallery.images[activeIndex];
-  dialogImage.src = item.src;
-  dialogImage.alt = item.alt;
+  renderMedia(dialogImage, dialogPlaceholder, item);
   dialogTitle.textContent = activeGallery.title;
   dialogControls.hidden = activeGallery.images.length < 2;
   document.getElementById('dialog-count').textContent = (activeIndex + 1) + ' / ' + activeGallery.images.length;
 }
 document.querySelectorAll('[data-gallery]').forEach(figure => {
-  const images = galleries[figure.dataset.gallery] || [];
-  if (!images.length) return;
+  const selected = galleries[figure.dataset.gallery];
+  const images = selected?.length ? selected : previewSlides;
   const title = figure.querySelector('figcaption').textContent;
   const media = figure.querySelector('.showcase-work-media');
   const button = document.createElement('button');
@@ -42,14 +56,17 @@ document.querySelectorAll('[data-gallery]').forEach(figure => {
   button.setAttribute('aria-label', 'Enlarge ' + title);
   const image = document.createElement('img');
   image.loading = 'lazy';
-  button.append(image);
+  const placeholder = document.createElement('div');
+  placeholder.className = 'gallery-placeholder';
+  placeholder.setAttribute('aria-hidden', 'true');
+  button.append(placeholder,image);
   media.replaceChildren(button);
   let index = 0;
   const count = document.createElement('span');
   function render() {
-    image.src = images[index].src;
-    image.alt = images[index].alt;
+    renderMedia(image, placeholder, images[index]);
     count.textContent = (index + 1) + ' / ' + images.length;
+    button.setAttribute('aria-label', 'Enlarge ' + title + ', image ' + (index + 1) + ' of ' + images.length);
   }
   if (images.length > 1) {
     const controls = document.createElement('div');
@@ -69,24 +86,31 @@ document.querySelectorAll('[data-gallery]').forEach(figure => {
   render();
   button.addEventListener('click', () => {
     opener = button;
-    activeGallery = {title, images};
+    activeGallery = {title, images, select: next => { index = next; render(); }};
     activeIndex = index;
     renderDialog();
     dialog.showModal();
   });
 });
+function moveDialog(step) {
+  if (!activeGallery) return;
+  activeIndex = stepIndex(activeIndex, step, activeGallery.images.length);
+  renderDialog();
+}
 document.getElementById('dialog-close').addEventListener('click', () => dialog.close());
 dialog.querySelectorAll('[data-dialog-step]').forEach(button => button.addEventListener('click', () => {
-  activeIndex = stepIndex(activeIndex, Number(button.dataset.dialogStep), activeGallery.images.length);
-  renderDialog();
+  moveDialog(Number(button.dataset.dialogStep));
 }));
 dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-dialog.addEventListener('close', () => { opener?.focus(); activeGallery = null; });
+dialog.addEventListener('close', () => {
+  activeGallery?.select(activeIndex);
+  opener?.focus();
+  activeGallery = null;
+});
 dialog.addEventListener('keydown', event => {
   if (!activeGallery || activeGallery.images.length < 2) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
-    activeIndex = stepIndex(activeIndex, event.key === 'ArrowLeft' ? -1 : 1, activeGallery.images.length);
-    renderDialog();
+    moveDialog(event.key === 'ArrowLeft' ? -1 : 1);
   }
 });

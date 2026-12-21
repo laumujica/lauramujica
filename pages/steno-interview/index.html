@@ -9,9 +9,9 @@
   <link rel="icon" type="image/png" href="../../img/Favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css?v=heading-navigation-20261208">
-  <link rel="stylesheet" href="./showcase.css?v=20261221-design-system">
+  <link rel="stylesheet" href="./showcase.css?v=20261221-gallery-hero">
   <script src="../../js/main.js?v=site-nav-20261013" defer></script>
-  <script src="./showcase.js?v=20261221-design-system" defer></script>
+  <script src="./showcase.js?v=20261221-gallery-hero" defer></script>
 </head>
 <body class="selection-branded showcase-page">
   <canvas class="noise" id="noiseCanvas" aria-hidden="true"></canvas>
@@ -40,15 +40,18 @@
 
   <main class="page active">
     <div class="page-inner showcase-inner">
-      <section id="intro" aria-labelledby="intro-title">
-        <div class="page-eyebrow">December 22, 2026</div>
-        <h1 class="page-title" id="intro-title">Creative Work Showcase</h1>
-        <p class="about-body showcase-intro">I bring together visual design, technology, and an understanding of how creative work happens — connecting ideas, people, and processes to build thoughtful outcomes.</p>
-        <ul class="hero-points">
-          <li>15+ years across brand identity, visual design, print, and digital experiences</li>
-          <li>Experience working across creative, technical, and operational disciplines</li>
-          <li>Interested in systems, collaboration, and making creative processes work better</li>
-        </ul>
+      <section class="showcase-hero" id="intro" aria-labelledby="intro-title">
+        <div class="showcase-hero-copy">
+          <div class="page-eyebrow">December 22, 2026</div>
+          <h1 class="page-title" id="intro-title">Creative Work <span>Showcase</span></h1>
+          <p class="about-body showcase-intro">I bring together visual design, technology, and an understanding of how creative work happens — connecting ideas, people, and processes to build thoughtful outcomes.</p>
+          <ul class="hero-points">
+            <li>15+ years across brand identity, visual design, print, and digital experiences</li>
+            <li>Experience working across creative, technical, and operational disciplines</li>
+            <li>Interested in systems, collaboration, and making creative processes work better</li>
+          </ul>
+        </div>
+        <div class="img-block showcase-hero-visual" aria-hidden="true"></div>
       </section>
 
       <div class="section-divider" aria-hidden="true"></div>
@@ -78,6 +81,10 @@
           <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
           <figcaption>Packaging</figcaption>
         </figure>
+        <figure class="showcase-work" data-gallery="10">
+          <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
+          <figcaption>Uniforms</figcaption>
+        </figure>
         <figure class="showcase-work" data-gallery="06">
           <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
           <figcaption>Wholesale communication</figcaption>
@@ -93,10 +100,6 @@
         <figure class="showcase-work" data-gallery="09">
           <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
           <figcaption>Social media applications</figcaption>
-        </figure>
-        <figure class="showcase-work" data-gallery="10">
-          <div class="img-block showcase-work-media"><div class="img-block-inner" aria-hidden="true"></div></div>
-          <figcaption>Uniforms</figcaption>
         </figure>
         </div>
       </section>
@@ -135,7 +138,7 @@
   <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top"></button>
   <dialog class="work-dialog" id="work-dialog" aria-labelledby="dialog-title">
     <div class="dialog-top"><h2 class="svc-name" id="dialog-title"></h2><button type="button" id="dialog-close" aria-label="Close image viewer">×</button></div>
-    <img class="dialog-image" id="dialog-image" alt="">
+    <div class="dialog-image-stage" id="dialog-stage"><div class="gallery-placeholder" aria-hidden="true"></div><img class="dialog-image" id="dialog-image" alt="" hidden></div>
     <div class="gallery-controls" id="dialog-controls" hidden>
       <button type="button" data-dialog-step="-1" aria-label="Previous image">←</button>
       <span id="dialog-count" aria-live="polite"></span>
