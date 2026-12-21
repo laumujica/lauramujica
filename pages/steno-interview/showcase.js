@@ -233,3 +233,23 @@ dialog.addEventListener('keydown', event => {
     moveDialog(event.key === 'ArrowLeft' ? -1 : 1);
   }
 });
+
+/* Optional section notes use a separate dialog to preserve every gallery's state. */
+const notesDialog = document.getElementById('notes-dialog');
+const notesTitle = document.getElementById('notes-title');
+const notesBody = document.getElementById('notes-body');
+let notesOpener = null;
+document.querySelectorAll('[data-notes]').forEach(button => {
+  button.addEventListener('click', () => {
+    const template = document.getElementById('notes-' + button.dataset.notes);
+    if (!template) return;
+    notesOpener = button;
+    notesTitle.textContent = template.dataset.title;
+    notesBody.replaceChildren(template.content.cloneNode(true));
+    notesDialog.showModal();
+    notesBody.scrollTop = 0;
+  });
+});
+document.getElementById('notes-close').addEventListener('click', () => notesDialog.close());
+notesDialog.addEventListener('click', event => { if (event.target === notesDialog) notesDialog.close(); });
+notesDialog.addEventListener('close', () => { notesOpener?.focus(); notesOpener = null; });
