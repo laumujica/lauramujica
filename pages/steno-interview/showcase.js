@@ -27,6 +27,12 @@ const galleries = {
     {src: './assets/la-fabrica/labels/LF_etiquetas-cajoncitos-posado_exported.webp', alt: 'Exported full-color display label imposition with print specifications and trim marks', kind: 'Prepress imposition'},
     {src: './assets/la-fabrica/labels/LF_labels-cajoncito-posed(2).webp', alt: 'Illustrator workspace for the display label imposition, showing guides and alignment', kind: 'Illustrator workspace'}
   ],
+  '03': [
+    {src: './assets/la-fabrica/signage/4_signageL1_fina-product.webp', alt: 'Photograph of the rebranded exterior signage installed at La Fábrica’s original storefront', kind: 'Final installation'},
+    {src: './assets/la-fabrica/signage/2_signageL1_manual-sketch.webp', alt: 'Hand-drawn sketch of the original store façade and proposed sign', kind: 'Hand-drawn concept'},
+    {src: './assets/la-fabrica/signage/1_signageL1_digital-asset.webp', alt: 'Original large-format signage artwork for La Fábrica’s first store', kind: 'Original artwork\n4.95 × 2.13 m · 194.9 × 83.9 in'},
+    {src: './assets/la-fabrica/signage/3_signageL1_digital-composition.webp', alt: 'Digital composition of the proposed signage on the original storefront', kind: 'Digital mockup'}
+  ],
   '08': [
     {src: './assets/la-fabrica/photography/LF_photography1.JPG', alt: 'Stuffed chicken roulade with mixed salad'},
     {src: './assets/la-fabrica/photography/LF_photography2.JPG', alt: 'Sliced chicken roulade and cherry tomatoes'},
