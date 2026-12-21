@@ -57,14 +57,27 @@ const galleries = {
   '10': [
     {src: './assets/la-fabrica/uniforms/uniforms_green-tshirt.webp', alt: 'Original green staff T-shirt design mockup with the white and yellow La Fábrica logo', kind: 'Original design mockup — Green T-shirt', yellow: true},
     {src: './assets/la-fabrica/uniforms/uniforms_white-tshirt.webp', alt: 'Original white staff T-shirt design mockup with the green and yellow La Fábrica logo', kind: 'Original design mockup — White T-shirt', yellow: true},
-    {src: './assets/la-fabrica/uniforms/uniforms_hats.webp', alt: 'Original white and green cap design mockups with the La Fábrica symbol', kind: 'Original design mockups — Caps'}
+    {src: './assets/la-fabrica/uniforms/uniforms_hats.webp', alt: 'Original white and green cap design mockups with the La Fábrica symbol', kind: 'Original design mockups — Caps', padded: true}
   ],
   '06': [
-    {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad'},
+    {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad', zoomed: true},
     {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-front.webp', alt: 'Single-ink promotional flyer with product price lists, delivery and ordering information', kind: 'Promotional flyer — Front'},
     {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-back.webp', alt: 'Reverse of the single-ink promotional flyer with meal bundles and a QR code', kind: 'Promotional flyer — Back'},
     {src: './assets/la-fabrica/sales/consumer_delivery-enjoy.webp', alt: 'Single-ink delivery insert thanking customers and inviting feedback', kind: 'Delivery thank-you card'},
     {src: './assets/la-fabrica/sales/consumer_online-card-transfer-pay-redacted.webp', alt: 'Digital payment information card showing the La Fábrica brand; all personal and bank details permanently redacted', kind: 'Digital payment card — Details redacted'}
+  ],
+  '09': [
+    {src: './assets/la-fabrica/social/ig_post-rebranding.webp', alt: 'Published Instagram rebranding announcement designed by Laura Mujica', kind: 'Rebranding announcement — My design', white: true},
+    {src: './assets/la-fabrica/social/ig_rebranding-proposal.webp', alt: 'Original Instagram announcement design mockup, with illustrative interface and engagement figures', kind: 'Rebranding announcement — Design mockup', white: true},
+    {src: './assets/la-fabrica/social/ig_profile.webp', alt: 'Instagram profile showing the updated La Fábrica visual identity', kind: 'Brand identity on Instagram', white: true},
+    {layout: 'social-examples', group: [
+      {src: './assets/la-fabrica/social/ig_post.webp', alt: 'External agency product promotion using La Fábrica’s brand assets'},
+      {src: './assets/la-fabrica/social/ig_post1-1.webp', alt: 'External agency recipe carousel cover using La Fábrica’s brand assets'}
+    ], kind: 'Brand applications — External agency'},
+    {layout: 'social-carousel', group: [
+      {src: './assets/la-fabrica/social/ig_post1-2.webp', alt: 'External agency recipe carousel ingredients slide'},
+      {src: './assets/la-fabrica/social/ig_post1-3.webp', alt: 'External agency recipe carousel preparation slide'}
+    ], kind: 'Carousel design — External agency'}
   ],
   '08': [
     {src: './assets/la-fabrica/photography/LF_photography1.JPG', alt: 'Stuffed chicken roulade with mixed salad'},
@@ -98,6 +111,8 @@ function renderMedia(image, placeholder, item) {
   placeholder.hidden = hasImage || hasGroup;
   image.classList.toggle('gallery-image-white', Boolean(item.white));
   image.classList.toggle('gallery-image-yellow', Boolean(item.yellow));
+  image.classList.toggle('gallery-image-padded', Boolean(item.padded));
+  image.classList.toggle('gallery-image-zoomed', Boolean(item.zoomed));
   let group = image.parentElement.querySelector('.gallery-image-group');
   if (hasGroup) {
     if (!group) {

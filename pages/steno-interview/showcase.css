@@ -68,8 +68,8 @@
 .gallery-open img,.gallery-placeholder {display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .gallery-placeholder {background:var(--white08)}
 .showcase-work[data-gallery="06"] .gallery-open img {object-position:center top}
-.showcase-work[data-gallery="03"] .gallery-open img {object-position:center 7.5%}
-.showcase-work[data-gallery="04"] .gallery-open img {object-position:center top}
+.showcase-work[data-gallery="03"] .gallery-open img {object-position:center 32.5%}
+.showcase-work[data-gallery="04"] .gallery-open img {object-position:center 20.5%}
 .gallery-open img[hidden],.gallery-open .gallery-placeholder[hidden] {display:none}
 .gallery-open::after {
   content:"↗";position:absolute;top:10px;right:10px;
@@ -99,6 +99,15 @@
 .gallery-open .gallery-image-group--triptych img {object-fit:cover}
 .dialog-image-stage .gallery-image-group--triptych {width:min(100%,105vh);width:min(100%,105dvh);aspect-ratio:3477/2048}
 .dialog-image-stage .gallery-image-group--lockups {width:min(100%,95vh);width:min(100%,95dvh);aspect-ratio:3124/2048}
+/* Scoped thumbnail adjustments; full-size artwork stays unchanged in the viewer. */
+.gallery-open img.gallery-image-padded {object-fit:contain;background:#fff;box-sizing:border-box;padding:2%}
+.gallery-open:has(img.gallery-image-zoomed) {overflow:hidden}
+.gallery-open img.gallery-image-zoomed {transform:scale(1.035);transform-origin:center 25%}
+.showcase-work[data-gallery="09"] .gallery-open img.gallery-image-white {object-fit:contain;background:#fff}
+.gallery-image-group--social-examples {grid-template-columns:minmax(0,5fr) minmax(0,4fr)}
+.gallery-image-group--social-carousel {grid-template-columns:repeat(2,minmax(0,1fr))}
+.dialog-image-stage .gallery-image-group--social-examples {width:min(100%,112vh);width:min(100%,112dvh);aspect-ratio:9/5}
+.dialog-image-stage .gallery-image-group--social-carousel {width:min(100%,100vh);width:min(100%,100dvh);aspect-ratio:8/5}
 .signage-proposal-link {grid-column:1/-1;text-align:center;margin-top:-.5rem}
 .gallery-controls button,.dialog-top button {
   display:grid;place-items:center;min-width:44px;min-height:44px;
