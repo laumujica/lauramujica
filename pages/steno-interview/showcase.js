@@ -270,27 +270,15 @@ document.getElementById('notes-close').addEventListener('click', () => notesDial
 notesDialog.addEventListener('click', event => { if (event.target === notesDialog) notesDialog.close(); });
 notesDialog.addEventListener('close', () => { notesOpener?.focus(); notesOpener = null; });
 
-/* Open the actual design file, targeted to the selected original component. */
+/* Native Figma interview playground: original linked instances and native prototype controls. */
 const figmaDialog = document.getElementById('figma-dialog');
 const figmaOpen = document.getElementById('figma-open');
 const figmaFrame = document.getElementById('figma-frame');
-const figmaDirect = document.getElementById('figma-direct');
-const figmaTabs = [...figmaDialog.querySelectorAll('[data-figma-node]')];
-let activeFigmaNode = '916-7206';
-function setFigmaNode(node) {
-  activeFigmaNode = node;
-  figmaTabs.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.figmaNode === node)));
-  const figmaPath = '/design/vN3JBEAWVuOlprHGdol2je/Usados-Copados?node-id=' + node + '&page-id=901%3A6125';
-  figmaFrame.src = 'https://embed.figma.com' + figmaPath + '&embed-host=share';
-  figmaDirect.href = 'https://www.figma.com' + figmaPath;
-}
+const figmaPlaygroundUrl = 'https://embed.figma.com/proto/vN3JBEAWVuOlprHGdol2je/Usados-Copados?kind=proto&node-id=2378-12219&page-id=901%3A6125&starting-point-node-id=2378%3A12219&scaling=contain&content-scaling=fixed&embed-host=share&hide-ui=1';
 figmaOpen.addEventListener('click', () => {
   figmaDialog.showModal();
-  setFigmaNode(activeFigmaNode);
+  figmaFrame.src = figmaPlaygroundUrl;
 });
-figmaTabs.forEach(button => button.addEventListener('click', () => {
-  if (activeFigmaNode !== button.dataset.figmaNode) setFigmaNode(button.dataset.figmaNode);
-}));
 document.getElementById('figma-close').addEventListener('click', () => figmaDialog.close());
 figmaDialog.addEventListener('click', event => { if (event.target === figmaDialog) figmaDialog.close(); });
 figmaDialog.addEventListener('close', () => { figmaFrame.removeAttribute('src'); figmaOpen.focus(); });

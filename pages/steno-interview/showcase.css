@@ -208,11 +208,8 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
 .gallery-image-group--component-structure {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px}
 .dialog-image-stage .gallery-image-group--component-structure {width:min(100%,140vh);width:min(100%,140dvh);aspect-ratio:1.7}
 .figma-dialog.work-dialog {height:calc(100dvh - 32px);width:min(100% - 32px,1100px)}
-.figma-dialog.work-dialog[open] {grid-template-rows:auto auto minmax(0,1fr) auto;gap:.65rem}
+.figma-dialog.work-dialog[open] {grid-template-rows:auto minmax(0,1fr) auto;gap:.65rem}
 .figma-dialog .dialog-top {margin:0}
-.figma-dialog-controls {display:flex;flex-wrap:wrap;gap:8px}
-.figma-dialog-controls button {border:1px solid var(--white40);border-radius:99px;padding:.5rem .85rem;color:var(--white);background:transparent;cursor:pointer;font:400 .8rem Inter,sans-serif}
-.figma-dialog-controls button[aria-pressed="true"],.figma-dialog-controls button:hover {background:var(--yellow);color:var(--pink-dark)}
 .figma-frame {width:100%;height:100%;border:0;min-height:0;border-radius:8px;background:#fff}
 .figma-dialog-footer {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.75rem;line-height:1.5;color:var(--white80)}
 .figma-dialog-footer a {white-space:nowrap}
