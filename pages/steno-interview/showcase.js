@@ -15,6 +15,8 @@ document.addEventListener('keydown', event => {
 // Each gallery accepts Laura's approved originals: [{src, alt}, ...].
 // Until supplied, three neutral preview slides allow the carousel to be reviewed.
 const galleries = {
+  '11': [{src: './assets/ueni/UENI_web-example-1.webp', alt: 'Full community counseling homepage designed at UENI, featuring a warm palette and empathetic photography', position: 'center top', longPage: true}],
+  '12': [{src: './assets/ueni/UENI_web-example-2.webp', alt: 'Full business consulting homepage designed at UENI, featuring a blue and orange palette and professional imagery', position: 'center top', longPage: true}],
   '01': [
     {layout: 'triptych', group: [
       {src: './assets/la-fabrica/identity/identity_vertical-logo-years-white.webp', alt: 'Vertical anniversary logo on white'},
@@ -94,6 +96,7 @@ const galleries = {
 const previewSlides = Array.from({length:3}, () => ({src:null, alt:''}));
 const dialog = document.getElementById('work-dialog');
 const dialogImage = document.getElementById('dialog-image');
+const dialogStage = document.getElementById('dialog-stage');
 const dialogPlaceholder = document.querySelector('#dialog-stage .gallery-placeholder');
 const dialogTitle = document.getElementById('dialog-title');
 const dialogControls = document.getElementById('dialog-controls');
@@ -146,6 +149,8 @@ function renderKind(element, item) {
 }
 function renderDialog() {
   const item = activeGallery.images[activeIndex];
+  dialog.classList.toggle('work-dialog--long-page', Boolean(item.longPage));
+  dialogStage.scrollTop = 0;
   renderMedia(dialogImage, dialogPlaceholder, item);
   renderKind(dialogKind, item);
   dialogTitle.textContent = activeGallery.title;
@@ -219,6 +224,7 @@ dialog.addEventListener('close', () => {
   activeGallery?.select(activeIndex);
   opener?.focus();
   activeGallery = null;
+  dialog.classList.remove('work-dialog--long-page');
 });
 dialog.addEventListener('keydown', event => {
   if (!activeGallery || activeGallery.images.length < 2) return;

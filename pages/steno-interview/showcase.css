@@ -115,6 +115,15 @@
   cursor:pointer;font:500 1.1rem/1 Inter,sans-serif;
 }
 .gallery-controls button:hover,.dialog-top button:hover {background:var(--yellow);color:var(--pink-dark)}
+.showcase-outcome {display:flex;align-items:center;gap:.85rem;border-left:1px solid var(--yellow);padding:.25rem 0 .25rem .85rem;margin:1rem 0}
+.showcase-outcome strong {font:800 clamp(1.35rem,3vw,1.8rem)/1.15 "Syne",sans-serif;color:var(--yellow);white-space:nowrap}
+.showcase-outcome .svc-desc {margin:0;max-width:610px}
+.ueni-responsibilities {max-width:none}
+.ueni-workflow {list-style:none;display:flex;align-items:center;gap:.5rem;margin:1.5rem 0 0;padding:.85rem 0;border-top:1px solid var(--white15);border-bottom:1px solid var(--white15);overflow-x:auto}
+.ueni-workflow li {position:relative;flex:1;min-width:78px;text-align:center;font-size:.78rem;font-weight:400;line-height:1.4;padding:0 .65rem;color:var(--white80)}
+.ueni-workflow li:not(:last-child)::after {content:"→";position:absolute;right:-.53rem;top:50%;transform:translateY(-50%);color:var(--white60)}
+.ueni-workflow-role strong,.ueni-workflow-role span {display:block;color:var(--yellow)}
+.ueni-workflow-role span {font-size:.7rem;margin-top:.1rem}
 .usados-hero-image {margin:1.5rem 0}
 .usados-hero-image img {display:block;width:100%;height:auto}
 .usados-foundations {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:1.5rem 0}
@@ -132,6 +141,10 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
   border:1px solid var(--white40);border-radius:14px;overflow:hidden;
 }
 .work-dialog[open] {display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+/* Long website screenshots scroll independently inside the existing image viewer. */
+.work-dialog--long-page[open] {height:calc(100vh - 32px);height:calc(100dvh - 32px);grid-template-rows:auto minmax(0,1fr)}
+.work-dialog--long-page .dialog-image-stage {display:block;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.work-dialog--long-page .dialog-image {width:100%;height:auto;max-height:none;object-fit:initial}
 .work-dialog::backdrop {background:#000b}
 .dialog-top {display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:clamp(.4rem,1.5vh,1rem)}
 .dialog-top .svc-name {margin:0}
