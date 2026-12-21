@@ -34,25 +34,25 @@ const galleries = {
     {src: './assets/la-fabrica/labels/labels_pack-chiken_mila_1-ink_mockup.webp', alt: 'AI-generated mockup of the single-ink chicken cutlet label on a packaged product', kind: 'AI-generated mockup'},
     {src: './assets/la-fabrica/labels/labels_pack-chiken_mila_1-ink.webp', alt: 'Original single-ink chicken cutlet label artwork', kind: 'Original label artwork', white: true},
     {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb_1-ink.webp', alt: 'Original single-ink chicken burger label artwork', kind: 'Original label artwork', white: true},
-    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb_1-ink_mockup.webp', alt: 'AI-generated mockup of the single-ink chicken burger label on a packaged product', kind: 'AI-generated mockup'},
-    {src: './assets/la-fabrica/labels/labels_nutritional-info_1-ink.webp', alt: 'Original black-ink chicken cutlet label with nutritional information', kind: 'Original label artwork'},
-    {src: './assets/la-fabrica/labels/labels_pack-chiken_mila-posed.webp', alt: 'Chicken cutlet label imposition on a print sheet with trim marks', kind: 'Prepress imposition'},
-    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb-posed.webp', alt: 'Chicken burger label imposition on a print sheet with simple cuts', kind: 'Prepress imposition'},
-    {src: './assets/la-fabrica/labels/LF_labels-cajoncito_mockup.webp', alt: 'AI-generated mockup of a yellow chicken meatball display label at a deli counter', kind: 'AI-generated mockup'},
-    {src: './assets/la-fabrica/labels/LF_etiquetas-cajoncitos-posado_exported.webp', alt: 'Exported full-color display label imposition with print specifications and trim marks', kind: 'Prepress imposition'},
-    {src: './assets/la-fabrica/labels/LF_labels-cajoncito-posed(2).webp', alt: 'Illustrator workspace for the display label imposition, showing guides and alignment', kind: 'Illustrator workspace'}
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb_1-ink_mockup.webp', alt: 'AI-generated mockup of the single-ink chicken burger label on a packaged product', kind: 'AI-generated mockup', contain: true},
+    {src: './assets/la-fabrica/labels/labels_nutritional-info_1-ink.webp', alt: 'Original black-ink chicken cutlet label with nutritional information', kind: 'Original label artwork', contain: true},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_mila-posed.webp', alt: 'Chicken cutlet label imposition on a print sheet with trim marks', kind: 'Prepress imposition', contain: true},
+    {src: './assets/la-fabrica/labels/labels_pack-chiken_hamb-posed.webp', alt: 'Chicken burger label imposition on a print sheet with simple cuts', kind: 'Prepress imposition', contain: true},
+    {src: './assets/la-fabrica/labels/LF_labels-cajoncito_mockup.webp', alt: 'AI-generated mockup of a yellow chicken meatball display label at a deli counter', kind: 'AI-generated mockup', contain: true},
+    {src: './assets/la-fabrica/labels/LF_etiquetas-cajoncitos-posado_exported.webp', alt: 'Exported full-color display label imposition with print specifications and trim marks', kind: 'Prepress imposition', contain: true},
+    {src: './assets/la-fabrica/labels/LF_labels-cajoncito-posed(2).webp', alt: 'Illustrator workspace for the display label imposition, showing guides and alignment', kind: 'Illustrator workspace', contain: true}
   ],
   '03': [
-    {src: './assets/la-fabrica/signage/4_signageL1_fina-product.webp', alt: 'Photograph of the rebranded exterior signage installed at La Fábrica’s original storefront', kind: 'Final installation'},
-    {src: './assets/la-fabrica/signage/2_signageL1_manual-sketch.webp', alt: 'Hand-drawn sketch of the original store façade and proposed sign', kind: 'Hand-drawn concept'},
-    {src: './assets/la-fabrica/signage/1_signageL1_digital-asset.webp', alt: 'Original large-format signage artwork for La Fábrica’s first store', kind: 'Original artwork\n4.95 × 2.13 m · 194.9 × 83.9 in'},
-    {src: './assets/la-fabrica/signage/3_signageL1_digital-composition.webp', alt: 'Digital composition of the proposed signage on the original storefront', kind: 'Digital mockup'}
+    {src: './assets/la-fabrica/signage/4_signageL1_fina-product.webp', alt: 'Photograph of the rebranded exterior signage installed at La Fábrica’s original storefront', kind: 'Final installation', position: 'center 32.5%'},
+    {src: './assets/la-fabrica/signage/2_signageL1_manual-sketch.webp', alt: 'Hand-drawn sketch of the original store façade and proposed sign', kind: 'Hand-drawn concept', contain: true},
+    {src: './assets/la-fabrica/signage/1_signageL1_digital-asset.webp', alt: 'Original large-format signage artwork for La Fábrica’s first store', kind: 'Original artwork\n4.95 × 2.13 m · 194.9 × 83.9 in', contain: true},
+    {src: './assets/la-fabrica/signage/3_signageL1_digital-composition.webp', alt: 'Digital composition of the proposed signage on the original storefront', kind: 'Digital mockup', position: 'center 32.5%'}
   ],
   '04': [
-    {src: './assets/la-fabrica/signage/4_signageL2_final-product.webp', alt: 'Photograph of the finished storefront signage for La Fábrica’s second location', kind: 'Final installation'},
-    {src: './assets/la-fabrica/signage/2_signageL2_manual-sketch.webp', alt: 'Hand-drawn sketch of the second store facade and awning', kind: 'Hand-drawn concept'},
-    {src: './assets/la-fabrica/signage/1_signageL2_digital-asset.webp', alt: 'Original large-format signage artwork listing the products sold at the second store', kind: 'Original artwork\n2.80 × 1.20 m · 110.2 × 47.2 in'},
-    {src: './assets/la-fabrica/signage/3_signageL2_digital-composition.webp', alt: 'Digital composition showing the proposed signage on the second storefront', kind: 'Digital mockup'}
+    {src: './assets/la-fabrica/signage/4_signageL2_final-product.webp', alt: 'Photograph of the finished storefront signage for La Fábrica’s second location', kind: 'Final installation', position: 'center 20.5%'},
+    {src: './assets/la-fabrica/signage/2_signageL2_manual-sketch.webp', alt: 'Hand-drawn sketch of the second store facade and awning', kind: 'Hand-drawn concept', contain: true},
+    {src: './assets/la-fabrica/signage/1_signageL2_digital-asset.webp', alt: 'Original large-format signage artwork listing the products sold at the second store', kind: 'Original artwork\n2.80 × 1.20 m · 110.2 × 47.2 in', contain: true},
+    {src: './assets/la-fabrica/signage/3_signageL2_digital-composition.webp', alt: 'Digital composition showing the proposed signage on the second storefront', kind: 'Digital mockup', position: 'center 20.5%'}
   ],
   '10': [
     {src: './assets/la-fabrica/uniforms/uniforms_green-tshirt.webp', alt: 'Original green staff T-shirt design mockup with the white and yellow La Fábrica logo', kind: 'Original design mockup — Green T-shirt', yellow: true},
@@ -60,11 +60,11 @@ const galleries = {
     {src: './assets/la-fabrica/uniforms/uniforms_hats.webp', alt: 'Original white and green cap design mockups with the La Fábrica symbol', kind: 'Original design mockups — Caps', padded: true}
   ],
   '06': [
-    {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad', zoomed: true},
-    {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-front.webp', alt: 'Single-ink promotional flyer with product price lists, delivery and ordering information', kind: 'Promotional flyer — Front'},
-    {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-back.webp', alt: 'Reverse of the single-ink promotional flyer with meal bundles and a QR code', kind: 'Promotional flyer — Back'},
-    {src: './assets/la-fabrica/sales/consumer_delivery-enjoy.webp', alt: 'Single-ink delivery insert thanking customers and inviting feedback', kind: 'Delivery thank-you card'},
-    {src: './assets/la-fabrica/sales/consumer_online-card-transfer-pay-redacted.webp', alt: 'Digital payment information card showing the La Fábrica brand; all personal and bank details permanently redacted', kind: 'Digital payment card — Details redacted'}
+    {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad', zoomed: true, position: 'center top'},
+    {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-front.webp', alt: 'Single-ink promotional flyer with product price lists, delivery and ordering information', kind: 'Promotional flyer — Front', contain: true},
+    {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-back.webp', alt: 'Reverse of the single-ink promotional flyer with meal bundles and a QR code', kind: 'Promotional flyer — Back', contain: true},
+    {src: './assets/la-fabrica/sales/consumer_delivery-enjoy.webp', alt: 'Single-ink delivery insert thanking customers and inviting feedback', kind: 'Delivery thank-you card', contain: true},
+    {src: './assets/la-fabrica/sales/consumer_online-card-transfer-pay-redacted.webp', alt: 'Digital payment information card showing the La Fábrica brand; all personal and bank details permanently redacted', kind: 'Digital payment card — Details redacted', contain: true}
   ],
   '09': [
     {src: './assets/la-fabrica/social/ig_post-rebranding.webp', alt: 'Published Instagram rebranding announcement designed by Laura Mujica', kind: 'Rebranding announcement — My design', white: true},
@@ -76,7 +76,7 @@ const galleries = {
     ], kind: 'Brand applications — External agency'},
     {layout: 'social-carousel', group: [
       {src: './assets/la-fabrica/social/ig_post1-2.webp', alt: 'External agency recipe carousel ingredients slide'},
-      {src: './assets/la-fabrica/social/ig_post1-3.webp', alt: 'External agency recipe carousel preparation slide'}
+      {src: './assets/la-fabrica/social/ig_post1-5.webp', alt: 'External agency recipe carousel closing slide with the logo, store locations and ordering information'}
     ], kind: 'Carousel design — External agency'}
   ],
   '08': [
@@ -113,6 +113,8 @@ function renderMedia(image, placeholder, item) {
   image.classList.toggle('gallery-image-yellow', Boolean(item.yellow));
   image.classList.toggle('gallery-image-padded', Boolean(item.padded));
   image.classList.toggle('gallery-image-zoomed', Boolean(item.zoomed));
+  image.classList.toggle('gallery-image-contained', Boolean(item.contain || item.white));
+  image.style.setProperty('--gallery-thumb-position', item.position || 'center');
   let group = image.parentElement.querySelector('.gallery-image-group');
   if (hasGroup) {
     if (!group) {
