@@ -33,6 +33,13 @@ const galleries = {
     {src: './assets/la-fabrica/signage/1_signageL1_digital-asset.webp', alt: 'Original large-format signage artwork for La Fábrica’s first store', kind: 'Original artwork\n4.95 × 2.13 m · 194.9 × 83.9 in'},
     {src: './assets/la-fabrica/signage/3_signageL1_digital-composition.webp', alt: 'Digital composition of the proposed signage on the original storefront', kind: 'Digital mockup'}
   ],
+  '06': [
+    {src: './assets/la-fabrica/sales/wholesale_order-pad.webp', alt: 'Monochrome wholesale order pad with product categories, quantities, pricing and balance fields', kind: 'Wholesale order pad'},
+    {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-front.webp', alt: 'Single-ink promotional flyer with product price lists, delivery and ordering information', kind: 'Promotional flyer — Front'},
+    {src: './assets/la-fabrica/sales/consumer_flyer-1-ink-back.webp', alt: 'Reverse of the single-ink promotional flyer with meal bundles and a QR code', kind: 'Promotional flyer — Back'},
+    {src: './assets/la-fabrica/sales/consumer_delivery-enjoy.webp', alt: 'Single-ink delivery insert thanking customers and inviting feedback', kind: 'Delivery thank-you card'},
+    {src: './assets/la-fabrica/sales/consumer_online-card-transfer-pay-redacted.webp', alt: 'Digital payment information card showing the La Fábrica brand; all personal and bank details permanently redacted', kind: 'Digital payment card — Details redacted'}
+  ],
   '08': [
     {src: './assets/la-fabrica/photography/LF_photography1.JPG', alt: 'Stuffed chicken roulade with mixed salad'},
     {src: './assets/la-fabrica/photography/LF_photography2.JPG', alt: 'Sliced chicken roulade and cherry tomatoes'},
