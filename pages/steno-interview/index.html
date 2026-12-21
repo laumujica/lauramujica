@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F2407A">
+  <title>Creative Work Showcase — Laura Mujica</title>
+  <meta name="description" content="A presentation of selected brand, marketing, and design-system work by Laura Mujica.">
+  <link rel="icon" type="image/png" href="/img/Favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="./showcase.css">
+</head>
+<body class="selection-branded showcase-page">
+  <canvas class="noise" id="noiseCanvas" aria-hidden="true"></canvas>
+  <header class="showcase-header">
+    <a class="showcase-mark" href="https://lauramujica.com/" aria-label="Laura Mujica home"><img src="/img/Favicon.png" alt="" width="42" height="42"></a>
+    <nav aria-label="Showcase navigation">
+      <a href="#intro">Introduction</a>
+      <a href="#la-fabrica">La Fábrica</a>
+      <a href="#usados-copados">Usados Copados</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="showcase-hero" id="intro">
+      <div class="showcase-eyebrow">CREATIVE WORK SHOWCASE <span>·</span> DECEMBER 22, 2026</div>
+      <h1>Laura Mujica</h1>
+      <p class="showcase-role">Senior Graphic Designer</p>
+      <div class="hero-copy-grid">
+        <p class="hero-statement">I bring together visual design, technology, and an understanding of how creative work happens — connecting ideas, people, and processes to build thoughtful outcomes.</p>
+        <ul class="hero-points">
+          <li>15+ years across brand identity, visual design, print, and digital experiences</li>
+          <li>Experience working across creative, technical, and operational disciplines</li>
+          <li>Interested in systems, collaboration, and making creative processes work better</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="showcase-section" id="la-fabrica">
+      <div class="section-heading">
+        <div><span class="section-number">01 / BRAND IDENTITY & APPLICATIONS</span><h2>La Fábrica</h2></div>
+        <p>A long-term client relationship spanning five years. This selection focuses on the rebranding and the visual consistency of its applications.</p>
+      </div>
+      <div class="timeline" aria-label="Project timeline">
+        <span>Long-term collaboration</span><i></i><strong>Brand rebranding</strong><i></i><span>Multiple applications</span>
+      </div>
+      <div class="work-grid" id="fabrica-grid">
+        <button class="work-tile" type="button" data-title="Visual identity"><span class="tile-index">01</span><span class="tile-art art-identity">LF</span><span class="tile-title">Visual identity</span></button>
+        <button class="work-tile" type="button" data-title="Product labels"><span class="tile-index">02</span><span class="tile-art art-labels"><b>LABELS</b><i></i><i></i><i></i></span><span class="tile-title">Product labels</span></button>
+        <button class="work-tile" type="button" data-title="Signage 01"><span class="tile-index">03</span><span class="tile-art art-sign"><b>LA FÁBRICA</b></span><span class="tile-title">Signage 01</span></button>
+        <button class="work-tile" type="button" data-title="Signage 02"><span class="tile-index">04</span><span class="tile-art art-sign alt"><b>LA FÁBRICA</b></span><span class="tile-title">Signage 02</span></button>
+        <button class="work-tile" type="button" data-title="Packaging"><span class="tile-index">05</span><span class="tile-art art-package"><span>LF</span></span><span class="tile-title">Packaging</span></button>
+        <button class="work-tile" type="button" data-title="Wholesale communication"><span class="tile-index">06</span><span class="tile-art art-wholesale"><b>WHOLESALE</b><small>PRODUCT · QUALITY · SUPPLY</small></span><span class="tile-title">Wholesale communication</span></button>
+        <button class="work-tile" type="button" data-title="Consumer communication"><span class="tile-index">07</span><span class="tile-art art-consumer"><b>GOOD FOOD<br>GOOD MOMENTS</b></span><span class="tile-title">Consumer communication</span></button>
+        <button class="work-tile" type="button" data-title="Product photography"><span class="tile-index">08</span><span class="tile-art art-photo"><span>PRODUCT<br>PHOTOGRAPHY</span></span><span class="tile-title">Product photography</span></button>
+        <button class="work-tile" type="button" data-title="Social media applications"><span class="tile-index">09</span><span class="tile-art art-social"><b> SOCIAL<br>MEDIA</b><i></i><i></i></span><span class="tile-title">Social media applications</span></button>
+        <button class="work-tile" type="button" data-title="Uniforms"><span class="tile-index">10</span><span class="tile-art art-uniform"><span>LF</span></span><span class="tile-title">Uniforms</span></button>
+      </div>
+    </section>
+
+    <section class="showcase-section usados-section" id="usados-copados">
+      <div class="section-heading">
+        <div><span class="section-number">02 / UI DESIGN & FIGMA SYSTEM</span><h2>Usados Copados</h2></div>
+        <p>A four-month independent project focused on translating a visual identity into a consistent interface and a reusable component system.</p>
+      </div>
+      <figure class="usados-hero-image"><img src="/img/projects/usados-copados/hero-phones.webp" alt="Usados Copados interface shown across mobile screens" loading="lazy"></figure>
+      <div class="usados-foundations">
+        <article><span>01</span><h3>Foundations</h3><p>Typography, color roles, layout grid, and spacing rules.</p></article>
+        <article><span>02</span><h3>Components</h3><p>Reusable patterns, variants, interface states, and organized layers.</p></article>
+        <article><span>03</span><h3>Applied interface</h3><p>Consistent visual patterns across screens and user journeys.</p></article>
+      </div>
+      <div class="component-demo">
+        <div class="component-demo-copy"><span class="section-number">COMPONENT PLAYGROUND</span><h3>Reusable patterns, visible states.</h3><p>Explore a small example of how a component can adapt to different content and states.</p>
+          <div class="demo-controls">
+            <button type="button" class="demo-choice is-active" data-variant="default">Default</button>
+            <button type="button" class="demo-choice" data-variant="saved">Saved</button>
+            <button type="button" class="demo-choice" data-variant="disabled">Disabled</button>
+          </div>
+        </div>
+        <div class="demo-stage">
+          <div class="demo-card" id="demo-card">
+            <div class="demo-thumb"><span>UC</span></div>
+            <div class="demo-card-copy"><small>SECOND-HAND MARKETPLACE</small><strong id="demo-title">A new life for good things.</strong><span id="demo-state">Available component state</span></div>
+            <button class="demo-action" id="demo-action" type="button">Explore</button>
+          </div>
+        </div>
+      </div>
+      <div class="figma-links">
+        <a href="https://www.figma.com/file/vN3JBEAWVuOlprHGdol2je/Usados-Copados" target="_blank" rel="noopener noreferrer">Explore the Figma file ↗</a>
+        <a href="https://lauramujica.com/pages/projects/usados-copados/" target="_blank" rel="noopener noreferrer">View full case study ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="showcase-footer">
+    <a href="https://lauramujica.com/" class="footer-mark">LM <span>⚡</span></a>
+    <span>Laura Mujica · 2026</span>
+    <a href="https://lauramujica.com/">lauramujica.com ↗</a>
+  </footer>
+
+  <dialog class="work-dialog" id="work-dialog">
+    <div class="dialog-top"><span id="dialog-title">Visual identity</span><button type="button" id="dialog-close" aria-label="Close">×</button></div>
+    <div class="dialog-content"><div class="dialog-placeholder" id="dialog-placeholder"></div><p>La Fábrica · Brand identity and applications</p></div>
+  </dialog>
+  <script src="./showcase.js"></script>
+</body>
+</html>
