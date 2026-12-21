@@ -69,7 +69,6 @@ const galleries = {
   '09': [
     {src: './assets/la-fabrica/social/ig_post-rebranding.webp', alt: 'Published Instagram rebranding announcement designed by Laura Mujica', kind: 'Rebranding announcement — My design', white: true},
     {src: './assets/la-fabrica/social/ig_rebranding-proposal.webp', alt: 'Original Instagram announcement design mockup, with illustrative interface and engagement figures', kind: 'Rebranding announcement — Design mockup', white: true},
-    {src: './assets/la-fabrica/social/ig_profile.webp', alt: 'Instagram profile showing the updated La Fábrica visual identity', kind: 'Brand identity on Instagram', white: true},
     {layout: 'social-examples', group: [
       {src: './assets/la-fabrica/social/ig_post.webp', alt: 'External agency product promotion using La Fábrica’s brand assets'},
       {src: './assets/la-fabrica/social/ig_post1-1.webp', alt: 'External agency recipe carousel cover using La Fábrica’s brand assets'}
