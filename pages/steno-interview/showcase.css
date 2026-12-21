@@ -90,13 +90,22 @@
 .figma-links {display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.5rem;margin-top:1.5rem}
 .showcase-text-link {color:var(--yellow);font-size:.88rem;line-height:1.7;text-underline-offset:.2em}
 .showcase-page :focus-visible {outline:2px solid var(--yellow);outline-offset:4px}
-.work-dialog {width:min(100% - 32px,1000px);max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:1.25rem;background:var(--pink-dark);color:var(--white);border:1px solid var(--white40);border-radius:14px;overflow:auto}
+html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
+.work-dialog {
+  width:min(100% - 32px,1000px);max-width:none;
+  max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+  margin:auto;padding:clamp(.5rem,2vh,1.25rem);
+  background:var(--pink-dark);color:var(--white);
+  border:1px solid var(--white40);border-radius:14px;overflow:hidden;
+}
+.work-dialog[open] {display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 .work-dialog::backdrop {background:#000b}
-.dialog-top {display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
+.dialog-top {display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:clamp(.4rem,1.5vh,1rem)}
 .dialog-top .svc-name {margin:0}
-.dialog-image-stage {display:grid;place-items:center;min-width:0;background:var(--white08);border-radius:12px;overflow:hidden}
-.dialog-image-stage .gallery-placeholder {width:100%;height:min(55vh,560px);aspect-ratio:auto}
-.dialog-image {display:block;width:100%;max-height:calc(100dvh - 180px);object-fit:contain}
+.dialog-top button {flex-shrink:0}
+.dialog-image-stage {display:grid;place-items:center;min-width:0;min-height:0;background:var(--white08);border-radius:12px;overflow:hidden}
+.dialog-image-stage .gallery-placeholder {width:100%;height:min(55vh,560px);max-height:100%;aspect-ratio:auto}
+.dialog-image {display:block;width:100%;height:auto;max-height:100%;min-height:0;object-fit:contain}
 .dialog-image[hidden],.dialog-image-stage .gallery-placeholder[hidden] {display:none}
 @media(max-width:768px) {
   .usados-foundations {grid-template-columns:1fr;gap:12px}
