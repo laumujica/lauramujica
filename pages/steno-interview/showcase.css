@@ -195,18 +195,23 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
 }
 
 /* Compact introduction and evidence cards: original Figma material only. */
-.usados-intro-layout {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(18px,3vw,32px);align-items:center;position:relative}
+.usados-intro-layout {display:grid;grid-template-columns:minmax(300px,2fr) minmax(0,3fr);gap:clamp(12px,2vw,24px);align-items:stretch;position:relative}
 .usados-intro-layout .showcase-notes-trigger {position:absolute;top:0;right:0;z-index:1;margin:8px}
-.usados-intro-copy {min-width:0}
-.usados-intro-copy .figma-links {display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;margin-top:1rem}
-.usados-intro-copy .figma-open {font-family:inherit;cursor:pointer;white-space:normal;text-align:left;max-width:100%}
-.usados-intro-layout .usados-hero-image {margin:0;min-width:0}
+.usados-intro-copy {min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.usados-intro-copy .page-eyebrow {margin-bottom:.85rem}
+.usados-intro-copy .figma-links {display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;margin-top:1rem;width:100%;min-width:0}
+.usados-intro-copy .figma-open {font-family:"Syne",sans-serif;cursor:pointer;white-space:nowrap;text-align:center;justify-content:center;width:max-content;max-width:100%;padding:.85rem .9rem;letter-spacing:.035em;box-sizing:border-box}
+.usados-intro-layout .usados-hero-image {margin:0;min-width:0;min-height:0;align-self:stretch;position:relative}
+.usados-intro-layout .usados-hero-image img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .usados-evidence-heading {margin:2rem 0 .75rem;font-size:1.05rem}
 .usados-evidence {margin-top:.75rem;gap:1.5rem 12px}
 .usados-evidence .gallery-controls {box-sizing:border-box;min-height:60px}
 .usados-evidence .gallery-static {display:flex;align-items:center;justify-content:center;color:var(--white80)}
 .gallery-image-group--component-structure {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px}
-.dialog-image-stage .gallery-image-group--component-structure {width:min(100%,140vh);width:min(100%,140dvh);aspect-ratio:1.7}
+/* This particular paired artwork must fit inside the available viewer height, not the viewport width. */
+.work-dialog[open]:has(.gallery-image-group--component-structure:not([hidden])) {height:calc(100vh - 32px);height:calc(100dvh - 32px)}
+.dialog-image-stage .gallery-image-group--component-structure:not([hidden]) {box-sizing:border-box;width:100%;height:100%;max-width:100%;max-height:100%;aspect-ratio:auto;padding:8px;grid-template-rows:minmax(0,1fr);align-items:center}
+.dialog-image-stage .gallery-image-group--component-structure img {width:100%;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain}
 .figma-dialog.work-dialog {height:calc(100dvh - 32px);width:min(100% - 32px,1100px)}
 .figma-dialog.work-dialog[open] {grid-template-rows:auto minmax(0,1fr) auto;gap:.65rem}
 .figma-dialog .dialog-top {margin:0}
@@ -214,9 +219,18 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
 .figma-dialog-footer {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.75rem;line-height:1.5;color:var(--white80)}
 .figma-dialog-footer a {white-space:nowrap}
 
-@media(max-width:640px) {
+@media(max-width:700px) {
   .usados-intro-layout {grid-template-columns:minmax(0,1fr);align-items:start;gap:1.25rem}
+  .usados-intro-layout .usados-hero-image {aspect-ratio:2200/1238}
+  .usados-intro-layout .usados-hero-image img {object-fit:contain}
   .usados-intro-layout .showcase-notes-trigger {margin:0}
   .usados-intro-copy .page-eyebrow {padding-right:46px}
   .figma-dialog-footer {align-items:flex-start;flex-direction:column;gap:4px}
+}
+
+@media(max-width:390px) {
+  .usados-intro-copy .figma-open {font-size:.73rem;letter-spacing:.015em;padding:.8rem .65rem}
+}
+@media(max-width:520px) {
+  .dialog-image-stage .gallery-image-group--component-structure:not([hidden]) {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1.4fr) minmax(0,1fr);gap:8px}
 }
