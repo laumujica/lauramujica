@@ -27,6 +27,6 @@ Reuse existing classes and markup before introducing variants. Copy the relevant
 
 ## Steno interview showcase
 
-- Work on branch `steno_interview-showcase`, under `pages/steno-interview/`. GitHub Pages serves this branch. Keep the existing preview URL and do not use Firebase or Vercel.
+- Work on branch `steno_interview-showcase`, under `presentations/steno-interview/`. GitHub Pages serves this branch. The original `pages/steno-interview/` URL redirects to the presentation. Do not use Firebase or Vercel.
 - Use relative repository asset paths (the site is hosted under `/lauramujica/`); links to the live portfolio can use its canonical URLs.
 - The showcase is an English interview aid dated December 22, 2026. Keep the approved order: Introduction, La Fábrica, Usados Copados, footer. For La Fábrica, use only Laura's selected rebranding pieces in the approved order. Reuse the original Usados Copados case study and Figma file as evidence.
