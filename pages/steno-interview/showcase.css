@@ -277,3 +277,15 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
   .showcase-page .showcase-footer {grid-template-columns:1fr;justify-items:center;gap:.65rem;padding:1.3rem 1rem}
   .showcase-footer .footer-logo,.showcase-footer-interview {justify-self:center;text-align:center}
 }
+
+/* Keep notes controls separate from imagery and make links recognizable. */
+@media(min-width:641px) {
+  .showcase-hero .showcase-hero-visual {margin-block:14px}
+}
+@media(min-width:701px) {
+  .usados-intro-layout .usados-hero-image {width:calc(100% - 48px);justify-self:start}
+  .usados-intro-layout .showcase-notes-trigger {margin:0}
+}
+.showcase-footer a:not(.footer-logo) {text-decoration:underline}
+.notes-dialog-body ul {list-style:disc;margin:0 0 1rem;padding-left:1.25rem}
+.notes-dialog-body li {margin:.35rem 0;line-height:1.6}

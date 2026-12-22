@@ -235,7 +235,27 @@ document.getElementById('dialog-close').addEventListener('click', () => dialog.c
 dialog.querySelectorAll('[data-dialog-step]').forEach(button => button.addEventListener('click', () => {
   moveDialog(Number(button.dataset.dialogStep));
 }));
-dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+/* Dialog padding is part of the panel, not the backdrop. A selection
+   that begins inside must never close the modal when it ends outside. */
+function dismissOnBackdropClick(panel) {
+  let pressedOutside = false;
+  function isOutside(event) {
+    if (event.target !== panel) return false;
+    const bounds = panel.getBoundingClientRect();
+    return event.clientX < bounds.left || event.clientX > bounds.right ||
+      event.clientY < bounds.top || event.clientY > bounds.bottom;
+  }
+  panel.addEventListener('pointerdown', event => {
+    pressedOutside = isOutside(event);
+  });
+  panel.addEventListener('pointercancel', () => { pressedOutside = false; });
+  panel.addEventListener('click', event => {
+    if (pressedOutside && isOutside(event)) panel.close();
+    pressedOutside = false;
+  });
+  panel.addEventListener('close', () => { pressedOutside = false; });
+}
+dismissOnBackdropClick(dialog);
 dialog.addEventListener('close', () => {
   activeGallery?.select(activeIndex);
   opener?.focus();
@@ -267,7 +287,7 @@ document.querySelectorAll('[data-notes]').forEach(button => {
   });
 });
 document.getElementById('notes-close').addEventListener('click', () => notesDialog.close());
-notesDialog.addEventListener('click', event => { if (event.target === notesDialog) notesDialog.close(); });
+dismissOnBackdropClick(notesDialog);
 notesDialog.addEventListener('close', () => { notesOpener?.focus(); notesOpener = null; });
 
 /* Keep the return-to-top control above the white footer. */
