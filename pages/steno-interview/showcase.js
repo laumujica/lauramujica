@@ -21,7 +21,7 @@ const galleries = {
     {layout: 'component-structure', group: [
       {src: '../../img/projects/usados-copados/05_usadoscopados_component.jpg', alt: 'Component system and atomic organization'},
       {src: '../../img/projects/usados-copados/06b_usadoscopados_layers.png', alt: 'Original Figma layer organization'}
-    ], kind: 'Component organization & layers'}
+    ], kind: 'Atomic Design organization'}
   ],
   '11': [{src: './assets/ueni/UENI_web-example-1.webp', alt: 'Full community counseling homepage designed at UENI, featuring a warm palette and empathetic photography', position: 'center top', longPage: true}],
   '12': [{src: './assets/ueni/UENI_web-example-2.webp', alt: 'Full business consulting homepage designed at UENI, featuring a blue and orange palette and professional imagery', position: 'center top', longPage: true}],
@@ -270,15 +270,17 @@ document.getElementById('notes-close').addEventListener('click', () => notesDial
 notesDialog.addEventListener('click', event => { if (event.target === notesDialog) notesDialog.close(); });
 notesDialog.addEventListener('close', () => { notesOpener?.focus(); notesOpener = null; });
 
-/* Native Figma interview playground: original linked instances and native prototype controls. */
-const figmaDialog = document.getElementById('figma-dialog');
-const figmaOpen = document.getElementById('figma-open');
-const figmaFrame = document.getElementById('figma-frame');
-const figmaPlaygroundUrl = 'https://embed.figma.com/proto/vN3JBEAWVuOlprHGdol2je/Usados-Copados?kind=proto&node-id=2378-12219&page-id=901%3A6125&starting-point-node-id=2378%3A12219&scaling=contain&content-scaling=fixed&embed-host=share&hide-ui=1';
-figmaOpen.addEventListener('click', () => {
-  figmaDialog.showModal();
-  figmaFrame.src = figmaPlaygroundUrl;
-});
-document.getElementById('figma-close').addEventListener('click', () => figmaDialog.close());
-figmaDialog.addEventListener('click', event => { if (event.target === figmaDialog) figmaDialog.close(); });
-figmaDialog.addEventListener('close', () => { figmaFrame.removeAttribute('src'); figmaOpen.focus(); });
+/* Keep the return-to-top control above the white footer. */
+const showcaseFooter = document.querySelector('.showcase-footer');
+const showcaseTopButton = document.querySelector('.back-to-top');
+if (showcaseFooter && showcaseTopButton) {
+  const positionReturnButton = () => {
+    const gap = 20;
+    const overlap = Math.max(0, window.innerHeight - showcaseFooter.getBoundingClientRect().top);
+    showcaseTopButton.style.bottom = (gap + overlap) + 'px';
+  };
+  window.addEventListener('scroll', positionReturnButton, {passive:true});
+  window.addEventListener('resize', positionReturnButton);
+  new ResizeObserver(positionReturnButton).observe(showcaseFooter);
+  positionReturnButton();
+}

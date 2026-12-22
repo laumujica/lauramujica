@@ -9,9 +9,9 @@
   <link rel="icon" type="image/png" href="../../img/Favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../css/styles.css?v=heading-navigation-20261208">
-  <link rel="stylesheet" href="./showcase.css?v=20261221-usados-layout-fix">
+  <link rel="stylesheet" href="./showcase.css?v=20261222-steno-final">
   <script src="../../js/main.js?v=site-nav-20261013" defer></script>
-  <script src="./showcase.js?v=20261221-native-playground" defer></script>
+  <script src="./showcase.js?v=20261222-steno-final" defer></script>
 </head>
 <body class="selection-branded showcase-page">
   <canvas class="noise" id="noiseCanvas" aria-hidden="true"></canvas>
@@ -58,7 +58,10 @@
             <li>Interested in systems, collaboration, and making creative processes work better</li>
           </ul>
         </div>
-        <div class="img-block showcase-hero-visual" aria-hidden="true"></div>
+        <figure class="img-block showcase-hero-visual" aria-label="Steno's visual identity and remote deposition platform">
+          <img class="steno-hero-shield" src="./assets/steno/steno-shield.webp" alt="Steno logo" width="896" height="1000">
+          <img class="steno-hero-tablet" src="./assets/steno/steno-ipad.webp" alt="Steno remote deposition platform shown on a tablet" width="573" height="492">
+        </figure>
       </section>
 
       <div class="section-divider" aria-hidden="true"></div>
@@ -108,7 +111,7 @@
             <p class="svc-desc showcase-work-desc">For a new location, I prioritized product visibility, helping passersby quickly understand what La Fábrica offered while maintaining a consistent brand identity.</p>
           </figcaption>
         </figure>
-        <div class="signage-proposal-link">
+        <div class="signage-proposal-link" hidden>
           <a class="showcase-text-link" href="./assets/la-fabrica/signage/LF_signage-proposal.pdf" target="_blank" rel="noopener noreferrer">View signage &amp; production proposal ↗</a>
         </div>
         <figure class="showcase-work" data-gallery="10">
@@ -151,9 +154,8 @@
             <h2 class="showcase-section-title" id="usados-title">Usados Copados</h2>
             <p class="about-body showcase-intro">A four-month independent project focused on translating a visual identity into a consistent interface and a reusable component system.</p>
             <div class="figma-links">
-              <button type="button" class="btn-primary btn-yellow figma-open" id="figma-open" aria-haspopup="dialog" aria-controls="figma-dialog">Explore the Figma components ↗</button>
-              <a class="showcase-text-link" href="https://www.figma.com/design/vN3JBEAWVuOlprHGdol2je/Usados-Copados?node-id=2378-12218&amp;page-id=901%3A6125" id="usados-original-link" target="_blank" rel="noopener noreferrer">Open the original file ↗</a>
-              <a class="showcase-text-link" href="https://lauramujica.com/pages/projects/usados-copados/" target="_blank" rel="noopener noreferrer">View full case study &amp; interactive prototype ↗</a>
+              <a class="btn-primary btn-yellow figma-open" href="https://www.figma.com/design/vN3JBEAWVuOlprHGdol2je/Usados-Copados?node-id=916-7206&amp;page-id=901%3A6125" target="_blank" rel="noopener noreferrer">Open the original file ↗</a>
+              <a class="showcase-text-link" href="https://lauramujica.com/pages/projects/usados-copados/" target="_blank" rel="noopener noreferrer">View full case study ↗</a>
             </div>
           </div>
           <figure class="img-block usados-hero-image">
@@ -229,14 +231,10 @@
     </div>
   </main>
 
-  <footer>
-    <a href="https://lauramujica.com/" class="footer-logo" aria-label="Laura Mujica, home">LM ⚡</a>
-    <span class="footer-copy">© 2026 Laura Mujica · All rights reserved.</span>
-    <div class="footer-links">
-      <a href="https://lauramujica.com/pages/about/">About</a>
-      <a href="https://lauramujica.com/pages/services/">Services</a>
-      <a href="https://lauramujica.com/pages/contact/">Contact</a>
-    </div>
+  <footer class="showcase-footer">
+    <a href="https://lauramujica.com/" class="footer-logo" aria-label="Laura Mujica, home"><img src="../../img/Favicon.png" alt="" width="32" height="32"></a>
+    <span class="footer-copy"><a href="https://lauramujica.com/">Laura Mujica</a> · 2026 ⚡</span>
+    <span class="showcase-footer-interview"><a href="https://steno.com/" target="_blank" rel="noopener noreferrer">Steno</a>'s 15-minute interview · First stage</span>
   </footer>
   <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top"></button>
   <dialog class="work-dialog" id="work-dialog" aria-labelledby="dialog-title">
@@ -255,11 +253,6 @@
     <div class="dialog-top"><h2 class="svc-name" id="notes-title"></h2><button type="button" id="notes-close" aria-label="Close notes">×</button></div>
     <div class="notes-dialog-body" id="notes-body"></div>
   </dialog>
-  <dialog class="work-dialog figma-dialog" id="figma-dialog" aria-labelledby="figma-dialog-title">
-    <div class="dialog-top"><h2 class="svc-name" id="figma-dialog-title">Usados Copados — Component playground</h2><button type="button" id="figma-close" aria-label="Close Figma playground">×</button></div>
-    <iframe id="figma-frame" class="figma-frame" title="Native Figma playground with original Usados Copados component instances" allowfullscreen></iframe>
-    <div class="figma-dialog-footer"><span>Original component instances in a dedicated Figma playground. Try the spacing controls to compare Auto Layout; open the file to inspect its editable properties.</span><a id="figma-direct" class="showcase-text-link" href="https://www.figma.com/design/vN3JBEAWVuOlprHGdol2je/Usados-Copados?node-id=2378-12218&amp;page-id=901%3A6125" target="_blank" rel="noopener noreferrer">Open playground in Figma ↗</a></div>
-  </dialog>
   <template id="notes-intro" data-title="About my experience">
     <p>I have over 15 years of experience in graphic and visual design, working across brand identity, print production, digital experiences, and editorial design. Over time, my work has also brought me closer to technology, design systems, and creative workflows.</p>
     <p>I enjoy understanding not only how something should look, but also how it will be produced, used, and maintained. These three projects reflect different aspects of that experience: a long-term brand relationship, a digital interface and component system, and web production within an international technology company.</p>
@@ -273,7 +266,7 @@
   <template id="notes-usados-copados" data-title="Usados Copados — Project notes">
     <p>Usados Copados was a four-month independent project in which I translated a visual identity into an interface and a reusable design system in Figma.</p>
     <p>I established foundations for typography, color, layout, and spacing, then organized interface components, variants, and states so that visual patterns could remain consistent across different screens.</p>
-    <p>I worked with horizontal and vertical Auto Layout in reusable elements, including button variants, filter chips, and product cards. The product card combines Hug contents, Fill container, and fixed dimensions. The original file includes a dedicated interview playground assembled from linked component instances, with examples of variants and Auto Layout. My original component masters and screens remain unchanged.</p>
+    <p>I worked with horizontal and vertical Auto Layout in reusable elements, including button variants, filter chips, and product cards. The product card combines Hug contents, Fill container, and fixed dimensions. The original file includes examples of variants and Auto Layout using linked component instances.</p>
     <p>The full case study also includes the interactive prototype.</p>
   </template>
   <template id="notes-ueni" data-title="UENI — Web Content Designer">
