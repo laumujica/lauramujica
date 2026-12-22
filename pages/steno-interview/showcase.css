@@ -235,20 +235,22 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
   .dialog-image-stage .gallery-image-group--component-structure:not([hidden]) {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1.4fr) minmax(0,1fr);gap:8px}
 }
 
-/* Steno interview: original brand assets and a white, three-part footer. */
+/* Steno interview: original gradient, asymmetrical shield and intentionally cropped tablet. */
+.showcase-hero {align-items:stretch;row-gap:0;}
+.showcase-hero-date {grid-column:1/-1;justify-self:start;align-self:start}
 .showcase-hero-visual {
+  position:relative;
   margin:0;
-  background:#f8f6f1;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:5%;
-  padding:6%;
+  padding:0;
+  display:block;
+  aspect-ratio:auto;
+  min-height:0;
+  align-self:stretch;
+  background: #eb356b url("./assets/steno/steno-gradient.webp") center / cover no-repeat;
   box-sizing:border-box;
 }
-.steno-hero-shield {display:block;width:32%;height:auto;object-fit:contain;max-height:31%;flex-shrink:0}
-.steno-hero-tablet {display:block;width:100%;height:auto;max-height:62%;object-fit:contain;flex-shrink:0}
+.steno-hero-shield {position:absolute;display:block;width:28%;height:auto;left:7.5%;top:5.5%}
+.steno-hero-tablet {position:absolute;display:block;width:123.4%;max-width:none;height:auto;left:4.7%;top:36.6%}
 .signage-proposal-link[hidden] {display:none}
 .showcase-page .showcase-footer {
   background:#fff;
@@ -269,9 +271,9 @@ html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
 .showcase-footer a:not(.footer-logo):hover {text-decoration:underline;color:var(--pink-dark)}
 .showcase-page .showcase-footer a:focus-visible {outline-color:var(--pink-dark)}
 @media(max-width:640px) {
-  .showcase-hero-visual {flex-direction:row;gap:7%;padding:7%}
-  .steno-hero-shield {width:28%;max-height:80%}
-  .steno-hero-tablet {width:65%;max-height:90%}
+  .showcase-hero {row-gap:0}
+  .showcase-hero-visual {aspect-ratio:4/5;margin-top:1.5rem;align-self:start}
+  .showcase-hero-date {margin-bottom:1.5rem}
   .showcase-page .showcase-footer {grid-template-columns:1fr;justify-items:center;gap:.65rem;padding:1.3rem 1rem}
   .showcase-footer .footer-logo,.showcase-footer-interview {justify-self:center;text-align:center}
 }
