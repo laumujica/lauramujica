@@ -1,0 +1,291 @@
+/* The portfolio's live styles.css is the source of common components.
+   Only presentation-specific layout and gallery behavior are defined here. */
+.showcase-page .page-title {
+  /* Same final H1 scale as About, Services and Projects. */
+  font-size:clamp(2rem,6vw,2.7rem);
+  line-height:1.05;
+}
+.showcase-section-title {
+  /* Services section heading, not a second page title. */
+  font:800 clamp(1.25rem,2.8vw,1.55rem)/1.15 "Syne",sans-serif;
+  color:var(--white);
+  margin:0 0 .85rem;
+}
+.showcase-page section {scroll-margin-top:24px}
+.showcase-page .showcase-intro {
+  font-size:.95rem;line-height:1.8;max-width:680px;
+}
+.showcase-hero {
+  position:relative;
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:clamp(24px,4vw,48px);
+  align-items:center;
+  padding:.75rem 0 1rem;
+}
+.showcase-hero-copy {min-width:0}
+.showcase-hero .page-title span {display:block;color:var(--yellow)}
+.showcase-hero-visual {
+  aspect-ratio:4/5;
+  min-width:0;
+  width:100%;
+  background:var(--white15);
+}
+.hero-points {
+  list-style:none;
+  display:grid;
+  gap:.75rem;
+  max-width:680px;
+  margin:1.5rem 0 0;
+}
+.hero-points li {
+  display:grid;
+  grid-template-columns:18px minmax(0,1fr);
+  gap:.75rem;
+  align-items:baseline;
+  font-size:.95rem;
+  line-height:1.65;
+  font-weight:300;
+  color:var(--white80);
+}
+.hero-points li::before {content:"";height:1px;background:var(--yellow);width:18px;align-self:center}
+.work-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1.5rem 12px;
+  margin-top:1.5rem;
+}
+#fabrica-grid {row-gap:2.5rem}
+.showcase-work {min-width:0;margin:0}
+.showcase-work .img-block-inner {aspect-ratio:4/3}
+.showcase-work figcaption {
+  font:700 .88rem/1.4 "Syne",sans-serif;
+  color:var(--white);
+  margin-top:.65rem;
+}
+.showcase-work-desc {font-family:Inter,sans-serif;margin-top:.35rem}
+.showcase-work-media {position:relative;overflow:hidden}
+.gallery-open {display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.gallery-open {position:relative}
+.gallery-open img,.gallery-placeholder {display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery-placeholder {background:var(--white08)}
+.gallery-open > img {object-position:var(--gallery-thumb-position,center)}
+/* Keep artwork at its intrinsic proportions, with the card's own background visible around it. */
+.gallery-open:has(> img.gallery-image-contained:not([hidden])) {aspect-ratio:4/3;overflow:hidden}
+.gallery-open > img.gallery-image-contained {position:absolute;inset:0;margin:auto;width:auto;height:auto;max-width:100%;max-height:100%;aspect-ratio:auto;object-fit:contain}
+.dialog-image.gallery-image-contained {width:auto;height:auto;max-width:100%;max-height:100%}
+.gallery-open img[hidden],.gallery-open .gallery-placeholder[hidden] {display:none}
+.gallery-open::after {
+  content:"↗";position:absolute;top:10px;right:10px;
+  width:32px;height:32px;display:grid;place-items:center;
+  background:var(--pink-dark);color:var(--white);border:1px solid var(--white40);border-radius:50%;
+  font:500 .95rem/1 Inter,sans-serif;
+}
+.gallery-open:hover::after {background:var(--yellow);color:var(--pink-dark)}
+.gallery-controls {display:flex;align-items:center;justify-content:center;gap:12px;padding:8px;font-size:.8rem}
+.gallery-controls[hidden] {display:none}
+.gallery-position {display:grid;justify-items:center;gap:.15rem;min-width:0;text-align:center}
+.gallery-kind {font-size:.75rem;line-height:1.25;color:var(--white80);white-space:pre-line}
+.gallery-kind[hidden] {display:none}
+.gallery-open img.gallery-image-white,.dialog-image.gallery-image-white {background:#fff}
+.dialog-image.gallery-image-white {width:auto;height:auto;max-width:100%;max-height:100%}
+.gallery-open img.gallery-image-yellow,.dialog-image.gallery-image-yellow {background:#F2C500}
+.gallery-open img.gallery-image-yellow {object-fit:contain}
+.dialog-image.gallery-image-yellow {width:auto;height:auto;max-width:100%;max-height:100%}
+/* Identity variations share one slide; all original artwork remains intact. */
+.gallery-image-group {display:grid;min-width:0;min-height:0;overflow:hidden;background:transparent;grid-template-rows:minmax(0,1fr)}
+.gallery-image-group[hidden] {display:none}
+.gallery-image-group--triptych {grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery-image-group--lockups {grid-template-columns:minmax(0,1159fr) minmax(0,1965fr)}
+.gallery-open .gallery-image-group {width:100%;aspect-ratio:4/3}
+.gallery-open .gallery-image-group img,.dialog-image-stage .gallery-image-group img {display:block;width:100%;height:100%;min-width:0;min-height:0;aspect-ratio:auto;object-fit:contain}
+.gallery-open .gallery-image-group--triptych img {object-fit:cover}
+.dialog-image-stage .gallery-image-group--triptych {width:min(100%,105vh);width:min(100%,105dvh);aspect-ratio:3477/2048}
+.dialog-image-stage .gallery-image-group--lockups {width:min(100%,95vh);width:min(100%,95dvh);aspect-ratio:3124/2048}
+/* Scoped thumbnail adjustments; full-size artwork stays unchanged in the viewer. */
+.gallery-open img.gallery-image-padded {object-fit:contain;background:#fff;box-sizing:border-box;padding:2%}
+.gallery-open:has(img.gallery-image-zoomed) {overflow:hidden}
+.gallery-open img.gallery-image-zoomed {transform:scale(1.035);transform-origin:center 25%}
+.gallery-image-group--social-examples {grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:4px}
+.gallery-image-group--social-carousel {grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.dialog-image-stage .gallery-image-group--social-examples {width:min(100%,112vh);width:min(100%,112dvh);aspect-ratio:9/5}
+.dialog-image-stage .gallery-image-group--social-carousel {width:min(100%,100vh);width:min(100%,100dvh);aspect-ratio:8/5}
+.signage-proposal-link {grid-column:1/-1;text-align:center;margin-top:-.5rem}
+.gallery-controls button,.dialog-top button {
+  display:grid;place-items:center;min-width:44px;min-height:44px;
+  border:1px solid var(--white40);border-radius:50%;background:transparent;color:var(--white);
+  cursor:pointer;font:500 1.1rem/1 Inter,sans-serif;
+}
+.gallery-controls button:hover,.dialog-top button:hover {background:var(--yellow);color:var(--pink-dark)}
+/* Compact, non-interactive versions of the existing Projects card. */
+.showcase-outcome.proj-card {display:flex;flex-direction:row;align-items:center;gap:1.1rem;width:min(100%,640px);max-width:100%;height:auto;padding:.95rem 1.2rem;margin:1.15rem 0 1.5rem;cursor:default}
+.showcase-outcome.proj-card:hover {background:var(--white15);transform:none}
+.showcase-outcome-value {font:800 clamp(1.65rem,4vw,2.1rem)/1.1 "Syne",sans-serif;color:var(--yellow);white-space:nowrap}
+.showcase-outcome-copy {min-width:0}
+.showcase-outcome .proj-name {font-size:1rem;margin:0 0 .25rem}
+.showcase-outcome .proj-desc {margin:0;max-width:510px;text-wrap:balance}
+.showcase-outcome .proj-name {text-wrap:balance}
+.ueni-responsibilities-title {font-size:1rem;margin:1.5rem 0 .65rem}
+.ueni-responsibilities {max-width:none;margin-top:0}
+.ueni-workflow {list-style:none;display:flex;align-items:stretch;gap:.5rem;margin:1.5rem 0 0;padding:.85rem 0;border-top:1px solid var(--white15);border-bottom:1px solid var(--white15);overflow-x:auto}
+.ueni-workflow li {position:relative;display:grid;grid-template-rows:23px auto;align-items:center;align-content:center;justify-items:center;gap:.35rem;flex:1;min-width:90px;text-align:center;white-space:nowrap;font-size:.78rem;font-weight:400;line-height:1.4;padding:0 .65rem;color:var(--white80)}
+.ueni-workflow-icon {display:block;width:23px;height:23px;flex-shrink:0}
+.ueni-workflow li:not(:last-child)::after {content:"→";position:absolute;right:-.53rem;top:50%;transform:translateY(-50%);color:var(--white60)}
+.ueni-workflow .ueni-workflow-role {color:var(--yellow)}
+.ueni-workflow-role strong {display:block;color:var(--yellow)}
+/* Design-system note: a tinted surface and a contrasting left edge. */
+.showcase-note {background:var(--white15);border-left:4px solid var(--yellow);padding:12px 16px;margin-top:1.25rem;color:var(--white80);font-size:.82rem;line-height:1.7;font-weight:300}
+.showcase-note strong {color:var(--white);font-weight:500}
+/* Optional project notes; reuse the existing dialog and portfolio color system. */
+.showcase-heading {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:12px}
+.showcase-heading-copy {min-width:0}
+/* Keep the introductory notes control on the same right edge as the other sections. */
+.showcase-hero .showcase-heading {grid-template-columns:minmax(0,1fr)}
+.showcase-hero .showcase-notes-trigger {position:absolute;right:0;top:.75rem;z-index:1}
+.showcase-notes-trigger {display:grid;place-items:center;width:36px;height:36px;margin-top:2px;border:1px solid var(--white40);border-radius:48% 52% 46% 54% / 51% 46% 54% 49%;background:var(--yellow);color:var(--pink-dark);cursor:pointer;transition:background .2s,transform .2s}
+.showcase-notes-trigger svg {width:18px;height:18px}
+.showcase-notes-trigger:hover {background:var(--white);transform:translateY(-2px)}
+.notes-dialog.work-dialog {width:min(100% - 32px,680px);padding:clamp(1rem,3vw,1.75rem)}
+.notes-dialog.work-dialog[open] {grid-template-rows:auto minmax(0,1fr)}
+.notes-dialog .dialog-top {padding-bottom:.8rem;margin-bottom:.5rem;border-bottom:1px solid var(--white40)}
+.notes-dialog-body {min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:1rem;color:var(--white);font-size:.95rem;line-height:1.75;font-weight:400;text-wrap:pretty}
+.notes-dialog-body p {margin:0 0 1rem}
+.notes-dialog-body p:last-child {margin-bottom:0}
+.notes-dialog-body h3 {font:700 1rem/1.35 "Syne",sans-serif;color:var(--yellow);margin:1.25rem 0 .4rem}
+.notes-dialog-body h3:first-child {margin-top:0}
+@media(max-width:420px) {
+  .showcase-outcome.proj-card {align-items:flex-start;flex-direction:column;gap:.45rem;padding:.9rem 1rem}
+}
+.usados-hero-image {margin:1.5rem 0}
+.usados-hero-image img {display:block;width:100%;height:auto}
+.figma-links {display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.5rem;margin-top:1.5rem}
+.showcase-text-link {color:var(--yellow);font-size:.88rem;line-height:1.7;text-underline-offset:.2em}
+.showcase-page :focus-visible {outline:2px solid var(--yellow);outline-offset:4px}
+html:has(.work-dialog[open]),body:has(.work-dialog[open]) {overflow:hidden}
+.work-dialog {
+  width:min(100% - 32px,1000px);max-width:none;
+  max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);
+  margin:auto;padding:clamp(.5rem,2vh,1.25rem);
+  background:var(--pink-dark);color:var(--white);
+  border:1px solid var(--white40);border-radius:14px;overflow:hidden;
+}
+.work-dialog[open] {display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+/* Long website screenshots scroll independently inside the existing image viewer. */
+.work-dialog--long-page[open] {height:calc(100vh - 32px);height:calc(100dvh - 32px);grid-template-rows:auto minmax(0,1fr)}
+.work-dialog--long-page .dialog-image-stage {display:block;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.work-dialog--long-page .dialog-image {width:100%;height:auto;max-height:none;object-fit:initial}
+.work-dialog::backdrop {background:#000b}
+.dialog-top {display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:clamp(.4rem,1.5vh,1rem)}
+.dialog-top .svc-name {margin:0}
+.dialog-top button {flex-shrink:0}
+.dialog-image-stage {display:grid;place-items:center;min-width:0;min-height:0;background:var(--white08);border-radius:12px;overflow:hidden}
+.dialog-image-stage .gallery-placeholder {width:100%;height:min(55vh,560px);max-height:100%;aspect-ratio:auto}
+.dialog-image {display:block;width:100%;height:auto;max-height:100%;min-height:0;object-fit:contain}
+.dialog-image[hidden],.dialog-image-stage .gallery-placeholder[hidden] {display:none}
+@media(max-width:640px) {
+  .showcase-hero {grid-template-columns:1fr;gap:1.5rem;padding:0}
+  .showcase-hero .showcase-notes-trigger {top:0}
+  .showcase-hero-visual {aspect-ratio:4/3}
+  .work-grid {grid-template-columns:1fr;gap:1.25rem}
+  .figma-links {align-items:flex-start;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce) {
+  .showcase-page .page {animation:none}
+  .showcase-page *, .showcase-page *::before, .showcase-page *::after {scroll-behavior:auto!important;transition:none!important}
+}
+
+/* Compact introduction and evidence cards: original Figma material only. */
+.usados-intro-layout {display:grid;grid-template-columns:minmax(300px,2fr) minmax(0,3fr);gap:clamp(12px,2vw,24px);align-items:stretch;position:relative}
+.usados-intro-layout .showcase-notes-trigger {position:absolute;top:0;right:0;z-index:1;margin:8px}
+.usados-intro-copy {min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.usados-intro-copy .page-eyebrow {margin-bottom:.85rem}
+.usados-intro-copy .figma-links {display:flex;flex-direction:column;align-items:flex-start;gap:.55rem;margin-top:1rem;width:100%;min-width:0}
+.usados-intro-copy .figma-open {font-family:"Syne",sans-serif;cursor:pointer;white-space:nowrap;text-align:center;justify-content:center;width:max-content;max-width:100%;padding:.85rem .9rem;letter-spacing:.035em;box-sizing:border-box}
+.usados-intro-layout .usados-hero-image {margin:0;min-width:0;min-height:0;align-self:stretch;position:relative}
+.usados-intro-layout .usados-hero-image img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.usados-evidence-heading {margin:2rem 0 .75rem;font-size:1.05rem}
+.usados-evidence {margin-top:.75rem;gap:1.5rem 12px}
+.usados-evidence .gallery-controls {box-sizing:border-box;min-height:60px}
+.usados-evidence .gallery-static {display:flex;align-items:center;justify-content:center;color:var(--white80)}
+.gallery-image-group--component-structure {grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px}
+/* This particular paired artwork must fit inside the available viewer height, not the viewport width. */
+.work-dialog[open]:has(.gallery-image-group--component-structure:not([hidden])) {height:calc(100vh - 32px);height:calc(100dvh - 32px)}
+.dialog-image-stage .gallery-image-group--component-structure:not([hidden]) {box-sizing:border-box;width:100%;height:100%;max-width:100%;max-height:100%;aspect-ratio:auto;padding:8px;grid-template-rows:minmax(0,1fr);align-items:center}
+.dialog-image-stage .gallery-image-group--component-structure img {width:100%;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain}
+.figma-dialog.work-dialog {height:calc(100dvh - 32px);width:min(100% - 32px,1100px)}
+.figma-dialog.work-dialog[open] {grid-template-rows:auto minmax(0,1fr) auto;gap:.65rem}
+.figma-dialog .dialog-top {margin:0}
+.figma-frame {width:100%;height:100%;border:0;min-height:0;border-radius:8px;background:#fff}
+.figma-dialog-footer {display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.75rem;line-height:1.5;color:var(--white80)}
+.figma-dialog-footer a {white-space:nowrap}
+
+@media(max-width:700px) {
+  .usados-intro-layout {grid-template-columns:minmax(0,1fr);align-items:start;gap:1.25rem}
+  .usados-intro-layout .usados-hero-image {aspect-ratio:2200/1238}
+  .usados-intro-layout .usados-hero-image img {object-fit:contain}
+  .usados-intro-layout .showcase-notes-trigger {margin:0}
+  .usados-intro-copy .page-eyebrow {padding-right:46px}
+  .figma-dialog-footer {align-items:flex-start;flex-direction:column;gap:4px}
+}
+
+@media(max-width:390px) {
+  .usados-intro-copy .figma-open {font-size:.73rem;letter-spacing:.015em;padding:.8rem .65rem}
+}
+@media(max-width:520px) {
+  .dialog-image-stage .gallery-image-group--component-structure:not([hidden]) {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1.4fr) minmax(0,1fr);gap:8px}
+}
+
+/* Steno interview: original gradient, asymmetrical shield and intentionally cropped tablet. */
+.showcase-hero {align-items:stretch;row-gap:0;}
+.showcase-hero-date {grid-column:1/-1;justify-self:start;align-self:start}
+.showcase-hero-visual {
+  position:relative;
+  margin:0;
+  padding:0;
+  display:block;
+  aspect-ratio:auto;
+  min-height:0;
+  align-self:stretch;
+  background: #eb356b url("./assets/steno/steno-gradient.webp") center / cover no-repeat;
+  box-sizing:border-box;
+}
+.steno-hero-shield {position:absolute;display:block;width:28%;height:auto;left:7.5%;top:5.5%}
+.steno-hero-tablet {position:absolute;display:block;width:123.4%;max-width:none;height:auto;left:4.7%;top:36.6%}
+.signage-proposal-link[hidden] {display:none}
+.showcase-page .showcase-footer {
+  background:#fff;
+  color:#282828;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+  gap:1rem;
+  padding:1.25rem 2.5rem;
+  border-top:0;
+}
+.showcase-footer .footer-logo {justify-self:start;display:flex;align-items:center}
+.showcase-footer .footer-logo img {display:block;width:32px;height:32px;object-fit:contain}
+.showcase-footer .footer-copy,.showcase-footer-interview {font-size:.78rem;color:#282828;letter-spacing:0;line-height:1.5}
+.showcase-footer .footer-copy {text-align:center}
+.showcase-footer-interview {text-align:right;justify-self:end}
+.showcase-footer a:not(.footer-logo) {color:inherit;text-decoration:none;text-underline-offset:.2em}
+.showcase-footer a:not(.footer-logo):hover {text-decoration:underline;color:var(--pink-dark)}
+.showcase-page .showcase-footer a:focus-visible {outline-color:var(--pink-dark)}
+@media(max-width:640px) {
+  .showcase-hero {row-gap:0}
+  .showcase-hero-visual {aspect-ratio:4/5;margin-top:1.5rem;align-self:start}
+  .showcase-hero-date {margin-bottom:1.5rem}
+  .showcase-page .showcase-footer {grid-template-columns:1fr;justify-items:center;gap:.65rem;padding:1.3rem 1rem}
+  .showcase-footer .footer-logo,.showcase-footer-interview {justify-self:center;text-align:center}
+}
+
+/* Keep notes controls separate from imagery and make links recognizable. */
+@media(min-width:641px) {
+  .showcase-hero .showcase-hero-visual {margin-block:14px}
+}
+@media(min-width:701px) {
+  .usados-intro-layout .usados-hero-image {width:calc(100% - 48px);justify-self:start}
+  .usados-intro-layout .showcase-notes-trigger {margin:0}
+}
+.showcase-footer a:not(.footer-logo) {text-decoration:underline}
+.notes-dialog-body ul {list-style:disc;margin:0 0 1rem;padding-left:1.25rem}
+.notes-dialog-body li {margin:.35rem 0;line-height:1.6}
